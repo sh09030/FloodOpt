@@ -1,0 +1,16 @@
+Hydraulic core release ledger — 28 November 2026
+Baseline original 26 tests passed. The prior differentiable prototype and tests were snapshotted before edits.
+RED: initial 20 release acceptance checks failed for missing boundary/reference capability. After core and independent reference implementation, 46 tests passed.
+RED: 3 entry-point tests failed for missing hydraulic_solver; implemented JSON entry and pure piecewise-linear forcing with knot alignment.
+Independent read-only review: no critical issues; two important issues found. Closed initial wall flux contaminated neighbor history and vector friction; inactive stage cells incorrectly controlled CFL.
+RED reproductions: closed wall seed produced depth [.17,.23] instead of [.2,.2]; blocked-stage case raised CFL despite zero allowed exchange. Fix: close initial wall flows before stencils; apply active edge mask to stage bound.
+Review also noted extreme zero-friction depth-power underflow. A two-cell 1e-200 depth trace reproduced nonfinite routed state. Fix: use a neutral denominator power when friction is exactly zero, matching the component safeguard.
+A dry-summary test reproduced divide-by-zero warning in Froude reporting. Fix: np.divide with wet-cell mask.
+GREEN: all 53 tests passed; all four new review regressions passed explicitly.
+Executed: independent reference Ritter verification (0.5 and 0.25 m); six nonlinear 2D comparisons (24/48/96 grids, wet mound and dry disk); frozen adaptive schedule capacity gradient sweep; 120 s terrain/rain/drain/mask/open-boundary demo; documented JSON CLI roundtrip.
+Assessment: bounded surface hydraulic core acceptance passed. Nonlinear dry stress has large model discrepancies, explicitly not evidence of high-Froude validity.
+Rulings: vector friction is CLI default; component friction remains low-level default to preserve prior experiments. Outflow-only open extrapolates discharge and is not a radiation boundary. Adaptive planning is excluded from parameter differentiation; freeze/replay is required. The independent reference is flat/inviscid Rusanov, not historic Roe or a terrain model.
+Outside scope retained explicitly: original urban data, 2012 oscillation replication, full sewer physics, field validation, high-Froude guarantees, and optimizer evaluation.
+Git: directory is not a Git repository; no initialization or commits.
+
+Final CLI review: found replay scenarios could skip discovered forcing knots. RED regression confirmed no rejection and doubled triangular rainfall volume. Fixed by requiring replay endpoints at every known knot/output time; aligned replay preserves the exact 0.5 m rainfall total. Final acceptance suite now contains 54 tests.

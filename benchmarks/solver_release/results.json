@@ -1,0 +1,204 @@
+{
+  "date": "2026-11-28",
+  "scope": "Bounded local-inertial surface hydraulic core",
+  "original_urban_paper_replication_complete": false,
+  "constrained_drainage_optimizer_complete": false,
+  "reference_ritter": [
+    {
+      "dx_m": 0.5,
+      "wet_union_rmse_m": 0.01549453659906998,
+      "max_mass_residual_m3": 0.0,
+      "max_cfl": 0.4,
+      "steps": 190,
+      "min_depth_m": 0.0
+    },
+    {
+      "dx_m": 0.25,
+      "wet_union_rmse_m": 0.010288096436012025,
+      "max_mass_residual_m3": 0.0,
+      "max_cfl": 0.4000000000000001,
+      "steps": 395,
+      "min_depth_m": 0.0
+    }
+  ],
+  "nonlinear_2d": {
+    "runs": [
+      {
+        "case": "radial_mound",
+        "cells_per_axis": 24,
+        "cell_size_m": 2.0833333333333335,
+        "same_grid_full_swe_rmse_m": 0.004442006242823127,
+        "wet_union_rmse_m": 0.004442006242823127,
+        "max_depth_error_m": 0.028529940221902583,
+        "local_mass_residual_m3": 1.1368683772161603e-13,
+        "reference_mass_residual_m3": 1.1368683772161603e-13,
+        "local_min_depth_m": 0.3000000000000791,
+        "local_max_cfl": 0.2827291438807261,
+        "final_max_froude_wet_cells": 0.15948685997616383,
+        "local_steps": 15,
+        "reference_steps": 15,
+        "runtime_s": 0.01003358299999979,
+        "fine_full_swe_rmse_m": 0.002670451114742335
+      },
+      {
+        "case": "radial_mound",
+        "cells_per_axis": 48,
+        "cell_size_m": 1.0416666666666667,
+        "same_grid_full_swe_rmse_m": 0.0033758577720587302,
+        "wet_union_rmse_m": 0.0033758577720587302,
+        "max_depth_error_m": 0.025954319166906714,
+        "local_mass_residual_m3": 1.1368683772161603e-13,
+        "reference_mass_residual_m3": 1.1368683772161603e-13,
+        "local_min_depth_m": 0.2984945941087901,
+        "local_max_cfl": 0.5692193692094587,
+        "final_max_froude_wet_cells": 0.16194365942441646,
+        "local_steps": 15,
+        "reference_steps": 31,
+        "runtime_s": 0.020153333999999745,
+        "fine_full_swe_rmse_m": 0.0026825056852438313
+      },
+      {
+        "case": "radial_mound",
+        "cells_per_axis": 96,
+        "cell_size_m": 0.5208333333333334,
+        "same_grid_full_swe_rmse_m": 0.002443219181315072,
+        "wet_union_rmse_m": 0.002443219181315072,
+        "max_depth_error_m": 0.020497053260106923,
+        "local_mass_residual_m3": 2.2737367544323206e-13,
+        "reference_mass_residual_m3": 2.2737367544323206e-13,
+        "local_min_depth_m": 0.30000000000000915,
+        "local_max_cfl": 0.5701797997111443,
+        "final_max_froude_wet_cells": 0.1616672207570533,
+        "local_steps": 30,
+        "reference_steps": 61,
+        "runtime_s": 0.10468220799999983,
+        "fine_full_swe_rmse_m": 0.002443219181315072
+      },
+      {
+        "case": "dry_disk",
+        "cells_per_axis": 24,
+        "cell_size_m": 2.0833333333333335,
+        "same_grid_full_swe_rmse_m": 0.02844246438573762,
+        "wet_union_rmse_m": 0.04978453663374668,
+        "max_depth_error_m": 0.13278906045100852,
+        "local_mass_residual_m3": 7.105427357601002e-15,
+        "reference_mass_residual_m3": 7.105427357601002e-15,
+        "local_min_depth_m": 0.0,
+        "local_max_cfl": 0.23290636745267398,
+        "final_max_froude_wet_cells": 18.074177279719336,
+        "local_steps": 15,
+        "reference_steps": 14,
+        "runtime_s": 0.008145417000000155,
+        "fine_full_swe_rmse_m": 0.031123806816241585
+      },
+      {
+        "case": "dry_disk",
+        "cells_per_axis": 48,
+        "cell_size_m": 1.0416666666666667,
+        "same_grid_full_swe_rmse_m": 0.02968349596677977,
+        "wet_union_rmse_m": 0.05529284516113654,
+        "max_depth_error_m": 0.15478016814417547,
+        "local_mass_residual_m3": 1.4210854715202004e-14,
+        "reference_mass_residual_m3": 7.105427357601002e-15,
+        "local_min_depth_m": 0.0,
+        "local_max_cfl": 0.46581273490534797,
+        "final_max_froude_wet_cells": 21.35801287182998,
+        "local_steps": 15,
+        "reference_steps": 28,
+        "runtime_s": 0.018454415999999974,
+        "fine_full_swe_rmse_m": 0.03071235936783726
+      },
+      {
+        "case": "dry_disk",
+        "cells_per_axis": 96,
+        "cell_size_m": 0.5208333333333334,
+        "same_grid_full_swe_rmse_m": 0.029069857909443154,
+        "wet_union_rmse_m": 0.0573968728862185,
+        "max_depth_error_m": 0.19202857172450166,
+        "local_mass_residual_m3": 0.0,
+        "reference_mass_residual_m3": 1.4210854715202004e-14,
+        "local_min_depth_m": 0.0,
+        "local_max_cfl": 0.46581273490534797,
+        "final_max_froude_wet_cells": 11.54504451832676,
+        "local_steps": 30,
+        "reference_steps": 61,
+        "runtime_s": 0.09987570899999998,
+        "fine_full_swe_rmse_m": 0.029069857909443154
+      }
+    ],
+    "full_swe_reference_sensitivity_m": {
+      "radial_mound": 0.0008163286650913974,
+      "dry_disk": 0.0032980909363841777
+    },
+    "mild_case_relative_to_amplitude": 0.01628812787543381,
+    "mild_case_agreement_gate_passed": true,
+    "limitations": "Independent numerical full-SWE comparator, not exact 2D truth. Rusanov diffusion and local-inertial model-form errors both contribute. Dry-disk stress does not establish general high-Froude accuracy."
+  },
+  "boundary_replay_gradients": {
+    "checks": [
+      {
+        "perturbation_m_s": 0.0001,
+        "ad_directional": 0.006680867399659344,
+        "central_difference": 0.006680870143667417,
+        "relative_difference": 4.1072631870927893e-07
+      },
+      {
+        "perturbation_m_s": 1e-05,
+        "ad_directional": 0.006680867399659344,
+        "central_difference": 0.006680867399577738,
+        "relative_difference": 1.2214840414704236e-11
+      },
+      {
+        "perturbation_m_s": 1e-06,
+        "ad_directional": 0.006680867399659344,
+        "central_difference": 0.006680867399230794,
+        "relative_difference": 6.41457959447173e-11
+      },
+      {
+        "perturbation_m_s": 1e-07,
+        "ad_directional": 0.006680867399659344,
+        "central_difference": 0.006680867404434965,
+        "relative_difference": 7.148204844211797e-10
+      }
+    ],
+    "steps": 3,
+    "replay_depth_difference_m": 0.0,
+    "max_mass_residual_m3": 3.4416913763379853e-15,
+    "parameter_derivative": "Capacity gradient on the frozen pilot schedule; not the adaptive controller derivative"
+  },
+  "demo": {
+    "steps": 39,
+    "final_time_s": 120.0,
+    "final_max_depth_m": 0.021385798666672718,
+    "min_depth_m": 0.0,
+    "max_cfl": 0.6947073489395406,
+    "max_mass_residual_m3": 2.842170943040401e-14,
+    "mean_squared_depth_loss_m2": 5.450778017098515e-05,
+    "final_max_froude_wet_cells": 0.7609720383629914,
+    "froude_reporting_threshold_m": 0.001,
+    "final_water_ledger": {
+      "time_s": 120.0,
+      "dt_s": 2.5,
+      "volume_m3": 48.69244404195883,
+      "rainfall_m3": 16.74,
+      "drained_m3": 0.2532175619962727,
+      "net_boundary_m3": 32.205661603955086,
+      "roundoff_added_m3": 0.0,
+      "residual_m3": 1.4210854715202004e-14,
+      "raw_residual_m3": 1.4210854715202004e-14,
+      "max_cfl": 0.32750136312076467,
+      "min_depth_m": 0.0,
+      "limited_faces": 24,
+      "water_limited_cells": 0
+    },
+    "scope": "Local-inertial surface routing and local drainage sink; not full sewer hydraulics"
+  },
+  "core_release_acceptance_passed": true,
+  "remaining_outside_release": [
+    "Original Glasgow/North Greenwich dataset-dependent replication",
+    "Unresolved historical 2012 oscillation discrepancy and Roe comparisons",
+    "Full sewer hydraulics, surcharge and receiving-water feedback",
+    "Site calibration and field validation",
+    "Constrained allocation baselines and held-out-event optimization evaluation"
+  ]
+}

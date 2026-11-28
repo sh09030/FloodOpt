@@ -1,0 +1,65 @@
+[
+  {
+    "id": "R1",
+    "source": "/Users/mac/Desktop/FYP/FloodOpt/literature_review/sources/Guo-Leitao-2025-highlighted-drainage-future-work.txt",
+    "sha256": "2ac8cbfd78754920261e0d1d170c4c70e5a5304318a08097681b6de6c654150e",
+    "locator": "Sections 2.1–2.3, pp.126–127; 3.4, p.129; 5–6, pp.131–136.",
+    "assessment": "Targeted full text"
+  },
+  {
+    "id": "R2",
+    "source": "/Users/mac/Desktop/FYP/FloodOpt/literature_review/sources/Inuanda_2026_annotated.txt",
+    "sha256": "7f0fec82865aa22aaeed073fc6bbf7452c14320c8dbf2137d8e5a4dfa5a1e0db",
+    "locator": "Sections 2.4–2.5, PDF pp.4–5; supplied manuscript headed 13 July 2026, stamped arXiv v1 10 July.",
+    "assessment": "Targeted full text"
+  },
+  {
+    "id": "R3",
+    "source": "/Users/mac/Desktop/FYP/FloodOpt/literature_review/sources/Monnier2016_verified.txt",
+    "sha256": "9331b32443ed8d4e61f3abab5b326a9ea06524b0cb158432e7a388ac064f0c6b",
+    "locator": "HAL hal-01344008v2, 2019 deposit of 2016 study; Section 4.4 and Table 1, PDF pp.26–29; Appendix B, pp.33–35.",
+    "assessment": "Targeted full text newly closed"
+  },
+  {
+    "id": "R4",
+    "source": "/Users/mac/Desktop/FYP/FloodOpt/literature_review/sources/Hydrograd2026.txt",
+    "sha256": "febcf0ebee7794f0c7bedf574973eecacfe09b34873c7e6b03294575ce03ecca",
+    "locator": "Sections 2.3–2.6; 4.5–4.6, Table 1, PDF p.22; 5.3, p.25. Preprint v1.",
+    "assessment": "Targeted full text"
+  },
+  {
+    "id": "R5",
+    "source": "/Users/mac/Desktop/FYP/FloodOpt/literature_review/sources/Aegir2026_verified.txt",
+    "sha256": "27a5f9b7546e7b93dc6665484b8eb4fce3582ff8347fa7af73fca609c373b927",
+    "locator": "Sections 3.3, PDF pp.5–6; 4.2.1–4.2.2, pp.11–12; Appendix A.2, pp.21–22. Preprint v1.",
+    "assessment": "Targeted full text newly closed"
+  },
+  {
+    "id": "R6",
+    "source": "/Users/mac/Desktop/FYP/FloodOpt/literature_review/sources/DiffSWE2026.txt",
+    "sha256": "891828248ea4dcf77b2f3b0795cedd622dbe20b761e0f6a85c78b7bb30f0f09c",
+    "locator": "Sections 2.2–2.5, PDF pp.2–4; Section 4, pp.6–9; Section 5, pp.9–10. Preprint v1.",
+    "assessment": "Targeted full text"
+  },
+  {
+    "id": "R7",
+    "source": "/Users/mac/Desktop/FYP/FloodOpt/literature_review/sources/Pujol2022.txt",
+    "sha256": "9186d0b4c7abca712f03e3a51dc0aa9f83d260ebc228a86c4346d7b61deb6d4b",
+    "locator": "Sections 2.2–2.4, pp.6089–6093; 3.3.2, pp.6103–6105; Appendix A, pp.6107–6109.",
+    "assessment": "Targeted full text"
+  },
+  {
+    "id": "R8",
+    "source": "/Users/mac/Desktop/FYP/FloodOpt/literature_review/sources/drainage/martinez2021.txt",
+    "sha256": "6ddaa8d155208d69ecc7e240bc94aef7e22472a479aec1580b19eff0d8dc4f36",
+    "locator": "Section 3.1, PDF pp.4–5; Section 3.3, Eq.13, p.7; Sections 5–6, pp.13–14.",
+    "assessment": "Targeted full text"
+  },
+  {
+    "id": "R9",
+    "source": "/Users/mac/Desktop/FYP/FloodOpt/literature_review/gap_assessment/sources/zhang_mpc_code.py",
+    "sha256": "8bcb1e5512b1519407c7466c212419d06478ce9ad433f6dcb454e06f1d9e0b93",
+    "locator": "Publisher abstract/conclusions; GNN-UDS surrogate/mpc.py, lines 589–597 and 700–709, retrieved 19 Nov 2026.",
+    "assessment": "Partial article and repository"
+  }
+]

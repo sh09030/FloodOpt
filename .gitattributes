@@ -1,0 +1,11 @@
+* text=auto
+*.py text eol=lf
+*.md text eol=lf
+*.json text eol=lf
+# Preserve exported CSV bytes so recorded evidence hashes remain valid.
+*.csv -text
+*.png binary
+*.pdf binary
+*.pptx binary
+*.docx binary
+*.npz binary

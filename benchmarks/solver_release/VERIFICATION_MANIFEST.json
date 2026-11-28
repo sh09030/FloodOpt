@@ -1,0 +1,43 @@
+{
+  "release": "surface-core-1.0",
+  "automated_tests": 54,
+  "passed": true,
+  "independent_review": "Engine/reference and CLI/runner reviewed; important findings fixed with regressions",
+  "pdf_pages": 4,
+  "pdf_visually_inspected": true,
+  "code_sha256": {
+    "differentiable_hydraulics.py": "e9435ff2bc14300b8d94ec2666070409d22c1b0415f722bf7cb1bd6b2ce8cd8b",
+    "hydraulic_solver.py": "72b045dff04215f018525c8197102f3d302ac6381a6cecc5526197844212fb73",
+    "reference_swe.py": "ab89971563dbad4e197959fd5411e6199ba42c44bcaf2c07e78e907907d9c536",
+    "run_solver_release.py": "134e3e0f7236140f4d789c5348b4216182d67fe609554f401c80e3dba8aba273",
+    "test_solver_release.py": "77212e16c93ff835321b1b50730f26042afee51508f3433e1a93d91bad850511",
+    "test_differentiable_hydraulics.py": "dec807c7159e4c80dd8f0e9a6dd4b00b2968993d6c648a968c55b5934289ef06",
+    "test_hydraulic_solver.py": "7c83eeda79cdeabfee99353301ac9032b513466a7212d4f2a9731de33320aa9b",
+    "hydraulic_1d.py": "861e000f1c2c5b84b0540ce0461ab1b819c1ec0f46d985d8449c4f324af5a0fe",
+    "hydraulic_2d.py": "e2224fc902a1856ebd509d65f8953690f53c24797563b4e93e4cf4c1fedbb76c",
+    "one_dimensional_solver.py": "139b0dae20ab9a28e813d20e118a7b3f07d085ce07fb8859d61ea611a8ba524c",
+    "two_cell_verification.py": "e6e289bad3b355744c5fa5c6e8c771522548bb7112a8f414782d81299428fe74",
+    "paper_benchmarks.py": "945303e2533263f3a1f2c3b7947c33bbe9168ea0a3036f9148c6103331a7af23"
+  },
+  "evidence_sha256": {
+    "boundary_replay_gradients.csv": "45e14b8c88d38aa569a8e6dfb0d35dcb855c67f17210b335911fb1c88b01d37a",
+    "dry_disk_24.npz": "24e4535efc97d0c6aabacd0613395cc1bd077fce4d5264aa700464213fd5b1df",
+    "nonlinear_2d.png": "c32ab0abe1e24ffe25d7d7247d32fae0bb5216765b81febcaaa7d43bf2bad7a1",
+    "radial_mound_48.npz": "2fd606a8d97dffef08d55d60f3aac6e46f6d2fdb0fd3b830251ed689c8b80671",
+    "depth_equation.png": "09618123ba5268724ea6904f17c4ba831052e9af24172d923fd073785e6848e9",
+    "results.json": "b8a83be8a46626d662a988bbf2cf7d44a375f05290494913ef5e32ac5f0f84bb",
+    "dry_disk_96.npz": "a1e6385696bdc0476c6a8cd20add2c5c9ff0f79d594c487c7caff8f8a6650828",
+    "reference_ritter.csv": "8af6d76207f6e09937f8e64e16b5a21b8d24b7232dabea4a9569a7c1ef04e792",
+    "radial_mound_96.npz": "5150dcab14f08024adb745131b7a9003aa51526fb34252ac79631b5b52ab0784",
+    "adaptive_pilot_schedule.json": "770b8805fb435a5fb0bb46446990526be6d185a62867debe1996d9ffc6afac12",
+    "loss_equation.png": "199807203411c0df4cbe40b85d25b33fa207fdea54425fab7609b25ee28167f1",
+    "reference_ritter.png": "953d1836c73c88e82c59b73f3e716ed11a2b7c46b91af542462959b1d040e33c",
+    "flux_equation.png": "5a585a5c20c680747c6311ea983ef09eddcec2390cef7c055115a264fbd5b871",
+    "SUPPORTED_SCOPE.json": "1d21027a67ede2f8de0852993e84d37f2fd47a1c2139a6011dde56f8f6021dba",
+    "dry_disk_48.npz": "b789ba959826e83031ddec62b616c5089472731d8cd67c545f1407e692685e6e",
+    "nonlinear_2d.csv": "9183d2030d95d98ed505b468b4af38fa3d4de16585bca012b88df44a90d87c12",
+    "environment.json": "d8f2cb5373e1db9e531f2c2c13c9db7d62cbfe50761e0eb2ebd9c6c3f7b56e7b",
+    "radial_mound_24.npz": "68758b38aae4574544ebfdf93bd891aac369eef8f60b851d8d4319262782d82b",
+    "HYDRAULIC_CORE_RELEASE.pdf": "c236695441027785c78ea3fc731f5877a549021a20fe774ef81bf87cdef49df9"
+  }
+}

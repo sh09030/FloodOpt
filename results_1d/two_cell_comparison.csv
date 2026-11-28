@@ -1,0 +1,7 @@
+case,dt_s,states_compared,max_depth_difference_m,max_discharge_difference_m2_s,check
+unequal,0.2,51,0.0,0.0,PASS
+unequal,0.1,101,0.0,0.0,PASS
+unequal,0.05,201,0.0,0.0,PASS
+equilibrium,0.2,51,0.0,0.0,PASS
+equilibrium,0.1,101,0.0,0.0,PASS
+equilibrium,0.05,201,0.0,0.0,PASS

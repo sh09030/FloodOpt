@@ -1,0 +1,332 @@
+{
+  "search_date": "2026-11-19",
+  "search_type": "Targeted foundation/reference chasing and accessibility search; not exhaustive",
+  "queries": [
+    {
+      "date": "2026-11-19",
+      "engine": "web.run search_query",
+      "query": "Bates de Roo 2000 simple raster based model flood inundation simulation pdf",
+      "relevant_results": [
+        {
+          "title": "A simple raster-based model for flood inundation simulation",
+          "url": "https://www.sciencedirect.com/science/article/pii/S002216940000278X"
+        },
+        {
+          "title": "Journal of Hydrology 236 (2000) 54\u201377 \u2014 primary article PDF",
+          "url": "https://www.catalytics.asia/wp-content/themes/catalytics/flood/Bates%20and%20De%20Roo%202000%20lisfloodI.pdf"
+        }
+      ],
+      "note": "Relevant candidate results from batch; duplicate hits deduplicated here."
+    },
+    {
+      "date": "2026-11-19",
+      "engine": "web.run search_query",
+      "query": "Hunter 2005 adaptive time step solution raster based storage cell modelling pdf",
+      "relevant_results": [
+        {
+          "title": "An adaptive time step solution for raster-based storage cell modelling of floodplain inundation",
+          "url": "https://www.sciencedirect.com/science/article/pii/S0309170805000850"
+        },
+        {
+          "title": "An adaptive time step solution \u2014 author-hosted primary article copy indexed by search",
+          "url": "https://www.academia.edu/4765213/An_adaptive_time_step_solution_for_raster_based_storage_cell_modelling_of_floodplain_inundation"
+        }
+      ],
+      "note": "Relevant candidate results from batch; duplicate hits deduplicated here."
+    },
+    {
+      "date": "2026-11-19",
+      "engine": "web.run search_query",
+      "query": "Neal 2012 evaluating complexity flood inundation models pdf",
+      "relevant_results": [
+        {
+          "title": "How much physical complexity is needed to model flood inundation?",
+          "url": "https://eprints.whiterose.ac.uk/id/eprint/79279/1/Neal_revised.pdf"
+        }
+      ],
+      "note": "Relevant candidate results from batch; duplicate hits deduplicated here."
+    },
+    {
+      "date": "2026-11-19",
+      "engine": "web.run search_query",
+      "query": "Coulthard 2013 integrating LISFLOOD FP CAESAR hydraulic model pdf",
+      "relevant_results": [
+        {
+          "title": "Integrating the LISFLOOD-FP 2D hydrodynamic model with the CAESAR model: implications for modelling landscape evolution",
+          "url": "https://hull-repository.worktribe.com/output/368990"
+        }
+      ],
+      "note": "Relevant candidate results from batch; duplicate hits deduplicated here."
+    },
+    {
+      "date": "2026-11-19",
+      "engine": "web.run search_query",
+      "query": "\"LISFLOOD-FP 8.0\" model pdf Shaw 2021",
+      "relevant_results": [
+        {
+          "title": "LISFLOOD-FP 8.0: the new discontinuous Galerkin shallow-water solver for multi-core CPUs and GPUs",
+          "url": "https://gmd.copernicus.org/articles/14/3577/2021/gmd-14-3577-2021.pdf"
+        }
+      ],
+      "note": "Relevant candidate results from batch; duplicate hits deduplicated here."
+    },
+    {
+      "date": "2026-11-19",
+      "engine": "web.run search_query",
+      "query": "\"An adaptive time step solution\" Hunter 2005 pdf",
+      "relevant_results": [
+        {
+          "title": "An adaptive time step solution for raster-based storage cell modelling of floodplain inundation",
+          "url": "https://www.sciencedirect.com/science/article/pii/S0309170805000850"
+        },
+        {
+          "title": "An adaptive time step solution \u2014 author-hosted primary article copy indexed by search",
+          "url": "https://www.academia.edu/4765213/An_adaptive_time_step_solution_for_raster_based_storage_cell_modelling_of_floodplain_inundation"
+        }
+      ],
+      "note": "Relevant candidate results from batch; duplicate hits deduplicated here."
+    },
+    {
+      "date": "2026-11-19",
+      "engine": "web.run search_query",
+      "query": "\"Integrating the LISFLOOD\" Coulthard pdf 2013",
+      "relevant_results": [
+        {
+          "title": "Integrating the LISFLOOD-FP 2D hydrodynamic model with the CAESAR model: implications for modelling landscape evolution",
+          "url": "https://hull-repository.worktribe.com/output/368990"
+        }
+      ],
+      "note": "Relevant candidate results from batch; duplicate hits deduplicated here."
+    },
+    {
+      "date": "2026-11-19",
+      "engine": "web.run search_query",
+      "query": "Hunter Horritt Bates Wilson Werner 2005 adaptive time step pdf bristol",
+      "relevant_results": [
+        {
+          "title": "An adaptive time step solution for raster-based storage cell modelling of floodplain inundation",
+          "url": "https://www.sciencedirect.com/science/article/pii/S0309170805000850"
+        },
+        {
+          "title": "An adaptive time step solution \u2014 author-hosted primary article copy indexed by search",
+          "url": "https://www.academia.edu/4765213/An_adaptive_time_step_solution_for_raster_based_storage_cell_modelling_of_floodplain_inundation"
+        }
+      ],
+      "note": "Relevant candidate results from batch; duplicate hits deduplicated here."
+    },
+    {
+      "date": "2026-11-19",
+      "engine": "web.run search_query",
+      "query": "Neal Fewtrell Trigg 2009 Parallelisation storage cell flood models OpenMP pdf",
+      "relevant_results": [
+        {
+          "title": "Parallelisation of storage cell flood models using OpenMP",
+          "url": "https://www.sciencedirect.com/science/article/abs/pii/S1364815208002363"
+        }
+      ],
+      "note": "Relevant candidate results from batch; duplicate hits deduplicated here."
+    },
+    {
+      "date": "2026-11-19",
+      "engine": "web.run search_query",
+      "query": "Horritt Bates 2002 Evaluation 1-D 2-D numerical models predicting river flood inundation pdf",
+      "relevant_results": [
+        {
+          "title": "Evaluation of 1D and 2D numerical models for predicting river flood inundation",
+          "url": "https://www.sciencedirect.com/science/article/pii/S002216940200121X"
+        },
+        {
+          "title": "Evaluation of 1D and 2D numerical models \u2014 primary article PDF",
+          "url": "https://repository.geologyscience.ru/bitstreams/19fc9c9d-b194-454a-adb3-85c1c188a690/download"
+        }
+      ],
+      "note": "Relevant candidate results from batch; duplicate hits deduplicated here."
+    },
+    {
+      "date": "2026-11-19",
+      "engine": "web.run search_query",
+      "query": "\"Hunter\" \"2005.03.007\" pdf",
+      "relevant_results": [
+        {
+          "title": "An adaptive time step solution for raster-based storage cell modelling of floodplain inundation",
+          "url": "https://www.sciencedirect.com/science/article/pii/S0309170805000850"
+        },
+        {
+          "title": "An adaptive time step solution \u2014 author-hosted primary article copy indexed by search",
+          "url": "https://www.academia.edu/4765213/An_adaptive_time_step_solution_for_raster_based_storage_cell_modelling_of_floodplain_inundation"
+        }
+      ],
+      "note": "Relevant returned/located candidate links recorded; this is not the complete search-engine result list. Multi-query batches return combined results, so attribution within a batch is approximate. The shortened DOI query returned many unrelated papers and was not used as substantive evidence."
+    },
+    {
+      "date": "2026-11-19",
+      "engine": "web.run search_query",
+      "query": "\"Integrating\" \"Coulthard\" \"esp.3478\" pdf fulltext",
+      "relevant_results": [
+        {
+          "title": "Integrating the LISFLOOD-FP 2D hydrodynamic model with the CAESAR model: implications for modelling landscape evolution",
+          "url": "https://hull-repository.worktribe.com/output/368990"
+        }
+      ],
+      "note": "Relevant candidate results from batch; duplicate hits deduplicated here."
+    },
+    {
+      "date": "2026-11-19",
+      "engine": "web.run search_query",
+      "query": "\"An adaptive time step solution\" filetype:pdf",
+      "relevant_results": [
+        {
+          "title": "An adaptive time step solution for raster-based storage cell modelling of floodplain inundation",
+          "url": "https://www.sciencedirect.com/science/article/pii/S0309170805000850"
+        },
+        {
+          "title": "An adaptive time step solution \u2014 author-hosted primary article copy indexed by search",
+          "url": "https://www.academia.edu/4765213/An_adaptive_time_step_solution_for_raster_based_storage_cell_modelling_of_floodplain_inundation"
+        }
+      ],
+      "note": "Relevant candidate results from batch; duplicate hits deduplicated here."
+    },
+    {
+      "date": "2026-11-19",
+      "engine": "web.run search_query",
+      "query": "\"An adaptive time step solution for raster-based\" pdf Hunter",
+      "relevant_results": [
+        {
+          "title": "An adaptive time step solution for raster-based storage cell modelling of floodplain inundation",
+          "url": "https://www.sciencedirect.com/science/article/pii/S0309170805000850"
+        },
+        {
+          "title": "An adaptive time step solution \u2014 author-hosted primary article copy indexed by search",
+          "url": "https://www.academia.edu/4765213/An_adaptive_time_step_solution_for_raster_based_storage_cell_modelling_of_floodplain_inundation"
+        }
+      ],
+      "note": "Relevant candidate results from batch; duplicate hits deduplicated here."
+    },
+    {
+      "date": "2026-11-19",
+      "engine": "web.run search_query",
+      "query": "\"Integrating the LISFLOOD-FP\" \"pdf\" Coulthard -site:researchgate.net -site:sciencedirect.com",
+      "relevant_results": [
+        {
+          "title": "Integrating the LISFLOOD-FP 2D hydrodynamic model with the CAESAR model: implications for modelling landscape evolution",
+          "url": "https://hull-repository.worktribe.com/output/368990"
+        }
+      ],
+      "note": "Relevant candidate results from batch; duplicate hits deduplicated here."
+    },
+    {
+      "date": "2026-11-19",
+      "engine": "web.run search_query",
+      "query": "\"Hunter\" \"adaptive time\" \"catalytics\"",
+      "relevant_results": [
+        {
+          "title": "An adaptive time step solution for raster-based storage cell modelling of floodplain inundation",
+          "url": "https://www.sciencedirect.com/science/article/pii/S0309170805000850"
+        },
+        {
+          "title": "An adaptive time step solution \u2014 author-hosted primary article copy indexed by search",
+          "url": "https://www.academia.edu/4765213/An_adaptive_time_step_solution_for_raster_based_storage_cell_modelling_of_floodplain_inundation"
+        }
+      ],
+      "note": "Relevant candidate results from batch; duplicate hits deduplicated here."
+    },
+    {
+      "date": "2026-11-19",
+      "engine": "web.run search_query",
+      "query": "\"Predicting floodplain inundation\" \"825\" \"doi\"",
+      "relevant_results": [
+        {
+          "title": "Predicting floodplain inundation: raster-based modelling versus the finite-element approach",
+          "url": "https://onlinelibrary.wiley.com/doi/10.1002/hyp.188"
+        },
+        {
+          "title": "Predicting floodplain inundation \u2014 primary article PDF",
+          "url": "https://catalytics.asia/wp-content/themes/catalytics/flood/Horritt%20and%20Bates%202001.pdf"
+        }
+      ],
+      "note": "Relevant candidate results from batch; duplicate hits deduplicated here."
+    }
+  ],
+  "retrievals": [
+    {
+      "date": "2026-11-19",
+      "url": "https://www.catalytics.asia/wp-content/themes/catalytics/flood/Bates%20and%20De%20Roo%202000%20lisfloodI.pdf",
+      "title": "A simple raster-based model for flood inundation simulation",
+      "status": "Downloaded PDF; extracted text preserved with PDF page markers",
+      "local_path": "/Users/mac/Desktop/FYP/FloodOpt/literature_review/sources/BatesDeRoo2000.pdf",
+      "decision": "Included primary full-text evidence"
+    },
+    {
+      "date": "2026-11-19",
+      "url": "https://eprints.whiterose.ac.uk/id/eprint/79279/1/Neal_revised.pdf",
+      "title": "How much physical complexity is needed to model flood inundation?",
+      "status": "Downloaded PDF; extracted text preserved with PDF page markers",
+      "local_path": "/Users/mac/Desktop/FYP/FloodOpt/literature_review/sources/Neal2012.pdf",
+      "decision": "Included primary full-text evidence"
+    },
+    {
+      "date": "2026-11-19",
+      "url": "https://gmd.copernicus.org/articles/14/3577/2021/gmd-14-3577-2021.pdf",
+      "title": "LISFLOOD-FP 8.0: the new discontinuous Galerkin shallow-water solver for multi-core CPUs and GPUs",
+      "status": "Downloaded PDF; extracted text preserved with PDF page markers",
+      "local_path": "/Users/mac/Desktop/FYP/FloodOpt/literature_review/sources/Shaw2021.pdf",
+      "decision": "Included primary full-text evidence"
+    },
+    {
+      "date": "2026-11-19",
+      "url": "https://repository.geologyscience.ru/bitstreams/19fc9c9d-b194-454a-adb3-85c1c188a690/download",
+      "title": "Evaluation of 1D and 2D numerical models for predicting river flood inundation",
+      "status": "Downloaded PDF; extracted text preserved with PDF page markers",
+      "local_path": "/Users/mac/Desktop/FYP/FloodOpt/literature_review/sources/HorrittBates2002.pdf",
+      "decision": "Included primary full-text evidence"
+    },
+    {
+      "date": "2026-11-19",
+      "url": "https://catalytics.asia/wp-content/themes/catalytics/flood/Horritt%20and%20Bates%202001.pdf",
+      "title": "Predicting floodplain inundation: raster-based modelling versus the finite-element approach",
+      "status": "Downloaded PDF; extracted text preserved with PDF page markers",
+      "local_path": "/Users/mac/Desktop/FYP/FloodOpt/literature_review/sources/HorrittBates2001.pdf",
+      "decision": "Included primary full-text evidence"
+    },
+    {
+      "date": "2026-11-19",
+      "url": "https://hull-repository.worktribe.com/output/368990",
+      "title": "Integrating the LISFLOOD-FP 2D hydrodynamic model with the CAESAR model: implications for modelling landscape evolution",
+      "status": "urllib download403; web.open403; indexed repository metadata/abstract available",
+      "decision": "Context only, not full-text evidence"
+    },
+    {
+      "date": "2026-11-19",
+      "url": "https://www.academia.edu/4765213/An_adaptive_time_step_solution_for_raster_based_storage_cell_modelling_of_floodplain_inundation",
+      "title": "An adaptive time step solution for raster-based storage cell modelling of floodplain inundation",
+      "status": "urllib download403; search-indexed primary article extracts available",
+      "decision": "Method context only, no complete full-text appraisal"
+    },
+    {
+      "date": "2026-11-19",
+      "url": "https://www.researchgate.net/profile/Jorge-Ramirez-3/publication/259537863_Integrating_the_LISFLOOD-FP_2D_hydrodynamic_model_with_the_CAESAR_model_implications_for_modelling_landscape_evolution/links/5a932ca60f7e9ba4296f4bc1/Integrating-the-LISFLOOD-FP-2D-hydrodynamic-model-with-the-CAESAR-model-implications-for-modelling-landscape-evolution.pdf",
+      "title": "Integrating the LISFLOOD-FP 2D hydrodynamic model with the CAESAR model: implications for modelling landscape evolution",
+      "status": "urllib download403",
+      "decision": "Unavailable"
+    },
+    {
+      "date": "2026-11-19",
+      "url": "https://www.sciencedirect.com/science/article/abs/pii/S1364815208002363",
+      "title": "Parallelisation of storage cell flood models using OpenMP",
+      "status": "Publisher abstract and repository metadata located; no complete PDF retrieval attempted after sufficient primary full texts obtained",
+      "decision": "Candidate not included in substantive synthesis; timing claims from other publications not treated as direct reading"
+    }
+  ],
+  "local_reference_reading": [
+    "Bates2010 supplied PDF/text",
+    "de Almeida2012 supplied PDF/text",
+    "de Almeida2013 supplied PDF/text"
+  ],
+  "screening_summary": {
+    "full_text_primary_included": 8,
+    "additional_full_texts_retrieved": 5,
+    "access_limited_context": 2,
+    "other_candidate_not_appraised": 1
+  },
+  "provenance_note": "URLs and outcomes recorded from actual calls. Queries are exact. Relevant result titles/URLs are a compact reconstruction, not a saved complete ranked export."
+}

@@ -1,0 +1,19 @@
+{
+  "date": "2026-11-19",
+  "comparators": 12,
+  "targeted_fulltexts": 8,
+  "limited_comparators": 4,
+  "newly_closed_local_assessments": [
+    "Monnier2016",
+    "Aegir2026"
+  ],
+  "fulltext_queue_closed": false,
+  "strong_absence_claim_supported": false,
+  "status": "Candidate evidence gap; no new numerical experiments",
+  "preserves_original_review_counts": true,
+  "query_logs": [
+    "gap_search_1.json",
+    "gap_search_2.json",
+    "gap_search_3.json"
+  ]
+}

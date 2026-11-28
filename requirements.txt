@@ -1,0 +1,4 @@
+# Tested simulation and verification environment: Python 3.9.6, macOS arm64 CPU.
+torch==2.8.0
+numpy==2.0.2
+matplotlib==3.9.4

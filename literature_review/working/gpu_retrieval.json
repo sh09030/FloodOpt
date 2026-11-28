@@ -1,0 +1,915 @@
+[
+  {
+    "record_id": "OA0697",
+    "title": "2D shallow water GPU parallelized scheme for high resolution real-field flood simulations",
+    "status": "not_retrieved",
+    "attempts": [],
+    "reason": "No indexed direct PDF link; repository follow-up required",
+    "landing_urls": [
+      "https://doi.org/10.1201/b17133-86"
+    ],
+    "date": "2026-11-19T13:23:55.716659+00:00"
+  },
+  {
+    "record_id": "OA0698",
+    "title": "Shallow Water Simulations on Multiple GPUs",
+    "status": "not_retrieved",
+    "attempts": [],
+    "reason": "No indexed direct PDF link; repository follow-up required",
+    "landing_urls": [
+      "https://doi.org/10.1007/978-3-642-28145-7_6"
+    ],
+    "date": "2026-11-19T13:23:55.716841+00:00"
+  },
+  {
+    "record_id": "OA0699",
+    "title": "Efficient shallow water simulations on GPUs: Implementation, visualization, verification, and validation",
+    "status": "not_retrieved",
+    "attempts": [],
+    "reason": "No indexed direct PDF link; repository follow-up required",
+    "landing_urls": [
+      "https://doi.org/10.1016/j.compfluid.2011.10.012"
+    ],
+    "date": "2026-11-19T13:23:55.716850+00:00"
+  },
+  {
+    "record_id": "OA0700",
+    "title": "GPU-enhanced Finite Volume Shallow Water solver for fast flood simulations",
+    "status": "not_retrieved",
+    "attempts": [],
+    "reason": "No indexed direct PDF link; repository follow-up required",
+    "landing_urls": [
+      "https://doi.org/10.1016/j.envsoft.2014.02.003"
+    ],
+    "date": "2026-11-19T13:23:55.716915+00:00"
+  },
+  {
+    "record_id": "OA0701",
+    "title": "GPU Accelerated Discontinuous Galerkin Methods for Shallow Water Equations",
+    "status": "retrieved_unassessed",
+    "path": "/Users/mac/Desktop/FYP/FloodOpt/literature_review/sources/gpu/OA0701.pdf",
+    "text_path": "/Users/mac/Desktop/FYP/FloodOpt/literature_review/sources/gpu/OA0701.txt",
+    "attempts": [
+      {
+        "url": "https://arxiv.org/pdf/1403.1661",
+        "status": "PDF retrieved",
+        "bytes": 2391581
+      }
+    ],
+    "date": "2026-11-19T13:24:07.507502+00:00"
+  },
+  {
+    "record_id": "OA0702",
+    "title": "A GPU-Accelerated Shallow-Water Scheme for Surface Runoff Simulations",
+    "status": "not_retrieved",
+    "attempts": [
+      {
+        "url": "https://www.mdpi.com/2073-4441/12/3/637/pdf?version=1584365065",
+        "status": "HTTP Error 403: Forbidden"
+      }
+    ],
+    "reason": "No accessible PDF from indexed repository links",
+    "landing_urls": [
+      "http://dx.doi.org/10.3390/w12030637",
+      "https://www.openaccessrepository.it/record/155532",
+      "https://doi.org/10.5281/zenodo.155532"
+    ],
+    "date": "2026-11-19T13:23:56.466772+00:00"
+  },
+  {
+    "record_id": "OA0703",
+    "title": "Efficient Shallow Water Simulations on GPUs",
+    "status": "not_retrieved",
+    "attempts": [],
+    "reason": "No indexed direct PDF link; repository follow-up required",
+    "landing_urls": [
+      "https://hgpu.org/?p=6361"
+    ],
+    "date": "2026-11-19T13:23:55.717169+00:00"
+  },
+  {
+    "record_id": "OA0704",
+    "title": "A multi\u2010GPU shallow\u2010water simulation with transport of contaminants",
+    "status": "not_retrieved",
+    "attempts": [
+      {
+        "url": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1002/cpe.2917",
+        "status": "HTTP Error 403: Forbidden"
+      }
+    ],
+    "reason": "No accessible PDF from indexed repository links",
+    "landing_urls": [
+      "https://doi.org/10.1002/cpe.2917",
+      "http://hdl.handle.net/2183/28938",
+      "https://zenodo.org/record/3409415"
+    ],
+    "date": "2026-11-19T13:23:55.811322+00:00"
+  },
+  {
+    "record_id": "OA0705",
+    "title": "Shallow Water Simulation on GPUs for Sparse Domains",
+    "status": "not_retrieved",
+    "attempts": [],
+    "reason": "No indexed direct PDF link; repository follow-up required",
+    "landing_urls": [
+      "https://doi.org/10.1007/978-3-642-33134-3_71",
+      "http://citeseerx.ist.psu.edu/viewdoc/summary?doi=10.1.1.464.7449"
+    ],
+    "date": "2026-11-19T13:23:55.717273+00:00"
+  },
+  {
+    "record_id": "OA0706",
+    "title": "GPU computing for shallow water flow simulation based on finite volume schemes",
+    "status": "not_retrieved",
+    "attempts": [
+      {
+        "url": "https://www.sciencedirect.com/science/article/pii/S1631072110002147/pdf",
+        "status": "HTTP Error 403: Forbidden"
+      }
+    ],
+    "reason": "No accessible PDF from indexed repository links",
+    "landing_urls": [
+      "https://doi.org/10.1016/j.crme.2010.12.004",
+      "https://comptes-rendus.academie-sciences.fr/mecanique/articles/10.1016/j.crme.2010.12.004/",
+      "https://comptes-rendus.academie-sciences.fr/mecanique/articles/10.1016/j.crme.2010.12.004/"
+    ],
+    "date": "2026-11-19T13:23:56.042273+00:00"
+  },
+  {
+    "record_id": "OA0707",
+    "title": "A non-uniform efficient grid type for GPU-parallel Shallow Water Equations models",
+    "status": "not_retrieved",
+    "attempts": [],
+    "reason": "No indexed direct PDF link; repository follow-up required",
+    "landing_urls": [
+      "https://doi.org/10.1016/j.envsoft.2016.11.012"
+    ],
+    "date": "2026-11-19T13:23:55.717336+00:00"
+  },
+  {
+    "record_id": "OA0708",
+    "title": "A GPU-accelerated smoothed particle hydrodynamics (SPH) model for the shallow water equations",
+    "status": "not_retrieved",
+    "attempts": [],
+    "reason": "No indexed direct PDF link; repository follow-up required",
+    "landing_urls": [
+      "https://doi.org/10.1016/j.envsoft.2015.10.002",
+      "https://research.birmingham.ac.uk/en/publications/44000175-cc29-4766-9265-2a9208ab274b",
+      "https://doi.org/10.25405/ncl.34305057",
+      "https://doi.org/10.25405/ncl.34305057.v1"
+    ],
+    "date": "2026-11-19T13:23:55.717391+00:00"
+  },
+  {
+    "record_id": "OA0709",
+    "title": "Efficient GPU-Implementation of Adaptive Mesh Refinement for the Shallow-Water Equations",
+    "status": "not_retrieved",
+    "attempts": [],
+    "reason": "No indexed direct PDF link; repository follow-up required",
+    "landing_urls": [
+      "https://doi.org/10.1007/s10915-014-9883-4"
+    ],
+    "date": "2026-11-19T13:23:55.717396+00:00"
+  },
+  {
+    "record_id": "OA0710",
+    "title": "SW2D-GPU: A two-dimensional shallow water model accelerated by GPGPU",
+    "status": "not_retrieved",
+    "attempts": [],
+    "reason": "No indexed direct PDF link; repository follow-up required",
+    "landing_urls": [
+      "https://doi.org/10.1016/j.envsoft.2021.105205"
+    ],
+    "date": "2026-11-19T13:23:55.717399+00:00"
+  },
+  {
+    "record_id": "OA0711",
+    "title": "GPU implementation of the 2D shallow water equations for the simulation of rainfall/runoff events",
+    "status": "not_retrieved",
+    "attempts": [],
+    "reason": "No indexed direct PDF link; repository follow-up required",
+    "landing_urls": [
+      "https://doi.org/10.1007/s12665-015-4215-z"
+    ],
+    "date": "2026-11-19T13:23:55.717443+00:00"
+  },
+  {
+    "record_id": "OA0712",
+    "title": "A GPU-based 2D shallow water quality model",
+    "status": "retrieved_unassessed",
+    "path": "/Users/mac/Desktop/FYP/FloodOpt/literature_review/sources/gpu/OA0712.pdf",
+    "text_path": "/Users/mac/Desktop/FYP/FloodOpt/literature_review/sources/gpu/OA0712.txt",
+    "attempts": [
+      {
+        "url": "https://iwaponline.com/jh/article-pdf/22/5/1182/761254/jh0221182.pdf",
+        "status": "HTTP Error 403: Forbidden"
+      },
+      {
+        "url": "https://digital.csic.es/bitstream/10261/311690/1/GPU%202D%20shallow%20water_2020.pdf",
+        "status": "<urlopen error [Errno 54] Connection reset by peer>"
+      },
+      {
+        "url": "https://www.osti.gov/servlets/purl/1671400",
+        "status": "PDF retrieved",
+        "bytes": 4949900
+      }
+    ],
+    "date": "2026-11-19T13:24:26.416735+00:00"
+  },
+  {
+    "record_id": "OA0713",
+    "title": "Auto-tuning Shallow water simulations on GPUs",
+    "status": "not_retrieved",
+    "attempts": [],
+    "reason": "No indexed direct PDF link; repository follow-up required",
+    "landing_urls": [
+      "http://hdl.handle.net/10852/42137",
+      "https://www.duo.uio.no/bitstream/10852/42137/1/andrebam_master.pdf"
+    ],
+    "date": "2026-11-19T13:23:55.717519+00:00"
+  },
+  {
+    "record_id": "OA0714",
+    "title": "A local time stepping algorithm for GPU-accelerated 2D shallow water models",
+    "status": "not_retrieved",
+    "attempts": [],
+    "reason": "No indexed direct PDF link; repository follow-up required",
+    "landing_urls": [
+      "https://doi.org/10.1016/j.advwatres.2017.11.023"
+    ],
+    "date": "2026-11-19T13:23:55.717555+00:00"
+  },
+  {
+    "record_id": "OA0715",
+    "title": "Suitability of Shallow Water Solving Methods for GPU Acceleration",
+    "status": "not_retrieved",
+    "attempts": [],
+    "reason": "No indexed direct PDF link; repository follow-up required",
+    "landing_urls": [
+      "http://resolver.tudelft.nl/uuid:bec8d3b2-f8d0-4cd1-8178-d5abaa2a4de9",
+      "https://repository.tudelft.nl/islandora/object/uuid%3Abec8d3b2-f8d0-4cd1-8178-d5abaa2a4de9"
+    ],
+    "date": "2026-11-19T13:23:55.717560+00:00"
+  },
+  {
+    "record_id": "OA0716",
+    "title": "GPU accelerated lattice Boltzmann model for shallow water flow and mass transport",
+    "status": "not_retrieved",
+    "attempts": [],
+    "reason": "No indexed direct PDF link; repository follow-up required",
+    "landing_urls": [
+      "https://doi.org/10.1002/nme.3066",
+      "https://repository.lsu.edu/civil_engineering_pubs/1151"
+    ],
+    "date": "2026-11-19T13:23:55.717607+00:00"
+  },
+  {
+    "record_id": "OA0717",
+    "title": "A GPU Implementation for Two-Dimensional Shallow Water Modeling",
+    "status": "retrieved_unassessed",
+    "path": "/Users/mac/Desktop/FYP/FloodOpt/literature_review/sources/gpu/OA0717.pdf",
+    "text_path": "/Users/mac/Desktop/FYP/FloodOpt/literature_review/sources/gpu/OA0717.txt",
+    "attempts": [
+      {
+        "url": "https://arxiv.org/pdf/1309.1230",
+        "status": "PDF retrieved",
+        "bytes": 213093
+      }
+    ],
+    "date": "2026-11-19T13:23:56.642774+00:00"
+  },
+  {
+    "record_id": "OA0718",
+    "title": "LISFLOOD-FP 8.0: the new discontinuous Galerkin shallow-water solver for multi-core CPUs and GPUs",
+    "status": "retrieved_unassessed",
+    "path": "/Users/mac/Desktop/FYP/FloodOpt/literature_review/sources/gpu/OA0718.pdf",
+    "text_path": "/Users/mac/Desktop/FYP/FloodOpt/literature_review/sources/gpu/OA0718.txt",
+    "attempts": [
+      {
+        "url": "https://gmd.copernicus.org/articles/14/3577/2021/gmd-14-3577-2021.pdf",
+        "status": "PDF retrieved",
+        "bytes": 9958366
+      }
+    ],
+    "date": "2026-11-19T13:24:17.841764+00:00"
+  },
+  {
+    "record_id": "OA0720",
+    "title": "Multi-GPU parallelization of shallow water modelling on unstructured meshes",
+    "status": "not_retrieved",
+    "attempts": [],
+    "reason": "No indexed direct PDF link; repository follow-up required",
+    "landing_urls": [
+      "https://doi.org/10.1016/j.jhydrol.2025.133105"
+    ],
+    "date": "2026-11-19T13:23:55.717830+00:00"
+  },
+  {
+    "record_id": "OA0721",
+    "title": "High-Order Schemes for the Shallow Water Equations on GPUs",
+    "status": "not_retrieved",
+    "attempts": [],
+    "reason": "No indexed direct PDF link; repository follow-up required",
+    "landing_urls": [
+      "http://hdl.handle.net/11250/253145",
+      "http://hdl.handle.net/11250/253145",
+      "https://brage.bibsys.no/xmlui/handle/11250/253145"
+    ],
+    "date": "2026-11-19T13:23:55.717836+00:00"
+  },
+  {
+    "record_id": "OA0722",
+    "title": "GPU driven acceleration for solving the shallow water equation",
+    "status": "not_retrieved",
+    "attempts": [],
+    "reason": "No indexed direct PDF link; repository follow-up required",
+    "landing_urls": [
+      "http://t2r2.star.titech.ac.jp/cgi-bin/publicationinfo.cgi?q_publication_content_number=CTT100615157"
+    ],
+    "date": "2026-11-19T13:23:55.717840+00:00"
+  },
+  {
+    "record_id": "OA0723",
+    "title": "A GPU-Accelerated and LTS-Based Finite Volume Shallow Water Model",
+    "status": "not_retrieved",
+    "attempts": [
+      {
+        "url": "https://www.mdpi.com/2073-4441/14/6/922/pdf?version=1647358775",
+        "status": "HTTP Error 403: Forbidden"
+      }
+    ],
+    "reason": "No accessible PDF from indexed repository links",
+    "landing_urls": [
+      "https://doi.org/10.3390/w14060922"
+    ],
+    "date": "2026-11-19T13:23:56.459623+00:00"
+  },
+  {
+    "record_id": "OA0724",
+    "title": "Explicit Shallow Water Simulations on GPUs: Guidelines and Best Practices",
+    "status": "not_retrieved",
+    "attempts": [],
+    "reason": "No indexed direct PDF link; repository follow-up required",
+    "landing_urls": [
+      "https://hgpu.org/?p=7816"
+    ],
+    "date": "2026-11-19T13:23:55.717874+00:00"
+  },
+  {
+    "record_id": "OA0725",
+    "title": "Benchmarking multi-GPU communication using the shallow water equations",
+    "status": "not_retrieved",
+    "attempts": [],
+    "reason": "No indexed direct PDF link; repository follow-up required",
+    "landing_urls": [
+      "https://doi.org/10.1504/ijbdi.2015.070596"
+    ],
+    "date": "2026-11-19T13:23:55.717878+00:00"
+  },
+  {
+    "record_id": "OA0727",
+    "title": "Integration of a Levee Breach Erosion Model in a GPU\u2010Accelerated 2D Shallow Water Equations Code",
+    "status": "not_retrieved",
+    "attempts": [
+      {
+        "url": "https://agupubs.onlinelibrary.wiley.com/doi/pdfdirect/10.1029/2018WR023826",
+        "status": "HTTP Error 403: Forbidden"
+      }
+    ],
+    "reason": "No accessible PDF from indexed repository links",
+    "landing_urls": [
+      "https://doi.org/10.1029/2018wr023826"
+    ],
+    "date": "2026-11-19T13:23:55.788353+00:00"
+  },
+  {
+    "record_id": "OA0728",
+    "title": "Internal boundary conditions for a GPU-accelerated 2D shallow water model: Implementation and applications",
+    "status": "not_retrieved",
+    "attempts": [],
+    "reason": "No indexed direct PDF link; repository follow-up required",
+    "landing_urls": [
+      "https://doi.org/10.1016/j.advwatres.2020.103525"
+    ],
+    "date": "2026-11-19T13:23:55.717908+00:00"
+  },
+  {
+    "record_id": "OA0729",
+    "title": "Accelerated numerical modeling of shallow water flows with MPI, OpenACC, and GPUs",
+    "status": "not_retrieved",
+    "attempts": [],
+    "reason": "No indexed direct PDF link; repository follow-up required",
+    "landing_urls": [
+      "https://doi.org/10.1016/j.envsoft.2024.106141"
+    ],
+    "date": "2026-11-19T13:23:55.717912+00:00"
+  },
+  {
+    "record_id": "OA0730",
+    "title": "622 GPU driven acceleration for solving the Shallow Water Equation",
+    "status": "retrieved_unassessed",
+    "path": "/Users/mac/Desktop/FYP/FloodOpt/literature_review/sources/gpu/OA0730.pdf",
+    "text_path": "/Users/mac/Desktop/FYP/FloodOpt/literature_review/sources/gpu/OA0730.txt",
+    "attempts": [
+      {
+        "url": "https://www.jstage.jst.go.jp/article/jsmecmd/2008.21/0/2008.21_554/_pdf",
+        "status": "PDF retrieved",
+        "bytes": 257949
+      }
+    ],
+    "date": "2026-11-19T13:24:01.805907+00:00"
+  },
+  {
+    "record_id": "OA0731",
+    "title": "Enabling Performance Portability for Shallow Water Equations on CPUs, GPUs, and FPGAs with SYCL",
+    "status": "not_retrieved",
+    "attempts": [],
+    "reason": "No indexed direct PDF link; repository follow-up required",
+    "landing_urls": [
+      "https://doi.org/10.1145/3659914.3659925"
+    ],
+    "date": "2026-11-19T13:23:55.788396+00:00"
+  },
+  {
+    "record_id": "OA0733",
+    "title": "A GPU-enabled finite volume solver for large shallow water simulations",
+    "status": "retrieved_unassessed",
+    "path": "/Users/mac/Desktop/FYP/FloodOpt/literature_review/sources/gpu/OA0733.pdf",
+    "text_path": "/Users/mac/Desktop/FYP/FloodOpt/literature_review/sources/gpu/OA0733.txt",
+    "attempts": [
+      {
+        "url": "https://arxiv.org/pdf/1807.00672",
+        "status": "PDF retrieved",
+        "bytes": 656972
+      }
+    ],
+    "date": "2026-11-19T13:23:56.937931+00:00"
+  },
+  {
+    "record_id": "OA0734",
+    "title": "Load-balancing multi-GPU shallow water simulations on small clusters",
+    "status": "not_retrieved",
+    "attempts": [],
+    "reason": "No indexed direct PDF link; repository follow-up required",
+    "landing_urls": [
+      "http://hdl.handle.net/10852/41603",
+      "https://www.duo.uio.no/bitstream/10852/41603/1/Skevik-Gorm-Master.pdf"
+    ],
+    "date": "2026-11-19T13:23:55.811357+00:00"
+  },
+  {
+    "record_id": "OA0735",
+    "title": "Multi-Device Shallow Water Simulations on CPUs, GPUs, and FPGAs with SYCL",
+    "status": "not_retrieved",
+    "attempts": [],
+    "reason": "No indexed direct PDF link; repository follow-up required",
+    "landing_urls": [
+      "https://doi.org/10.1145/3815572.3815757"
+    ],
+    "date": "2026-11-19T13:23:55.811363+00:00"
+  },
+  {
+    "record_id": "OA0737",
+    "title": "GPU Acceleration of the Discontinuous Galerkin Shallow Water Equation Model with OpenACC",
+    "status": "retrieved_unassessed",
+    "path": "/Users/mac/Desktop/FYP/FloodOpt/literature_review/sources/gpu/OA0737.pdf",
+    "text_path": "/Users/mac/Desktop/FYP/FloodOpt/literature_review/sources/gpu/OA0737.txt",
+    "attempts": [
+      {
+        "url": "https://arxiv.org/pdf/2508.21208",
+        "status": "PDF retrieved",
+        "bytes": 3005409
+      }
+    ],
+    "date": "2026-11-19T13:24:02.899857+00:00"
+  },
+  {
+    "record_id": "OA0738",
+    "title": "Performance-Portable implementation of the shallow water equations on CPUs, GPUs, and FPGAs",
+    "status": "not_retrieved",
+    "attempts": [],
+    "reason": "No indexed direct PDF link; repository follow-up required",
+    "landing_urls": [
+      "https://doi.org/10.1145/3731125.3731134"
+    ],
+    "date": "2026-11-19T13:23:56.042311+00:00"
+  },
+  {
+    "record_id": "OA0739",
+    "title": "Efficient non-uniform grid for GPU-parallel Shallow Water Equations models",
+    "status": "not_retrieved",
+    "attempts": [],
+    "reason": "No indexed direct PDF link; repository follow-up required",
+    "landing_urls": [
+      "https://doi.org/10.1201/9781315644479-47"
+    ],
+    "date": "2026-11-19T13:23:56.042322+00:00"
+  },
+  {
+    "record_id": "OA0741",
+    "title": "A GPU-accelerated DOT scheme for the coupled 2D shallow water and Exner equations",
+    "status": "not_retrieved",
+    "attempts": [
+      {
+        "url": "https://www.sciencedirect.com/science/article/pii/S0045793026000927/pdf",
+        "status": "HTTP Error 403: Forbidden"
+      }
+    ],
+    "reason": "No accessible PDF from indexed repository links",
+    "landing_urls": [
+      "https://doi.org/10.1016/j.compfluid.2026.107050"
+    ],
+    "date": "2026-11-19T13:23:56.083974+00:00"
+  },
+  {
+    "record_id": "OA0742",
+    "title": "A two-dimensional shallow water model based on multi-GPU parallel computing",
+    "status": "not_retrieved",
+    "attempts": [],
+    "reason": "No indexed direct PDF link; repository follow-up required",
+    "landing_urls": [
+      "https://doi.org/10.1007/s42241-026-0079-9"
+    ],
+    "date": "2026-11-19T13:23:56.084013+00:00"
+  },
+  {
+    "record_id": "OA0743",
+    "title": "Accelerating flash flood simulations: An efficient GPU implementation for a slim shallow water solver",
+    "status": "not_retrieved",
+    "attempts": [],
+    "reason": "No indexed direct PDF link; repository follow-up required",
+    "landing_urls": [
+      "https://doi.org/10.1016/j.envsoft.2024.106030",
+      "http://tubiblio.ulb.tu-darmstadt.de/161938/",
+      "https://tuprints.ulb.tu-darmstadt.de/handle/tuda/15577"
+    ],
+    "date": "2026-11-19T13:23:56.084026+00:00"
+  },
+  {
+    "record_id": "OA0744",
+    "title": "An augmented HLLEM ADER numerical model parallel on GPU for the porous Shallow Water Equations",
+    "status": "not_retrieved",
+    "attempts": [],
+    "reason": "No indexed direct PDF link; repository follow-up required",
+    "landing_urls": [
+      "https://doi.org/10.1016/j.compfluid.2022.105360"
+    ],
+    "date": "2026-11-19T13:23:56.084039+00:00"
+  },
+  {
+    "record_id": "OA0745",
+    "title": "Acceleration of flow modeling using a freeware 2D GPU-shallow water equations code",
+    "status": "not_retrieved",
+    "attempts": [],
+    "reason": "No indexed direct PDF link; repository follow-up required",
+    "landing_urls": [
+      "https://doi.org/10.1007/s12517-022-10836-6"
+    ],
+    "date": "2026-11-19T13:23:56.084047+00:00"
+  },
+  {
+    "record_id": "OA0748",
+    "title": "GPU driven finite difference WENO scheme for real time solution of the shallow water equations",
+    "status": "retrieved_unassessed",
+    "path": "/Users/mac/Desktop/FYP/FloodOpt/literature_review/sources/gpu/OA0748.pdf",
+    "text_path": "/Users/mac/Desktop/FYP/FloodOpt/literature_review/sources/gpu/OA0748.txt",
+    "attempts": [
+      {
+        "url": "https://rke.abertay.ac.uk/ws/files/14228166/Parna_GPUDrivenFiniteDifferenceWENOScheme_Author_2017.pdf",
+        "status": "PDF retrieved",
+        "bytes": 979035
+      }
+    ],
+    "date": "2026-11-19T13:23:57.926284+00:00"
+  },
+  {
+    "record_id": "OA0749",
+    "title": "Comparison of an Explicit and Implicit Time Integration Method on GPUs for Shallow Water Flows on Structured Grids",
+    "status": "not_retrieved",
+    "attempts": [
+      {
+        "url": "https://www.mdpi.com/2073-4441/15/6/1165/pdf?version=1679043540",
+        "status": "HTTP Error 403: Forbidden"
+      }
+    ],
+    "reason": "No accessible PDF from indexed repository links",
+    "landing_urls": [
+      "https://doi.org/10.3390/w15061165",
+      "http://resolver.tudelft.nl/uuid:9829f223-286d-42d0-9cf5-5ac3503cff14",
+      "http://resolver.tudelft.nl/uuid:9829f223-286d-42d0-9cf5-5ac3503cff14"
+    ],
+    "date": "2026-11-19T13:23:56.996479+00:00"
+  },
+  {
+    "record_id": "OA0750",
+    "title": "Efficient GPU implementation of a two waves TVD-WAF method for the two-dimensional one layer shallow water system on structured meshes",
+    "status": "not_retrieved",
+    "attempts": [],
+    "reason": "No indexed direct PDF link; repository follow-up required",
+    "landing_urls": [
+      "https://doi.org/10.1016/j.compfluid.2012.01.012",
+      "https://idus.us.es/handle/11441/32143",
+      "http://hdl.handle.net/11441/32143",
+      "https://hdl.handle.net/10630/37475"
+    ],
+    "date": "2026-11-19T13:23:56.466791+00:00"
+  },
+  {
+    "record_id": "OA0752",
+    "title": "An entropy stable discontinuous Galerkin method for the shallow water equations on curvilinear meshes with wet/dry fronts accelerated by GPUs",
+    "status": "retrieved_unassessed",
+    "path": "/Users/mac/Desktop/FYP/FloodOpt/literature_review/sources/gpu/OA0752.pdf",
+    "text_path": "/Users/mac/Desktop/FYP/FloodOpt/literature_review/sources/gpu/OA0752.txt",
+    "attempts": [
+      {
+        "url": "https://kups.ub.uni-koeln.de/8656/1/CDS_TR-2018-4.pdf",
+        "status": "Response not PDF"
+      },
+      {
+        "url": "https://arxiv.org/pdf/1804.02221",
+        "status": "PDF retrieved",
+        "bytes": 7870750
+      }
+    ],
+    "date": "2026-11-19T13:24:08.698270+00:00"
+  },
+  {
+    "record_id": "OA0753",
+    "title": "Lattice Boltzmann model for two-dimensional shallow water flows realizing parallel computing on GPU",
+    "status": "not_retrieved",
+    "attempts": [],
+    "reason": "No indexed direct PDF link; repository follow-up required",
+    "landing_urls": [
+      "http://open.oriprobe.com/articles/27184192/Lattice_Boltzmann_model_for_two_dimensional_shallow_water_flows_realizing_parallel_computing_on_GPU.htm"
+    ],
+    "date": "2026-11-19T13:23:56.642805+00:00"
+  },
+  {
+    "record_id": "OA0754",
+    "title": "A novel entropy stable discontinuous Galerkin spectral element method for the shallow water equations on GPUs",
+    "status": "not_retrieved",
+    "attempts": [
+      {
+        "url": "https://kups.ub.uni-koeln.de/9234/1/Dissertation_Veroeffentlichung.pdf",
+        "status": "Response not PDF"
+      }
+    ],
+    "reason": "No accessible PDF from indexed repository links",
+    "landing_urls": [
+      "https://kups.ub.uni-koeln.de/9234/1/Dissertation_Veroeffentlichung.pdf",
+      "https://kups.ub.uni-koeln.de/9234/"
+    ],
+    "date": "2026-11-19T13:23:58.503905+00:00"
+  },
+  {
+    "record_id": "OA0755",
+    "title": "Towards Portability at Scale: A Cross-Architecture Performance Evaluation of a GPU-enabled Shallow Water Solver",
+    "status": "retrieved_unassessed",
+    "path": "/Users/mac/Desktop/FYP/FloodOpt/literature_review/sources/gpu/OA0755.pdf",
+    "text_path": "/Users/mac/Desktop/FYP/FloodOpt/literature_review/sources/gpu/OA0755.txt",
+    "attempts": [
+      {
+        "url": "https://arxiv.org/pdf/2511.01001",
+        "status": "PDF retrieved",
+        "bytes": 2545957
+      }
+    ],
+    "date": "2026-11-19T13:24:06.505579+00:00"
+  },
+  {
+    "record_id": "OA0756",
+    "title": "A High Order Finite Volume Numerical Scheme for Shallow Water System: An Efficient Implementation on GPUs",
+    "status": "not_retrieved",
+    "attempts": [],
+    "reason": "No indexed direct PDF link; repository follow-up required",
+    "landing_urls": [
+      "https://doi.org/10.1007/978-3-642-11795-4_23"
+    ],
+    "date": "2026-11-19T13:23:56.996509+00:00"
+  },
+  {
+    "record_id": "OA0760",
+    "title": "High-order entropy stable discontinuous Galerkin methods for the shallow water equations: Curved triangular meshes and GPU acceleration",
+    "status": "retrieved_unassessed",
+    "path": "/Users/mac/Desktop/FYP/FloodOpt/literature_review/sources/gpu/OA0760.pdf",
+    "text_path": "/Users/mac/Desktop/FYP/FloodOpt/literature_review/sources/gpu/OA0760.txt",
+    "attempts": [
+      {
+        "url": "https://arxiv.org/pdf/2005.02516",
+        "status": "PDF retrieved",
+        "bytes": 1068274
+      }
+    ],
+    "date": "2026-11-19T13:24:01.822429+00:00"
+  },
+  {
+    "record_id": "OA0761",
+    "title": "Multi-GPU Implementation of 2D Shallow Water Equation Code with Block Uniform Quad-Tree Grids",
+    "status": "not_retrieved",
+    "attempts": [],
+    "reason": "No indexed direct PDF link; repository follow-up required",
+    "landing_urls": [
+      "https://doi.org/10.29007/xcwc",
+      "https://zenodo.org/records/14337780"
+    ],
+    "date": "2026-11-19T13:23:57.926316+00:00"
+  },
+  {
+    "record_id": "OA0766",
+    "title": "An engineering-oriented Shallow-water Hydro-Sediment-Morphodynamic model using the GPU-acceleration and the hybrid LTS/GMaTS method",
+    "status": "not_retrieved",
+    "attempts": [],
+    "reason": "No indexed direct PDF link; repository follow-up required",
+    "landing_urls": [
+      "https://doi.org/10.1016/j.advengsoft.2024.103821"
+    ],
+    "date": "2026-11-19T13:23:57.926323+00:00"
+  },
+  {
+    "record_id": "OA0767",
+    "title": "Surface Water Flow Balance of a River Basin Using a Shallow Water Approach and GPU Parallel Computing\u2014Pescara River (Italy) as Test Case",
+    "status": "not_retrieved",
+    "attempts": [
+      {
+        "url": "https://www.mdpi.com/2073-4441/14/2/234/pdf?version=1642672854",
+        "status": "HTTP Error 403: Forbidden"
+      },
+      {
+        "url": "https://ricerca.univaq.it/bitstream/11697/176089/1/water-14-00234.pdf",
+        "status": "HTTP Error 403: Forbidden"
+      }
+    ],
+    "reason": "No accessible PDF from indexed repository links",
+    "landing_urls": [
+      "https://doi.org/10.3390/w14020234",
+      "http://hdl.handle.net/11697/176089"
+    ],
+    "date": "2026-11-19T13:23:59.559847+00:00"
+  },
+  {
+    "record_id": "OA0768",
+    "title": "Discharge hydrograph estimation at upstream-ungauged sections by coupling a Bayesian methodology and a 2-D GPU shallow water model",
+    "status": "retrieved_unassessed",
+    "path": "/Users/mac/Desktop/FYP/FloodOpt/literature_review/sources/gpu/OA0768.pdf",
+    "text_path": "/Users/mac/Desktop/FYP/FloodOpt/literature_review/sources/gpu/OA0768.txt",
+    "attempts": [
+      {
+        "url": "https://hess.copernicus.org/articles/22/5299/2018/hess-22-5299-2018.pdf",
+        "status": "PDF retrieved",
+        "bytes": 10575608
+      }
+    ],
+    "date": "2026-11-19T13:24:29.739311+00:00"
+  },
+  {
+    "record_id": "OA0769",
+    "title": "Flood simulation in urban areas obtained by GPU-accelerated 2D shallow water model with internal boundary conditions",
+    "status": "not_retrieved",
+    "attempts": [],
+    "reason": "No indexed direct PDF link; repository follow-up required",
+    "landing_urls": [
+      "https://doi.org/10.1201/b22619-158"
+    ],
+    "date": "2026-11-19T13:23:59.559939+00:00"
+  },
+  {
+    "record_id": "OA0770",
+    "title": "GPU-parallelisation of Haar wavelet-based grid resolution adaptation for fast finite volume modelling: application to shallow water flows",
+    "status": "retrieved_unassessed",
+    "path": "/Users/mac/Desktop/FYP/FloodOpt/literature_review/sources/gpu/OA0770.pdf",
+    "text_path": "/Users/mac/Desktop/FYP/FloodOpt/literature_review/sources/gpu/OA0770.txt",
+    "attempts": [
+      {
+        "url": "https://iwaponline.com/jh/article-pdf/doi/10.2166/hydro.2023.154/1240443/jh2023154.pdf",
+        "status": "HTTP Error 403: Forbidden"
+      },
+      {
+        "url": "https://arxiv.org/pdf/2206.05761",
+        "status": "PDF retrieved",
+        "bytes": 1696223
+      }
+    ],
+    "date": "2026-11-19T13:24:00.930750+00:00"
+  },
+  {
+    "record_id": "OA0771",
+    "title": "Multi-GPU implementation of a time-explicit finite volume solver using CUDA and a CUDA-Aware version of OpenMPI with application to shallow water flows",
+    "status": "retrieved_unassessed",
+    "path": "/Users/mac/Desktop/FYP/FloodOpt/literature_review/sources/gpu/OA0771.pdf",
+    "text_path": "/Users/mac/Desktop/FYP/FloodOpt/literature_review/sources/gpu/OA0771.txt",
+    "attempts": [
+      {
+        "url": "https://arxiv.org/pdf/2010.14416",
+        "status": "PDF retrieved",
+        "bytes": 5213967
+      }
+    ],
+    "date": "2026-11-19T13:24:07.942435+00:00"
+  },
+  {
+    "record_id": "OA0773",
+    "title": "A controlled protocol for synchronized advancement cost in GPU shallow-water models: scoped comparisons and implementation decisions with RapidFlow v0.1",
+    "status": "retrieved_unassessed",
+    "path": "/Users/mac/Desktop/FYP/FloodOpt/literature_review/sources/gpu/OA0773.pdf",
+    "text_path": "/Users/mac/Desktop/FYP/FloodOpt/literature_review/sources/gpu/OA0773.txt",
+    "attempts": [
+      {
+        "url": "https://egusphere.copernicus.org/preprints/2026/egusphere-2026-6487/egusphere-2026-6487.pdf",
+        "status": "PDF retrieved",
+        "bytes": 827831
+      }
+    ],
+    "date": "2026-11-19T13:24:04.495758+00:00"
+  },
+  {
+    "record_id": "OA0774",
+    "title": "2D Shallow Water modelling of flood propagation: GPU parallelization, non-uniform grids, porosity, reverse flow routing",
+    "status": "not_retrieved",
+    "attempts": [],
+    "reason": "No indexed direct PDF link; repository follow-up required",
+    "landing_urls": [
+      "http://hdl.handle.net/1889/3579"
+    ],
+    "date": "2026-11-19T13:24:01.822464+00:00"
+  },
+  {
+    "record_id": "OA0776",
+    "title": "WarpFlow v1.0: A Single-Source CPU/GPU Shallow-Water Solver for Operational City-Scale Urban Flood Modeling",
+    "status": "retrieved_unassessed",
+    "path": "/Users/mac/Desktop/FYP/FloodOpt/literature_review/sources/gpu/OA0776.pdf",
+    "text_path": "/Users/mac/Desktop/FYP/FloodOpt/literature_review/sources/gpu/OA0776.txt",
+    "attempts": [
+      {
+        "url": "https://egusphere.copernicus.org/preprints/2026/egusphere-2026-5446/egusphere-2026-5446.pdf",
+        "status": "PDF retrieved",
+        "bytes": 16982470
+      }
+    ],
+    "date": "2026-11-19T13:24:30.457424+00:00"
+  },
+  {
+    "record_id": "OA0777",
+    "title": "A GPU-Accelerated Full 2D Shallow Water Model Using an Edge Loop Method on Unstructured Meshes: Implementation and Performance Analysis",
+    "status": "not_retrieved",
+    "attempts": [],
+    "reason": "No indexed direct PDF link; repository follow-up required",
+    "landing_urls": [
+      "https://doi.org/10.1007/s11269-023-03696-6",
+      "http://link.springer.com/10.1007/s11269-023-03696-6"
+    ],
+    "date": "2026-11-19T13:24:02.899890+00:00"
+  },
+  {
+    "record_id": "OA0779",
+    "title": "Efficient GPU Implementation of Multidimensional Incomplete Riemann Solvers for Hyperbolic Nonconservative Systems: Applications to Shallow Water Systems with Topography and Dry Areas",
+    "status": "not_retrieved",
+    "attempts": [],
+    "reason": "No indexed direct PDF link; repository follow-up required",
+    "landing_urls": [
+      "https://doi.org/10.1007/s10915-022-01880-1"
+    ],
+    "date": "2026-11-19T13:24:02.899896+00:00"
+  },
+  {
+    "record_id": "OA0781",
+    "title": "A MIXED GRID, GPU BASED, NON-LINEAR SHALLOW WATER SOLVER FOR RIVERINE, TSUNAMI, AND STORM SURGE FLOOD HYDRODYNAMIC SIMULATIONS",
+    "status": "not_retrieved",
+    "attempts": [],
+    "reason": "No indexed direct PDF link; repository follow-up required",
+    "landing_urls": [
+      "https://doi.org/10.3850/38wc092019-0363"
+    ],
+    "date": "2026-11-19T13:24:02.899900+00:00"
+  },
+  {
+    "record_id": "OA0782",
+    "title": "A High Performance GPU Implementation of the Lattice Boltzmann Method with Open Boundary Conditions for Solving the Shallow Water Equations in Real Scenarios",
+    "status": "not_retrieved",
+    "attempts": [],
+    "reason": "No indexed direct PDF link; repository follow-up required",
+    "landing_urls": [
+      "http://repositorio.conicyt.cl/handle/10533/237738"
+    ],
+    "date": "2026-11-19T13:24:02.899904+00:00"
+  },
+  {
+    "record_id": "OA0786",
+    "title": "A GPU-accelerated local time step-based shallow water model for integrated sea\u2013land flood inundation in densely built urban areas during storm surges",
+    "status": "not_retrieved",
+    "attempts": [
+      {
+        "url": "https://file.sciopen.com/sciopen_public/1963864478535122946.pdf",
+        "status": "<urlopen error [Errno 8] nodename nor servname provided, or not known>"
+      },
+      {
+        "url": "https://file.sciopen.com/sciopen_public/1963864478535122946.pdf",
+        "status": "<urlopen error [Errno 8] nodename nor servname provided, or not known>"
+      }
+    ],
+    "reason": "No accessible PDF from indexed repository links",
+    "landing_urls": [
+      "https://doi.org/10.26599/ocean.2025.9470009"
+    ],
+    "date": "2026-11-19T13:24:03.103463+00:00"
+  }
+]

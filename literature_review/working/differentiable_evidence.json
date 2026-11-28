@@ -1,0 +1,371 @@
+{
+  "cutoff": "2026-11-19",
+  "scope": "Targeted differentiable hydraulic/learned-surrogate evidence subreview",
+  "screening": "AI-assisted extraction by one review workflow; no independent second human screener; not prospectively registered; retrieval date2026-11-19",
+  "studies": [
+    {
+      "id": "GuoLeitao2025",
+      "title": "Designing pluvial flood-safe urban landscapes using differentiable surrogate flood models",
+      "authors": [
+        "Zifeng Guo",
+        "João P. Leitão"
+      ],
+      "year": 2025,
+      "doi": "10.2166/bgs.2025.042",
+      "url": "https://doi.org/10.2166/bgs.2025.042",
+      "publication_status": "Peer-reviewed journal article",
+      "fulltext_path": "/Users/mac/Desktop/FYP/FloodOpt/literature_review/sources/Guo-Leitao-2025-highlighted-drainage-future-work.txt",
+      "full_read": true,
+      "reading_status": "Full main text read; extracted text inspected, no independent numerical replication",
+      "exact_locators": [
+        "§2.1–2.3 pp126–127",
+        "§3.2–3.4 pp128–129",
+        "§5.1–5.4 pp131–134",
+        "§6 pp135–136"
+      ],
+      "findings": [
+        "U-Net differentiates hazard objective with respect to terrain/building raster inputs; CADDIES supplies training targets.",
+        "Validation evaluates modified designs with CADDIES, not only surrogate predictions (§3.4).",
+        "§6 explicitly excludes drainage-network construction and proposes drainage placement as future research."
+      ],
+      "limitations": [
+        "Iterative design degrades surrogate accuracy; augmentation reduces but does not eliminate distribution shift.",
+        "Urban patches exclude upstream catchment influence; building re-binarization changes predictions; engineering feasibility constraints deferred."
+      ],
+      "gradient_check": "No finite-difference/Taylor verification of terrain gradients reported in main text.",
+      "physical_conservation": "No continuity-constrained surrogate construction or water-balance audit reported.",
+      "appraisal": "Direct precedent for gradient-based flood-aware terrain design; not direct hydraulic differentiation and not tested drain-capacity allocation."
+    },
+    {
+      "id": "Li2026Inunda",
+      "title": "Inunda: A GPU-Native, Differentiable Solver for High-Resolution Flood Inundation Modeling",
+      "authors": [
+        "Zhi Li"
+      ],
+      "year": 2026,
+      "doi": "10.48550/arXiv.2607.09614",
+      "url": "https://arxiv.org/abs/2607.09614",
+      "publication_status": "arXiv preprint; supplied July13 manuscript title differs from arXiv metadata including Agent-enabled",
+      "fulltext_path": "/Users/mac/Desktop/FYP/FloodOpt/literature_review/sources/Inuanda_2026_annotated.txt",
+      "full_read": true,
+      "reading_status": "Full main text read; extracted text inspected, no independent numerical replication",
+      "exact_locators": [
+        "§2.1–2.2 p3",
+        "§2.4 pp4–5",
+        "§2.5 p5",
+        "§3.1 pp5–9",
+        "§3.3 pp11–12",
+        "§4 p13"
+      ],
+      "findings": [
+        "PyTorch staggered local-inertial finite-volume-style flux/depth update.",
+        "§2.5 already describes differentiable capacity-limited inlet drainage, pipe reservoir and optional lagged outfall; inlet capacity can in principle be calibrated.",
+        "§2.5 also describes bidirectional SWMM surface exchange, but exchange is detached because SWMM is external.",
+        "§2.4 uses square-root floors, truncated BPTT with detached chunk state and checkpointing."
+      ],
+      "limitations": [
+        "Neglects advective momentum; critical-flow cap enforces Fr≤1.",
+        "Truncated BPTT loses cross-chunk sensitivity; SWMM detachment loses sewer feedback derivatives.",
+        "Comparison mixes stage NSE and discharge NSE and heterogeneous published/recomputed HWM products; not controlled solver ranking.",
+        "§4 synthetic free outfalls omit tailwater feedback."
+      ],
+      "gradient_check": "No finite-difference/Taylor gradient verification reported in supplied main text. Forward case performance does not establish gradient accuracy.",
+      "physical_conservation": "Shared face fluxes conserve intercell mass by construction (§2.2); infiltration/drain sinks claimed water/rate-limited. No independent coupled full-domain balance reproduced.",
+      "appraisal": "Decisive prior art against first differentiable local-inertial solver or first differentiable inlet sink; possible gap is validated constrained design application and complete-event gradient audit.",
+      "version": "arXiv v1 10 July2026; supplied manuscript dated13 July2026; version/title mismatch retained transparently"
+    },
+    {
+      "id": "SouharFaure2011",
+      "title": "Automatic differentiation strategy for the local sensitivity analysis of a one-dimensional hydraulic model",
+      "authors": [
+        "O. Souhar",
+        "J.-B. Faure"
+      ],
+      "year": 2011,
+      "doi": "10.1002/fld.2263",
+      "url": "https://onlinelibrary.wiley.com/doi/10.1002/fld.2263",
+      "publication_status": "Peer-reviewed journal article",
+      "fulltext_path": null,
+      "full_read": false,
+      "reading_status": "Abstract/metadata only; do not treat as full-text inclusion",
+      "exact_locators": [
+        "Publisher abstract; International Journal for Numerical Methods in Fluids66(2):253–268"
+      ],
+      "findings": [
+        "Publisher abstract reports Tapenade tangent-linear derivatives of Mage discharge/water level with respect to Strickler friction."
+      ],
+      "limitations": [
+        "Fulltext unavailable (publisher PDF403); detailed numerical and discontinuity treatment cannot be appraised."
+      ],
+      "gradient_check": "Abstract reports comparison with forward divided differences; no numerical error claimed here.",
+      "physical_conservation": "Not assessable from abstract.",
+      "appraisal": "Historical primary evidence that hydraulic AD predates modern tensor frameworks; limited to abstract-level contextual use.",
+      "access_failure": "PDF https://onlinelibrary.wiley.com/doi/pdf/10.1002/fld.2263 HTTP403"
+    },
+    {
+      "id": "Monnier2016",
+      "title": "Inverse algorithms for 2D shallow water equations in presence of wet dry fronts: Application to flood plain dynamics",
+      "authors": [
+        "J. Monnier",
+        "F. Couderc",
+        "D. Dartus",
+        "K. Larnier",
+        "R. Madec",
+        "J.-P. Vila"
+      ],
+      "year": 2016,
+      "doi": "10.1016/j.advwatres.2016.07.005",
+      "url": "https://doi.org/10.1016/j.advwatres.2016.07.005",
+      "publication_status": "Peer-reviewed journal article",
+      "fulltext_path": null,
+      "full_read": false,
+      "reading_status": "Abstract/metadata only; do not treat as full-text inclusion",
+      "exact_locators": [
+        "Publisher abstract; Advances in Water Resources97:11–24",
+        "Author bibliography links HAL hal-01344008"
+      ],
+      "findings": [
+        "Abstract explicitly combines positive/stable finite-volume wet-dry forward scheme and variational inverse algorithms, assessed on benchmarks and Lèze floodplain."
+      ],
+      "limitations": [
+        "HAL document access did not yield usable PDF during retrieval; fulltext not read."
+      ],
+      "gradient_check": "Not assessable from abstract.",
+      "physical_conservation": "Conservative scheme is a stated aim; precise tests not appraised.",
+      "appraisal": "Direct older precedent; detailed scheme claims independently supported via fully read Pujol2022 appendix, not attributed as full-read Monnier2016.",
+      "access_failure": "HAL retrieval stalled/protected; publisher abstract only"
+    },
+    {
+      "id": "Pujol2022",
+      "title": "Multi-dimensional hydrological–hydraulic model with variational data assimilation for river networks and floodplains",
+      "authors": [
+        "Léo Pujol",
+        "Pierre-André Garambois",
+        "Jérôme Monnier"
+      ],
+      "year": 2022,
+      "doi": "10.5194/gmd-15-6085-2022",
+      "url": "https://gmd.copernicus.org/articles/15/6085/2022/",
+      "publication_status": "Peer-reviewed journal article",
+      "fulltext_path": "/Users/mac/Desktop/FYP/FloodOpt/literature_review/sources/Pujol2022.txt",
+      "full_read": true,
+      "reading_status": "Full main text read; extracted text inspected, no independent numerical replication",
+      "exact_locators": [
+        "§2.2 pp6089–6090",
+        "§2.3–2.4 pp6090–6093",
+        "§3.1 p6094",
+        "§3.3.2 pp6103–6105",
+        "AppendixA pp6107–6109"
+      ],
+      "findings": [
+        "Whole GR4H+multi-D hydraulic chain differentiated with Tapenade adjoint.",
+        "Shared 2D SWE solver connects 1D-like reaches and2D zooms through conservative interface sums.",
+        "§3.1 explicitly says twin observations have no noise.",
+        "Adour test fits observed synthetic signatures despite imperfect recovery of individual upstream hydrographs."
+      ],
+      "limitations": [
+        "Noisy inverse realism not tested; some hydrological parameters narrowly bounded around known truth.",
+        "§3.2.1 second-order interface reconstruction causes small jumps; further implementation deferred.",
+        "Equifinality persists under tidal backwater even with good stage fit."
+      ],
+      "gradient_check": "§4 says adjoint validated; main article does not report an explicit numerical finite-difference/Taylor convergence table for gradients. Do not infer one from optimizer convergence.",
+      "physical_conservation": "AppendixA derives HLLC, well-balanced hydrostatic reconstruction and wet-dry limiter; §2.2.3 flux sums preserve multi-D interface transfer.",
+      "appraisal": "Strong peer-reviewed evidence against novelty framed as direct differentiable hydraulic-hydrological coupling; real geometry and synthetic inference must be separated."
+    },
+    {
+      "id": "Pujol2024",
+      "title": "Adjoint-based sensitivity analysis and assimilation of multi-source data for the inference of spatio-temporal parameters in a 2D urban flood hydraulic model",
+      "authors": [
+        "Léo Pujol",
+        "P.-A. Garambois",
+        "C. Delenne",
+        "J.-L. Perrin"
+      ],
+      "year": 2024,
+      "doi": "10.1016/j.jhydrol.2024.131885",
+      "url": "https://www.documentation.ird.fr/hor/fdi:010091323",
+      "publication_status": "Peer-reviewed journal article",
+      "fulltext_path": null,
+      "full_read": false,
+      "reading_status": "Abstract/metadata only; do not treat as full-text inclusion",
+      "exact_locators": [
+        "IRD institutional abstract; Journal of Hydrology643:131885"
+      ],
+      "findings": [
+        "Institutional abstract reports differentiable2D urban hydraulic model, local gradients/DGSM, and simultaneous friction/inflow inference from limnigraphs and high-water marks."
+      ],
+      "limitations": [
+        "Publisher403 and HAL Anubis access denial; no fulltext methods/results appraisal."
+      ],
+      "gradient_check": "Not assessable from abstract.",
+      "physical_conservation": "Not assessable from abstract.",
+      "appraisal": "Urban adjoint calibration precedent; exclude quantitative synthesis until fulltext available.",
+      "access_failure": "ScienceDirect403; https://hal.science/hal-04643149v1 Anubis access denied"
+    },
+    {
+      "id": "LiuSong2025",
+      "title": "Scientific Machine Learning of Flow Resistance Using Universal Shallow Water Equations with Differentiable Programming",
+      "authors": [
+        "Xiaofeng Liu",
+        "Yalan Song"
+      ],
+      "year": 2025,
+      "doi": "10.1029/2025WR040265",
+      "url": "https://doi.org/10.1029/2025WR040265",
+      "publication_status": "Peer-reviewed Water Resources Research61(9); read earlier arXiv manuscript",
+      "fulltext_path": "/Users/mac/Desktop/FYP/FloodOpt/literature_review/sources/LiuSong2025.txt",
+      "full_read": true,
+      "reading_status": "Full main text read; extracted text inspected, no independent numerical replication",
+      "exact_locators": [
+        "§2.2–2.4 pp5–9 of read manuscript",
+        "§3.1 p10",
+        "§3.2–3.4 pp10–17",
+        "§4 pp17,20–21"
+      ],
+      "findings": [
+        "Direct Julia finite-volume SWE model; neural network replaces resistance closure rather than entire hydrodynamics.",
+        "§4 states experiments use forward-mode AD; reverse/adjoint backends available but tested only on small problems.",
+        "Five-zone inversion and learned known resistance laws use synthetic targets on real Savannah geometry."
+      ],
+      "limitations": [
+        "§3.1 adds resistance to regulate shock/differentiability.",
+        "§4 acknowledges synthetic empirical-law labels cannot discover omitted seasonal/sediment physics.",
+        "Explicit integration stiffness and high-dimensional forward-mode scaling constrain applications.",
+        "Read manuscript is preprint, not downloaded final publisher version."
+      ],
+      "gradient_check": "No explicit finite-difference gradient accuracy test found in read main manuscript.",
+      "physical_conservation": "Continuity and momentum retained in finite-volume backbone; learned closure does not replace balance equations. No explicit global water-balance error table found.",
+      "appraisal": "Separate hybrid closure model from trained full surrogate. Authors’ broad out-of-sample claim exceeds synthetic demonstration.",
+      "version": "arXiv2502.12396v1 submitted18Feb2025; final journal metadata verified independently"
+    },
+    {
+      "id": "Zhang2026",
+      "title": "Differentiable neural network-based models enable gradient-based optimization for model predictive control of urban drainage networks",
+      "authors": [
+        "Zhiyu Zhang",
+        "Wenchong Tian",
+        "Zhenliang Liao",
+        "Zhiguo Yuan"
+      ],
+      "year": 2026,
+      "doi": "10.1016/j.watres.2025.125188",
+      "url": "https://doi.org/10.1016/j.watres.2025.125188",
+      "publication_status": "Peer-reviewed Water Research291:125188; online17Dec2025",
+      "fulltext_path": null,
+      "full_read": false,
+      "reading_status": "Abstract/metadata only; do not treat as full-text inclusion",
+      "exact_locators": [
+        "Publisher abstract and article-preview Methods/Conclusions; CityU institutional metadata"
+      ],
+      "findings": [
+        "Differentiable NN internal models and L-BFGS-B support urban drainage MPC; comparison with genetic algorithm reported.",
+        "Underlying SWMM generates training data; differentiability belongs to learned internal model."
+      ],
+      "limitations": [
+        "Fulltext download unavailable; cannot independently audit training regime, exact timing comparison, conservation, or gradient verification."
+      ],
+      "gradient_check": "Not assessable from abstract/preview.",
+      "physical_conservation": "Do not infer conservation from spatio-temporal NN label.",
+      "appraisal": "Clear overlapping application class, but not direct differentiation through SWMM. Abstract speedup deliberately excluded from quantitative synthesis.",
+      "access_failure": "ScienceDirect open403; institutional repository gives metadata, no accessible PDF; GitHub tree checked but no paper identified"
+    },
+    {
+      "id": "CardosoBihlo2026",
+      "title": "A solver-in-the-loop framework for end-to-end differentiable coastal hydrodynamics",
+      "authors": [
+        "Elsa Cardoso-Bihlo",
+        "Alex Bihlo"
+      ],
+      "year": 2026,
+      "doi": "10.48550/arXiv.2604.07129",
+      "url": "https://arxiv.org/abs/2604.07129",
+      "publication_status": "arXiv preprint",
+      "fulltext_path": "/Users/mac/Desktop/FYP/FloodOpt/literature_review/sources/Aegir2026.pdf",
+      "full_read": false,
+      "reading_status": "Abstract/metadata only; do not treat as full-text inclusion",
+      "exact_locators": [
+        "arXiv abstract; v1 submitted8Apr2026"
+      ],
+      "findings": [
+        "AegirJAX differentiable nonhydrostatic shallow-water coastal solver with bathymetry/source inversion and breakwater topology optimization."
+      ],
+      "limitations": [
+        "PDF retrieved but not read completely within this subreview; coastal rather than urban drainage context."
+      ],
+      "gradient_check": "Not appraised.",
+      "physical_conservation": "Not appraised.",
+      "appraisal": "Candidate for follow-up, not full-read synthesis inclusion.",
+      "retrieval_reading_note": "PDF retrieved; abstract/metadata screened only"
+    },
+    {
+      "id": "Xu2026",
+      "title": "DiffSWE2d: a differentiable Shallow Water Equations solver for end-to-end flood and tsunami modelling",
+      "authors": [
+        "Zhonghou Xu"
+      ],
+      "year": 2026,
+      "doi": "10.48550/arXiv.2609.11426",
+      "url": "https://arxiv.org/abs/2609.11426",
+      "publication_status": "arXiv preprint",
+      "fulltext_path": "/Users/mac/Desktop/FYP/FloodOpt/literature_review/sources/DiffSWE2026.txt",
+      "full_read": true,
+      "reading_status": "Full main text read; extracted text inspected, no independent numerical replication",
+      "exact_locators": [
+        "§2.2–2.5 pp2–4",
+        "§3 pp5–6",
+        "§4 pp6–9",
+        "§5 pp9–10"
+      ],
+      "findings": [
+        "PyTorch full nonlinear SWE HLLC/MUSCL solver.",
+        "Continuous wetting film and native active-branch AD; CFL step detached (§2.5.4).",
+        "Boundary B-spline tsunami inversion demonstrates optimization and withheld-gauge evaluation."
+      ],
+      "limitations": [
+        "§5 explicitly lists nondifferentiable/detached wetdry, time-step, limiter, flux-region and clipping operations.",
+        "More gauges improve inversion; long unrolling memory expensive.",
+        "Forward experimental benchmarks do not constitute independent urban drainage validation."
+      ],
+      "gradient_check": "No explicit finite-difference/Taylor gradient check reported; inversion loss decrease is a functionality demonstration.",
+      "physical_conservation": "Conservative finite-volume formulation; introduced water film requires explicit accounting before claiming exact dry-domain balance.",
+      "appraisal": "Direct full SWE tensor differentiation already exists; transparent conditional-gradient limitations important for FloodOpt.",
+      "version": "v1 submitted10Sep2026 11:56:00UTC"
+    },
+    {
+      "id": "Liu2026Hydrograd",
+      "title": "Hydrograd v2.0: a differentiable two-dimensional shallow-water model on unstructured meshes with steady and unsteady adjoints for calibration and closure learning",
+      "authors": [
+        "Xiaofeng Liu"
+      ],
+      "year": 2026,
+      "doi": "10.48550/arXiv.2611.11540",
+      "url": "https://arxiv.org/abs/2611.11540",
+      "publication_status": "arXiv preprint",
+      "fulltext_path": "/Users/mac/Desktop/FYP/FloodOpt/literature_review/sources/Hydrograd2026.txt",
+      "full_read": true,
+      "reading_status": "Full main text read; extracted text inspected, no independent numerical replication",
+      "exact_locators": [
+        "§2.3–2.6 pp6–11",
+        "§3 pp12–13",
+        "§4.5–4.6 pp19–22; Table1 p22",
+        "§4.7 p23 Table2",
+        "§5.3 p25; AppendixA p27"
+      ],
+      "findings": [
+        "JAX finite-volume fullSWE, unstructured meshes, wetdry, local NN closures.",
+        "Steady IFT gradient; explicit checkpointed reverseAD; implicit per-step adjoint.",
+        "Table1 checks gradients against central finite differences.",
+        "Explicit CFL step frozen in derivative; implicit gradient fixed timesteps; wetdry/max branches piecewise smooth."
+      ],
+      "limitations": [
+        "§5.3 reports Newton failures during wetting for some hydrographs; nonconvexity and sparse observation ill-conditioning persist.",
+        "CPU sparse factorization bottleneck; largest steady IFT case exceeds GPU memory.",
+        "Preprint evidence not peer-reviewed as of cutoff."
+      ],
+      "gradient_check": "Table1 steady zonal roughness ≤3.4e-8 relative difference; explicit flood2.7e-6 to2.2e-3; implicit post-peak1e-9–1e-7 but up to0.11 during wetting. Authors attribute wetting discrepancy to nonsmooth finite-difference quotient; independent replication needed.",
+      "physical_conservation": "§3.1 dry/wet dam-break tests report relative volume change<1e-14 and emergent-island lake-at-rest test.",
+      "appraisal": "Strongest gradient-verification comparator located; use latest eligible preprint separately from journal evidence.",
+      "version": "arXiv v1 submitted8Nov2026 18:28:26UTC, verified submission history; before19Nov cutoff"
+    }
+  ]
+}

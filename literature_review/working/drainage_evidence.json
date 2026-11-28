@@ -1,0 +1,319 @@
+{
+  "review_date": "2026-11-19",
+  "fulltext_primary_count": 10,
+  "metadata_only_count": 1,
+  "scope": "urban drainage coupling, green-grey design optimization, RTC, equity",
+  "records": [
+    {
+      "id": "pathirana2011",
+      "title": "A simple 2-D inundation model for incorporating flood damage in urban drainage planning",
+      "authors": [
+        "A. Pathirana",
+        "S. Tsegaye",
+        "B. Gersonius",
+        "K. Vairavamoorthy"
+      ],
+      "year": 2011,
+      "doi": "10.5194/hess-15-2747-2011",
+      "doi_url": "https://doi.org/10.5194/hess-15-2747-2011",
+      "study_type": "primary numerical case study",
+      "fulltext_status": "retrieved",
+      "read_status": "full text retrieved; methods, results, discussion and limitations examined in extracted text",
+      "source_file": "/Users/mac/Desktop/FYP/FloodOpt/literature_review/sources/drainage/pathirana2011.pdf",
+      "text_file": "/Users/mac/Desktop/FYP/FloodOpt/literature_review/sources/drainage/pathirana2011.txt",
+      "sha256": "efb15af532be45774a75358c773040bcbe4002552882c49e8b93e37e93080229",
+      "method": "Simplified shallow water inundation model coupled to EPA SWMM5; idealized tests and Brazil demonstration; flood damage calculation",
+      "evidence_locators": [
+        "Sect. 2.1 model formulation, PDF p.2",
+        "Sect. 3 and 3.1 model coupling",
+        "Abstract and case study section"
+      ],
+      "findings": "Demonstrates fast sewer-overflow-to-surface inundation and spatial damage assessment. Coupling is unidirectional mass transfer.",
+      "limitations": "Neglects convective acceleration and return flow; simplified demonstration does not establish universal hydraulic accuracy.",
+      "critical_appraisal": "Useful foundational process comparator; do not describe as bidirectional coupling or a modern differentiable optimizer."
+    },
+    {
+      "id": "barreiro2023",
+      "title": "Development of a 1D/2D Urban Flood Model Using the Open-Source Models SWMM and MOHID Land",
+      "authors": [
+        "João Barreiro",
+        "Flávio Santos",
+        "Filipa Ferreira",
+        "Ramiro Neves",
+        "José S. Matos"
+      ],
+      "year": 2023,
+      "doi": "10.3390/su15010707",
+      "doi_url": "https://doi.org/10.3390/su15010707",
+      "study_type": "primary numerical case study",
+      "fulltext_status": "retrieved",
+      "read_status": "full text retrieved; methods, results, discussion and limitations examined in extracted text",
+      "source_file": "/Users/mac/Desktop/FYP/FloodOpt/literature_review/sources/drainage/barreiro2023.pdf",
+      "text_file": "/Users/mac/Desktop/FYP/FloodOpt/literature_review/sources/drainage/barreiro2023.txt",
+      "sha256": "94ffe4766ea3323daaca88673c013c95cc699447db82947a9504483e41a1ee1c",
+      "method": "Sequential offline SWMM/MOHID Land coupling through timeseries with stormwater inlet interception and manhole surcharge; synthetic street and Albufeira tests",
+      "evidence_locators": [
+        "Sect. 2.2.1-2.2.3",
+        "Sect. 4 conclusions, PDF pp.14-15",
+        "Albufeira results, PDF p.14"
+      ],
+      "findings": "Represents surface-to-sewer inlet capture and sewer-to-surface overflow; convergence iteration proposed. Albufeira surface flooding occurred without manhole overflow.",
+      "limitations": "Authors explicitly lacked monitoring data for calibration/validation; design storms rather than event reconstruction. Iterative costs rise with overflow.",
+      "critical_appraisal": "Strong methodological account; qualitative consistency with flood history is weaker than event-based validation. Published online 30 Dec 2022, issue year 2023."
+    },
+    {
+      "id": "martinez2021",
+      "title": "Multi-Objective Model-Based Assessment of Green-Grey Infrastructures for Urban Flood Mitigation",
+      "authors": [
+        "Carlos Martínez",
+        "Zoran Vojinovic",
+        "Arlex Sanchez"
+      ],
+      "year": 2021,
+      "doi": "10.3390/hydrology8030110",
+      "doi_url": "https://doi.org/10.3390/hydrology8030110",
+      "study_type": "primary numerical case study",
+      "fulltext_status": "retrieved",
+      "read_status": "full text retrieved; methods, results, discussion and limitations examined in extracted text",
+      "source_file": "/Users/mac/Desktop/FYP/FloodOpt/literature_review/sources/drainage/martinez2021.pdf",
+      "text_file": "/Users/mac/Desktop/FYP/FloodOpt/literature_review/sources/drainage/martinez2021.txt",
+      "sha256": "8dd0addc1a74a43de5704a19088388ceba3c61fd3f78eea473a9ccb871321d2d",
+      "method": "Three-stage optimization/assessment: NSGA-II SWMM GI allocation; pipe/storage sizing using 1D/2D; combined evaluation with rainfall/runoff/infiltration in Surf-2D, Dhaka",
+      "evidence_locators": [
+        "Sect. 3.1, PDF pp.4-5",
+        "Sect. 3.3, Eq.(13), PDF p.7",
+        "Sect. 5-6, PDF pp.13-14"
+      ],
+      "findings": "Surface hydrology representation changes flood damage and storage usefulness; some initially selected tanks remain unfilled after combined GI assessment. Eq.(13) limits infiltration by available surface depth.",
+      "limitations": "Single frequent two-year rainfall example; sequential combination does not prove joint global optimum. Damage-function and soil parameter dependence.",
+      "critical_appraisal": "Directly relevant hydraulic/cost baseline. Explicit availability clipping demonstrates physical water limitation is established numerical practice."
+    },
+    {
+      "id": "sun2022",
+      "title": "The Multi-Objective Optimization of Low-Impact Development Facilities in Shallow Mountainous Areas Using Genetic Algorithms",
+      "authors": [
+        "Huiyi Sun",
+        "Yuxiang Dong",
+        "Yue Lai",
+        "Xuanyin Li",
+        "Xiaoyu Ge",
+        "Chensong Lin"
+      ],
+      "year": 2022,
+      "doi": "10.3390/w14192986",
+      "doi_url": "https://doi.org/10.3390/w14192986",
+      "study_type": "primary numerical case study",
+      "fulltext_status": "retrieved",
+      "read_status": "full text retrieved; methods, results, discussion and limitations examined in extracted text",
+      "source_file": "/Users/mac/Desktop/FYP/FloodOpt/literature_review/sources/drainage/sun2022.pdf",
+      "text_file": "/Users/mac/Desktop/FYP/FloodOpt/literature_review/sources/drainage/sun2022.txt",
+      "sha256": "5096d16cae5fc4a9deb9eb1277ed29834f83676f7cd5448d62db8aa935d147a8",
+      "method": "SWMM/NSGA-II optimizes LID layout for peak runoff, construction cost and area; area/storage constraints; TOPSIS selection",
+      "evidence_locators": [
+        "Sect. 2.4 calibration, PDF p.6",
+        "Sect. 2.5-2.6",
+        "Sect. 3.1 and Fig.7, PDF p.12",
+        "Sect.4, PDF pp.16-17"
+      ],
+      "findings": "20,000 SWMM calls yield 100 nondominated solutions; preference weights influence selected design.",
+      "limitations": "Water-quality objectives omitted; calibration check describes one event (12 July 2021), not broad independent storm validation. Published costs show scale inconsistencies across prose/table, so avoid transplanting absolute costs.",
+      "critical_appraisal": "Useful example of spatial feasibility and explicit simulation budget; very high peak reductions are site/event-specific."
+    },
+    {
+      "id": "cui2025",
+      "title": "Multi-Objective Optimal Planning and Deciding of Low Impact Development for an Intending Urban Area",
+      "authors": [
+        "Tingting Cui",
+        "Qitao Gao",
+        "Yuqiao Long"
+      ],
+      "year": 2025,
+      "doi": "10.3390/w17020154",
+      "doi_url": "https://doi.org/10.3390/w17020154",
+      "study_type": "primary numerical case study",
+      "fulltext_status": "retrieved",
+      "read_status": "full text retrieved; methods, results, discussion and limitations examined in extracted text",
+      "source_file": "/Users/mac/Desktop/FYP/FloodOpt/literature_review/sources/drainage/cui2025.pdf",
+      "text_file": "/Users/mac/Desktop/FYP/FloodOpt/literature_review/sources/drainage/cui2025.txt",
+      "sha256": "e2b2641eb15350be62e279f586694bb6253b32b72955a6f63cf43747069e50f9",
+      "method": "SWMM-NSGA-II runoff/COD/cost planning in 175 subcatchments; structural decision approach; 40 return-period/duration combinations",
+      "evidence_locators": [
+        "Sect.3.1.1, PDF pp.4-5",
+        "Sect.3.1.2, PDF p.5",
+        "Sect.4.2-4.3, PDF pp.12-14",
+        "Sect.5, PDF pp.16-17"
+      ],
+      "findings": "Rainfall duration/return period alters cost-effectiveness fronts; LID more effective for frequent lighter storms. Population/generation size trades compute against front approximation.",
+      "limitations": "No future-site monitoring data; parameters checked against empirical runoff coefficients, not observed hydrographs; COD concentration uncalibrated. Sensitivity/uncertainty deferred.",
+      "critical_appraisal": "Strong procedural planning illustration, limited predictive confidence. Preference weights are decisions rather than objective proof of the best design."
+    },
+    {
+      "id": "dong2021",
+      "title": "Optimizing Green-Gray Infrastructure for Non-Point Source Pollution Control under Future Uncertainties",
+      "authors": [
+        "Xinyu Dong",
+        "Peng Yuan",
+        "Yonghui Song",
+        "Wenxuan Yi"
+      ],
+      "year": 2021,
+      "doi": "10.3390/ijerph18147586",
+      "doi_url": "https://doi.org/10.3390/ijerph18147586",
+      "study_type": "primary numerical case study",
+      "fulltext_status": "retrieved",
+      "read_status": "full text retrieved; methods, results, discussion and limitations examined in extracted text",
+      "source_file": "/Users/mac/Desktop/FYP/FloodOpt/literature_review/sources/drainage/dong2021.pdf",
+      "text_file": "/Users/mac/Desktop/FYP/FloodOpt/literature_review/sources/drainage/dong2021.txt",
+      "sha256": "21823fc93ce32a10742b1f5e47924cfe98a5e1bd48f9b833821afba85a1973e8",
+      "method": "SWMM dynamic-wave/NSGA-II GI area and storage-size planning, Nanchang; lifecycle costs/TSS; urbanization and climate scenarios",
+      "evidence_locators": [
+        "Sect.2.3.2 Eqs.(3)-(5), PDF pp.5-6",
+        "Sect.2.5 optimization",
+        "Sect.3.1, PDF pp.8-9",
+        "Sect.3.2-3.3 and Sect.4"
+      ],
+      "findings": "Runoff and TSS NSE calibration 0.89/0.82, validation 0.69/0.65. Cost-effectiveness/green-grey composition change with co-benefit coefficient and future scenarios; marginal benefits flatten.",
+      "limitations": "Co-benefits represented by simplified alpha coefficient; storage locations fixed. Scenario analysis does not constitute probability-based robustness or calibrated climate forecast.",
+      "critical_appraisal": "Valuable for explicit lifecycle costing and transparent sensitivity; outcome is pollution control, not automatically spatial flood damage."
+    },
+    {
+      "id": "oraei2012",
+      "title": "Multi-objective optimization for combined quality–quantity urban runoff control",
+      "authors": [
+        "S. Oraei Zare",
+        "B. Saghafian",
+        "A. Shamsai"
+      ],
+      "year": 2012,
+      "doi": "10.5194/hess-16-4531-2012",
+      "doi_url": "https://doi.org/10.5194/hess-16-4531-2012",
+      "study_type": "primary numerical case study",
+      "fulltext_status": "retrieved",
+      "read_status": "full text retrieved; methods, results, discussion and limitations examined in extracted text",
+      "source_file": "/Users/mac/Desktop/FYP/FloodOpt/literature_review/sources/drainage/oraei2012.pdf",
+      "text_file": "/Users/mac/Desktop/FYP/FloodOpt/literature_review/sources/drainage/oraei2012.txt",
+      "sha256": "d135f51ba4aa4b7d1008c7de83c2ec49bca6bae523c91e4653b1c6290c3bf20c",
+      "method": "SWMM SCS-CN/kinematic-wave with NSGA-II; 192 BMP and land-use variables across 32 Tehran subbasins; k-means scenarios",
+      "evidence_locators": [
+        "Sect.3.4.1-3.4.2 Eqs.(3)-(15), PDF p.5",
+        "Sect.4 results",
+        "Sect.5 summary and conclusions"
+      ],
+      "findings": "Combines implementation/maintenance/land-development and damage costs, pollutant constraints and runoff volume; clusters 200 Pareto points to ten groups.",
+      "limitations": "Kinematic-wave routing cannot support detailed backwater/surcharge claims; local costs/design guidance limit transferability. No empirical calibration evidence found in examined full text.",
+      "critical_appraisal": "Shows combined quality-quantity-cost planning long predates current ML optimization. Do not equate heuristic nondominance with certified global optimality."
+    },
+    {
+      "id": "park2026",
+      "title": "Benchmarking Multi-Objective Optimizers for Climate-Stressed Urban Drainage Network Retrofit Planning: A Simulation-Budget Comparison",
+      "authors": [
+        "Samuel Park",
+        "Jaekyoung Kim"
+      ],
+      "year": 2026,
+      "doi": "10.3390/w18222859",
+      "doi_url": "https://doi.org/10.3390/w18222859",
+      "study_type": "primary numerical case study",
+      "fulltext_status": "retrieved",
+      "read_status": "full text retrieved; methods, results, discussion and limitations examined in extracted text",
+      "source_file": "/Users/mac/Desktop/FYP/FloodOpt/literature_review/sources/drainage/park2026.pdf",
+      "text_file": "/Users/mac/Desktop/FYP/FloodOpt/literature_review/sources/drainage/park2026.txt",
+      "sha256": "705ff9fdeae97626e27517860a4babbfa360b8e6de081b6c400eda86fe062976",
+      "method": "11 optimizers/baselines, 2000 SWMM simulations per run, five seeds, screened relief-pipe candidates, Banpo Seoul; three objectives; rainfall stress tests",
+      "evidence_locators": [
+        "Sect.2.1 calibration, PDF p.3",
+        "Sect.2.3 and 2.5, PDF pp.4-6",
+        "Sect.4.6, PDF p.19",
+        "Sect.5, PDF pp.19-20"
+      ],
+      "findings": "Leading dominance-based algorithms similar; population choice changes NSGA-II more than differences among leaders. Node-level residual flooding reveals redistribution despite aggregate gains.",
+      "limitations": "One 1D network, candidate screening, one optimization storm and shared untuned configuration; no surface-flow return coupling. Reference front is pooled approximation.",
+      "critical_appraisal": "Especially useful fair-budget baseline; published 16 Nov 2026 and eligible only for review cutoffs on/after that date. Rankings explicitly conditional."
+    },
+    {
+      "id": "ibebuchi2026",
+      "title": "Equity-aware multi-objective optimization of nature-based solutions for flood susceptibility reduction",
+      "authors": [
+        "Chibuike Chiedozie Ibebuchi",
+        "Itohan-Osa Abu"
+      ],
+      "year": 2026,
+      "doi": "10.1007/s10669-026-10153-3",
+      "doi_url": "https://doi.org/10.1007/s10669-026-10153-3",
+      "study_type": "primary numerical case study",
+      "fulltext_status": "retrieved",
+      "read_status": "full text retrieved; methods, results, discussion and limitations examined in extracted text",
+      "source_file": "/Users/mac/Desktop/FYP/FloodOpt/literature_review/sources/drainage/ibebuchi2026.html",
+      "text_file": "/Users/mac/Desktop/FYP/FloodOpt/literature_review/sources/drainage/ibebuchi2026.txt",
+      "sha256": "39e482c92ab34043b1397f1c9dc0661887c3d921caf00b31c317e139caadeb04",
+      "method": "Maryland CBG-scale tree/wetland allocation; exact, greedy, random and PPO benchmarks; budget/suitability/capacity constraints; aggregate and vulnerability-weighted benefit",
+      "evidence_locators": [
+        "Sect.2.4-2.7, especially Eqs.(5)-(7)",
+        "Sect.3.2, Table 3",
+        "Sect.4.4 limitations",
+        "Sect.5 conclusion"
+      ],
+      "findings": "Moderate vulnerability weighting redirects modeled benefits at small aggregate susceptibility loss. Greedy approximates exact solutions while PPO remains suboptimal.",
+      "limitations": "Susceptibility outcomes, not hydraulic inundation/observed losses. Baseline balanced accuracy 0.65; effectiveness/curvature/cost/land fractions are scenario assumptions and uncertainty not propagated probabilistically.",
+      "critical_appraisal": "Important equity formulation with explicit limits. Online 11 Nov 2026; issue 2027. Not evidence that a specific physical flood intervention produces the modeled percentages."
+    },
+    {
+      "id": "rtc_dynamic2026",
+      "title": "Model Predictive Control for Multi-Objective Optimization of Separate Sewer Networks Based on Dynamic Weights",
+      "authors": [
+        "Chonghua Xue",
+        "Yaxin Ren",
+        "Xu Tan",
+        "Feng Xiong",
+        "Manman Liang",
+        "Shengkai Wang",
+        "Yimeng Zhao",
+        "Fengchang Zhao",
+        "Junqi Li"
+      ],
+      "year": 2026,
+      "doi": "10.3390/app16115177",
+      "doi_url": "https://doi.org/10.3390/app16115177",
+      "study_type": "primary numerical case study",
+      "fulltext_status": "retrieved",
+      "read_status": "full text retrieved; methods, results, discussion and limitations examined in extracted text",
+      "source_file": "/Users/mac/Desktop/FYP/FloodOpt/literature_review/sources/drainage/rtc_dynamic2026.pdf",
+      "text_file": "/Users/mac/Desktop/FYP/FloodOpt/literature_review/sources/drainage/rtc_dynamic2026.txt",
+      "sha256": "2a9e01d5939df82d34e0aea2cc65e07f40118f245fe6d2fe6b25484be358488a",
+      "method": "SWMM/NSGA-II rolling MPC; binary pump schedules, dynamic weights among overflow, energy, methane-emission potential; Changzhou separate sewers, RDII",
+      "evidence_locators": [
+        "Sect.2.1.3, PDF pp.5-6",
+        "Sect.2.2.2-2.2.3, PDF pp.6-8",
+        "Sect.3.1, PDF pp.10-11",
+        "Sect.4.4 and Sect.5, PDF pp.20-23"
+      ],
+      "findings": "Dynamic objective priorities improve simulated multiobjective performance against rule-based and static-weight MPC. Hydraulic validation NSE 0.62/0.59.",
+      "limitations": "Estimated steady control solve 470 s and initial 1560 s exceed 300 s interval, so strict realtime execution unproven. Methane is modeled potential. Text has F2/F4 monitoring-label inconsistency; later clarification identifies F4 as monitoring metric.",
+      "critical_appraisal": "Strong cautionary compute example: operational usefulness requires deadlines as well as hydraulic gains; simulated control is not demonstrated field deployment."
+    },
+    {
+      "id": "zhang2026",
+      "title": "Differentiable neural network-based models enable gradient-based optimization for model predictive control of urban drainage networks",
+      "authors": [
+        "Zhiyu Zhang",
+        "Wenchong Tian",
+        "Zhenliang Liao",
+        "Zhiguo Yuan"
+      ],
+      "year": 2026,
+      "doi": "10.1016/j.watres.2025.125188",
+      "doi_url": "https://doi.org/10.1016/j.watres.2025.125188",
+      "fulltext_status": "not retrieved: publisher HTTP403; institutional record contains abstract and bibliography only",
+      "read_status": "abstract and institutional metadata only; excluded from fulltext synthesis count",
+      "source_file": "/Users/mac/Desktop/FYP/FloodOpt/literature_review/sources/drainage/zhang2026.html",
+      "evidence_locators": [
+        "CityUHK record abstract and publication metadata"
+      ],
+      "method": "Differentiable NN internal models and Quasi-Newton optimizer; two networks; genetic-algorithm comparators (abstract level only)",
+      "findings": "Abstract reports 100-1000-fold optimization acceleration relative to GA supported by physics-based model; requires full-text verification before detailed quantitative use.",
+      "limitations": "Full methods, preprocessing/training costs, constraints, event split and limitations not verified.",
+      "critical_appraisal": "Highly relevant adjacent study; prevents unsupported novelty claim for neural-gradient drainage MPC. Issue 1 Mar 2026; online 17 Dec 2025."
+    }
+  ],
+  "physical_constraint_note": "Capacity-limited, water-availability-limited removal is expected mass conservation, not alone a novelty claim. See Martínez et al. Eq.(13)."
+}

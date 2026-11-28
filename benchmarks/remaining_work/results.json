@@ -1,0 +1,274 @@
+{
+  "automated_tests": "Passed; see automated_tests.txt",
+  "date": "2026-11-28",
+  "scope": "First verification batch; not a completed hydraulic or optimization project",
+  "remaining": [
+    "Historical urban datasets and field validation",
+    "Full-dynamic/Roe and nonlinear 2D reference comparisons",
+    "2012 oscillation discrepancy",
+    "Feasible drainage allocation and held-out-event design evaluation",
+    "Gradient checks in more wetting and near-switch regimes"
+  ],
+  "gradients": {
+    "directional_checks": [
+      {
+        "perturbation": 0.001,
+        "ad_directional": -0.021336077665784103,
+        "finite_difference": -0.021335845755793455,
+        "absolute_error": 2.319099906486488e-07,
+        "relative_error": 1.0869382567938177e-05
+      },
+      {
+        "perturbation": 0.0001,
+        "ad_directional": -0.021336077665784103,
+        "finite_difference": -0.021336068127143087,
+        "absolute_error": 9.538641015938154e-09,
+        "relative_error": 4.470662867540517e-07
+      },
+      {
+        "perturbation": 1e-05,
+        "ad_directional": -0.021336077665784103,
+        "finite_difference": -0.021336077654339824,
+        "absolute_error": 1.144427955179772e-11,
+        "relative_error": 5.363816035479895e-10
+      },
+      {
+        "perturbation": 1e-06,
+        "ad_directional": -0.021336077665784103,
+        "finite_difference": -0.021336077670255915,
+        "absolute_error": 4.471811809736437e-12,
+        "relative_error": 2.0958921690221066e-10
+      },
+      {
+        "perturbation": 1e-07,
+        "ad_directional": -0.021336077665784103,
+        "finite_difference": -0.021336077596530167,
+        "absolute_error": 6.925393591927786e-11,
+        "relative_error": 3.2458606968017322e-09
+      },
+      {
+        "perturbation": 1e-08,
+        "ad_directional": -0.021336077665784103,
+        "finite_difference": -0.02133607808658955,
+        "absolute_error": 4.2080544604417014e-10,
+        "relative_error": 1.9722718141348004e-08
+      }
+    ],
+    "truncation": [
+      {
+        "chunk_steps": 5,
+        "forward_max_difference_m": 0.0,
+        "loss_difference": 0.0,
+        "relative_gradient_difference": 0.9399132023187442
+      },
+      {
+        "chunk_steps": 20,
+        "forward_max_difference_m": 0.0,
+        "loss_difference": 0.0,
+        "relative_gradient_difference": 0.7903210118135562
+      },
+      {
+        "chunk_steps": 50,
+        "forward_max_difference_m": 0.0,
+        "loss_difference": 0.0,
+        "relative_gradient_difference": 0.4938815465224239
+      }
+    ],
+    "full_event_loss_m2": 0.00665665636128667,
+    "full_gradient": [
+      [
+        -0.06851808720845426,
+        -0.06704528254194354,
+        -0.06491232131784198
+      ],
+      [
+        -0.06849606295141877,
+        -0.06715799747374224,
+        -0.06484287247311712
+      ]
+    ],
+    "forward_backward_runtime_s": 0.08076099999999986,
+    "maximum_water_residual_m3": 7.66053886991358e-15,
+    "minimum_depth_m": 0.04997575431562501,
+    "maximum_cfl": 0.038361733863317496
+  },
+  "analytical_2d": {
+    "reference": "Linearized inviscid standing wave; both spatial directions active",
+    "depth_m": 1.0,
+    "amplitude_m": 0.0001,
+    "length_m": 100.0,
+    "duration_s": 8.0,
+    "omega_rad_s": 0.13915517897274726,
+    "roughness": 0.0,
+    "runs": [
+      {
+        "cells_per_axis": 20,
+        "cell_size_m": 5.0,
+        "nominal_dt_s": 0.22576182049286544,
+        "steps": 36,
+        "rmse_m": 6.517082800445849e-07,
+        "rmse_over_initial_amplitude": 0.006517082800445848,
+        "max_error_m": 1.2988492490428882e-06,
+        "max_water_residual_m3": 0.0,
+        "max_cfl": 0.2000099381947837,
+        "runtime_s": 0.008982083000000252
+      },
+      {
+        "cells_per_axis": 40,
+        "cell_size_m": 2.5,
+        "nominal_dt_s": 0.11288091024643272,
+        "steps": 71,
+        "rmse_m": 3.396086958563994e-07,
+        "rmse_over_initial_amplitude": 0.0033960869585639942,
+        "max_error_m": 6.816982263124771e-07,
+        "max_water_residual_m3": 0.0,
+        "max_cfl": 0.2000099843374512,
+        "runtime_s": 0.02289837500000047
+      },
+      {
+        "cells_per_axis": 80,
+        "cell_size_m": 1.25,
+        "nominal_dt_s": 0.05644045512321636,
+        "steps": 142,
+        "rmse_m": 1.7296091439382383e-07,
+        "rmse_over_initial_amplitude": 0.0017296091439382383,
+        "max_error_m": 3.493349245431432e-07,
+        "max_water_residual_m3": 0.0,
+        "max_cfl": 0.20000999589538634,
+        "runtime_s": 0.09585225000000008
+      }
+    ],
+    "limitation": "Small-amplitude analytical limit; not a nonlinear wetting-front or urban validation"
+  },
+  "saturation": {
+    "initial_depth_m": 0.02,
+    "duration_s": 0.1,
+    "saturation_capacity_m_s": 0.2,
+    "limitation": "Depth has a kink at the tie; squared final depth has zero first derivative there"
+  },
+  "oscillation_diagnostics": {
+    "runs": [
+      {
+        "boundary_distance_m": 12.5,
+        "cfl_target": 0.4,
+        "status": "completed",
+        "surface_increments_above_1mm": 0,
+        "maximum_surface_increment_m": 0.00014062287275251606,
+        "minimum_depth_m": 0.0,
+        "limited_faces": 0,
+        "rmse_m": 0.012336035649205069,
+        "message": ""
+      },
+      {
+        "boundary_distance_m": 12.5,
+        "cfl_target": 0.7,
+        "status": "completed",
+        "surface_increments_above_1mm": 0,
+        "maximum_surface_increment_m": 0.0002742746172399446,
+        "minimum_depth_m": 0.0,
+        "limited_faces": 0,
+        "rmse_m": 0.012189759146587,
+        "message": ""
+      },
+      {
+        "boundary_distance_m": 12.5,
+        "cfl_target": 0.9,
+        "status": "completed",
+        "surface_increments_above_1mm": 0,
+        "maximum_surface_increment_m": 0.0005091813881858975,
+        "minimum_depth_m": 0.0,
+        "limited_faces": 0,
+        "rmse_m": 0.012093882377117766,
+        "message": ""
+      },
+      {
+        "boundary_distance_m": 25.0,
+        "cfl_target": 0.4,
+        "status": "completed",
+        "surface_increments_above_1mm": 0,
+        "maximum_surface_increment_m": 0.00038668551092513326,
+        "minimum_depth_m": 0.0,
+        "limited_faces": 0,
+        "rmse_m": 0.012432885618890215,
+        "message": ""
+      },
+      {
+        "boundary_distance_m": 25.0,
+        "cfl_target": 0.7,
+        "status": "completed",
+        "surface_increments_above_1mm": 0,
+        "maximum_surface_increment_m": 0.00013433775835158812,
+        "minimum_depth_m": 0.0,
+        "limited_faces": 0,
+        "rmse_m": 0.012286291643387041,
+        "message": ""
+      },
+      {
+        "boundary_distance_m": 25.0,
+        "cfl_target": 0.9,
+        "status": "completed",
+        "surface_increments_above_1mm": 0,
+        "maximum_surface_increment_m": 0.0005996047609226896,
+        "minimum_depth_m": 0.0,
+        "limited_faces": 0,
+        "rmse_m": 0.012190704293526235,
+        "message": ""
+      }
+    ],
+    "interpretation": "Controlled diagnostic variants; not replacement historical configurations. Final-profile increment counts do not exclude transient oscillations. No claim of reproducing the paper's severe oscillations."
+  },
+  "same_model_refinement": {
+    "runs": [
+      {
+        "cell_size_m": 200,
+        "same_model_reference_cell_size_m": 1.25,
+        "same_model_rmse_m": 0.16938157583881755,
+        "full_equation_reference_rmse_m": 0.0977288746246056
+      },
+      {
+        "cell_size_m": 100,
+        "same_model_reference_cell_size_m": 1.25,
+        "same_model_rmse_m": 0.0947964081244369,
+        "full_equation_reference_rmse_m": 0.044724777487620625
+      },
+      {
+        "cell_size_m": 50,
+        "same_model_reference_cell_size_m": 1.25,
+        "same_model_rmse_m": 0.06408544601493063,
+        "full_equation_reference_rmse_m": 0.01936524839966725
+      },
+      {
+        "cell_size_m": 25,
+        "same_model_reference_cell_size_m": 1.25,
+        "same_model_rmse_m": 0.04069292878240924,
+        "full_equation_reference_rmse_m": 0.04508347591075818
+      },
+      {
+        "cell_size_m": 10,
+        "same_model_reference_cell_size_m": 1.25,
+        "same_model_rmse_m": 0.01940530020866199,
+        "full_equation_reference_rmse_m": 0.06604871509165706
+      },
+      {
+        "cell_size_m": 5,
+        "same_model_reference_cell_size_m": 1.25,
+        "same_model_rmse_m": 0.009758124411612465,
+        "full_equation_reference_rmse_m": 0.07338950461162773
+      }
+    ],
+    "fine_reference_runs": [
+      {
+        "cell_size_m": 2.5,
+        "steps": 28650,
+        "max_mass_residual_m2": 3.9108272176235914e-11
+      },
+      {
+        "cell_size_m": 1.25,
+        "steps": 57299,
+        "max_mass_residual_m2": 9.458744898438454e-11
+      }
+    ],
+    "fine_reference_sensitivity_rmse_m": 0.003934199337177917,
+    "limitation": "Finite numerical reference with interpolation; no exact local-inertial solution or formal convergence order claimed"
+  }
+}

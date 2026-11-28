@@ -1,0 +1,279 @@
+{
+  "date": "2026-11-19",
+  "engine": "web.run general web search; publisher/arXiv/institutional direct opens; urllib direct retrieval",
+  "searches": [
+    {
+      "batch": 1,
+      "query": "Souhar Faure 2011 shallow water automatic differentiation sensitivity",
+      "filters": null,
+      "notes": "Actual executed query; general search results include irrelevant hits; no fabricated database count"
+    },
+    {
+      "batch": 1,
+      "query": "Pujol 2022 DassFlow adjoint shallow water",
+      "filters": null,
+      "notes": "Actual executed query; general search results include irrelevant hits; no fabricated database count"
+    },
+    {
+      "batch": 1,
+      "query": "differentiable shallow water USWE flood solver",
+      "filters": null,
+      "notes": "Actual executed query; general search results include irrelevant hits; no fabricated database count"
+    },
+    {
+      "batch": 1,
+      "query": "2026 differentiable urban drainage model predictive control",
+      "filters": null,
+      "notes": "Actual executed query; general search results include irrelevant hits; no fabricated database count"
+    },
+    {
+      "batch": 2,
+      "query": "\"Souhar\" \"Faure\" \"2011\" sensitivity",
+      "filters": null,
+      "notes": "Actual executed query; general search results include irrelevant hits; no fabricated database count"
+    },
+    {
+      "batch": 2,
+      "query": "\"differentiable\" \"flood\" surrogate gradient optimization 2024 2025",
+      "filters": null,
+      "notes": "Actual executed query; general search results include irrelevant hits; no fabricated database count"
+    },
+    {
+      "batch": 2,
+      "query": "\"DiffSWE2d\"",
+      "filters": null,
+      "notes": "Actual executed query; general search results include irrelevant hits; no fabricated database count"
+    },
+    {
+      "batch": 2,
+      "query": "\"Pujol\" \"2022\" \"6085\"",
+      "filters": null,
+      "notes": "Actual executed query; general search results include irrelevant hits; no fabricated database count"
+    },
+    {
+      "batch": 3,
+      "query": "\"Souhar\" \"Faure\" \"2011\" shallow",
+      "filters": null,
+      "notes": "Actual executed query; general search results include irrelevant hits; no fabricated database count"
+    },
+    {
+      "batch": 3,
+      "query": "\"Adjoint-based sensitivity analysis and assimilation of multi-source\"",
+      "filters": null,
+      "notes": "Actual executed query; general search results include irrelevant hits; no fabricated database count"
+    },
+    {
+      "batch": 3,
+      "query": "\"Pujol\" \"DassFlow\" \"2022\" multi",
+      "filters": null,
+      "notes": "Actual executed query; general search results include irrelevant hits; no fabricated database count"
+    },
+    {
+      "batch": 3,
+      "query": "\"Hydrograd v2.0\"",
+      "filters": null,
+      "notes": "Actual executed query; general search results include irrelevant hits; no fabricated database count"
+    },
+    {
+      "batch": 4,
+      "query": "\"Souhar\" \"Faure\" \"2011\" sensitivity hydraulic",
+      "filters": null,
+      "notes": "Actual executed query; general search results include irrelevant hits; no fabricated database count"
+    },
+    {
+      "batch": 4,
+      "query": "\"Inverse algorithms\" \"wet dry fronts\" Monnier pdf",
+      "filters": null,
+      "notes": "Actual executed query; general search results include irrelevant hits; no fabricated database count"
+    },
+    {
+      "batch": 5,
+      "query": "\"fld.2263\" pdf",
+      "filters": null,
+      "notes": "Actual executed query; general search results include irrelevant hits; no fabricated database count"
+    },
+    {
+      "batch": 5,
+      "query": "\"125188\" Zhang differentiable pdf",
+      "filters": null,
+      "notes": "Actual executed query; general search results include irrelevant hits; no fabricated database count"
+    },
+    {
+      "batch": 5,
+      "query": "\"Adjoint-based sensitivity\" \"2024\" \"Garambois\"",
+      "filters": null,
+      "notes": "Actual executed query; general search results include irrelevant hits; no fabricated database count"
+    },
+    {
+      "batch": 6,
+      "query": "\"fld.2263\" \"hal\"",
+      "filters": null,
+      "notes": "Actual executed query; general search results include irrelevant hits; no fabricated database count"
+    },
+    {
+      "batch": 6,
+      "query": "\"131885\" \"hal\"",
+      "filters": null,
+      "notes": "Actual executed query; general search results include irrelevant hits; no fabricated database count"
+    },
+    {
+      "batch": 6,
+      "query": "\"125188\" \"GNN-UDS\"",
+      "filters": null,
+      "notes": "Actual executed query; general search results include irrelevant hits; no fabricated database count"
+    },
+    {
+      "batch": 6,
+      "query": "\"Souhar\" \"2263\" pdf hydraulic",
+      "filters": null,
+      "notes": "Actual executed query; general search results include irrelevant hits; no fabricated database count"
+    },
+    {
+      "batch": 7,
+      "query": "\"Souhar\" \"Automatic differentiation strategy\" pdf mage",
+      "filters": null,
+      "notes": "Actual executed query; general search results include irrelevant hits; no fabricated database count"
+    },
+    {
+      "batch": 7,
+      "query": "\"solver-in-the-loop\" \"coastal hydrodynamics\"",
+      "filters": null,
+      "notes": "Actual executed query; general search results include irrelevant hits; no fabricated database count"
+    },
+    {
+      "batch": 8,
+      "query": "\"hal-01344008\" pdf",
+      "filters": null,
+      "notes": "Actual executed query; general search results include irrelevant hits; no fabricated database count"
+    },
+    {
+      "batch": 8,
+      "query": "\"Souhar\" \"fld.2263\" filetype:pdf",
+      "filters": null,
+      "notes": "Actual executed query; general search results include irrelevant hits; no fabricated database count"
+    },
+    {
+      "batch": 8,
+      "query": "\"hal-04643149\" pdf",
+      "filters": null,
+      "notes": "Actual executed query; general search results include irrelevant hits; no fabricated database count"
+    },
+    {
+      "batch": 8,
+      "query": "\"Differentiable neural network-based\" filetype:pdf",
+      "filters": null,
+      "notes": "Actual executed query; general search results include irrelevant hits; no fabricated database count"
+    }
+  ],
+  "candidate_ledger": [
+    {
+      "id": "GuoLeitao2025",
+      "title": "Designing pluvial flood-safe urban landscapes using differentiable surrogate flood models",
+      "doi": "10.2166/bgs.2025.042",
+      "decision": "Full-read evidence synthesis",
+      "reason": "Full main text read; extracted text inspected, no independent numerical replication"
+    },
+    {
+      "id": "Li2026Inunda",
+      "title": "Inunda: A GPU-Native, Differentiable Solver for High-Resolution Flood Inundation Modeling",
+      "doi": "10.48550/arXiv.2607.09614",
+      "decision": "Full-read evidence synthesis",
+      "reason": "Full main text read; extracted text inspected, no independent numerical replication"
+    },
+    {
+      "id": "SouharFaure2011",
+      "title": "Automatic differentiation strategy for the local sensitivity analysis of a one-dimensional hydraulic model",
+      "doi": "10.1002/fld.2263",
+      "decision": "Awaiting full-text/read; context/candidate only",
+      "reason": "PDF https://onlinelibrary.wiley.com/doi/pdf/10.1002/fld.2263 HTTP403"
+    },
+    {
+      "id": "Monnier2016",
+      "title": "Inverse algorithms for 2D shallow water equations in presence of wet dry fronts: Application to flood plain dynamics",
+      "doi": "10.1016/j.advwatres.2016.07.005",
+      "decision": "Awaiting full-text/read; context/candidate only",
+      "reason": "HAL retrieval stalled/protected; publisher abstract only"
+    },
+    {
+      "id": "Pujol2022",
+      "title": "Multi-dimensional hydrological–hydraulic model with variational data assimilation for river networks and floodplains",
+      "doi": "10.5194/gmd-15-6085-2022",
+      "decision": "Full-read evidence synthesis",
+      "reason": "Full main text read; extracted text inspected, no independent numerical replication"
+    },
+    {
+      "id": "Pujol2024",
+      "title": "Adjoint-based sensitivity analysis and assimilation of multi-source data for the inference of spatio-temporal parameters in a 2D urban flood hydraulic model",
+      "doi": "10.1016/j.jhydrol.2024.131885",
+      "decision": "Awaiting full-text/read; context/candidate only",
+      "reason": "ScienceDirect403; https://hal.science/hal-04643149v1 Anubis access denied"
+    },
+    {
+      "id": "LiuSong2025",
+      "title": "Scientific Machine Learning of Flow Resistance Using Universal Shallow Water Equations with Differentiable Programming",
+      "doi": "10.1029/2025WR040265",
+      "decision": "Full-read evidence synthesis",
+      "reason": "Full main text read; extracted text inspected, no independent numerical replication"
+    },
+    {
+      "id": "Zhang2026",
+      "title": "Differentiable neural network-based models enable gradient-based optimization for model predictive control of urban drainage networks",
+      "doi": "10.1016/j.watres.2025.125188",
+      "decision": "Awaiting full-text/read; context/candidate only",
+      "reason": "ScienceDirect open403; institutional repository gives metadata, no accessible PDF; GitHub tree checked but no paper identified"
+    },
+    {
+      "id": "CardosoBihlo2026",
+      "title": "A solver-in-the-loop framework for end-to-end differentiable coastal hydrodynamics",
+      "doi": "10.48550/arXiv.2604.07129",
+      "decision": "Awaiting full-text/read; context/candidate only",
+      "reason": "Abstract/metadata only; do not treat as full-text inclusion"
+    },
+    {
+      "id": "Xu2026",
+      "title": "DiffSWE2d: a differentiable Shallow Water Equations solver for end-to-end flood and tsunami modelling",
+      "doi": "10.48550/arXiv.2609.11426",
+      "decision": "Full-read evidence synthesis",
+      "reason": "Full main text read; extracted text inspected, no independent numerical replication"
+    },
+    {
+      "id": "Liu2026Hydrograd",
+      "title": "Hydrograd v2.0: a differentiable two-dimensional shallow-water model on unstructured meshes with steady and unsteady adjoints for calibration and closure learning",
+      "doi": "10.48550/arXiv.2611.11540",
+      "decision": "Full-read evidence synthesis",
+      "reason": "Full main text read; extracted text inspected, no independent numerical replication"
+    }
+  ],
+  "other_candidates": [
+    {
+      "title": "Automatic sensitivity analysis of a finite volume model for two-dimensional shallow water flows",
+      "authors": "Souhar, Faure, Paquier",
+      "year": 2007,
+      "doi": "10.1007/s10652-007-9028-5",
+      "decision": "Context candidate; not full-read",
+      "retrieval": "CiteSeerX PDF404; HAL request protected/stalled"
+    },
+    {
+      "title": "Physics-Informed, Differentiable Hydrologic Models for Capturing Unseen Extreme Events",
+      "doi": "10.1029/2025WR040414",
+      "decision": "Outside direct hydraulic focus; basin conceptual hydrology; refer to main review if needed"
+    },
+    {
+      "title": "WarpFlow v1.0: A Single-Source CPU/GPU Shallow-Water Solver for Operational City-Scale Urban Flood Modeling",
+      "doi": "10.5194/egusphere-2026-5446",
+      "decision": "Not pursued in differentiable subreview; forwardGPU solver discovery"
+    },
+    {
+      "title": "A prompt-guided differentiable physics model for flood forecasting in data-scarce basins",
+      "decision": "Not pursued: conceptual rainfall-runoff focus"
+    }
+  ],
+  "retrieval_notes": [
+    "Original Guo and Inunda supplied extracted texts read without editing.",
+    "Retrieved PDFs retained for Pujol2022,LiuSong2025,DiffSWE2026,Hydrograd2026,Aegir2026.",
+    "Extracted PDF text via pypdf with explicit PDF-page markers.",
+    "Requests library unavailable initially; switched to urllib; did not infer retrieval from search snippets.",
+    "No requests for account access, no emails sent, no author-contact claims.",
+    "No systematic database hit totals or duplicate-screening totals asserted from search display."
+  ]
+}

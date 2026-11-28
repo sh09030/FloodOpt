@@ -1,0 +1,11 @@
+Backend: torch
+case          dt     h_A(10s)     h_B(10s)   end |Δh_A|  end |Δh_B|    max |ΔV| m³   max rel ΔV   max CFL
+unequal      0.20  0.196689084  0.203310916   2.891e-03   2.891e-03     5.329e-15    5.329e-16   0.06862
+unequal      0.10  0.194735243  0.205264757   9.376e-04   9.376e-04     5.329e-15    5.329e-16   0.03431
+unequal      0.05  0.193797642  0.206202358   0.000e+00   0.000e+00     3.553e-15    3.553e-16   0.01716
+equilibrium  0.20  0.200000000  0.200000000   0.000e+00   0.000e+00     0.000e+00    0.000e+00   0.05603
+equilibrium  0.10  0.200000000  0.200000000   0.000e+00   0.000e+00     0.000e+00    0.000e+00   0.02801
+equilibrium  0.05  0.200000000  0.200000000   0.000e+00   0.000e+00     0.000e+00    0.000e+00   0.01401
+All six runs: volume, positive depth and CFL checks PASS.
+All three equilibrium runs: unchanged depth and zero discharge PASS.
+No exact convergence rate or physical validation is established.

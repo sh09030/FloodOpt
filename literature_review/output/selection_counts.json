@@ -1,0 +1,32 @@
+{
+  "indexed_appearances": 883,
+  "indexed_unique": 850,
+  "duplicates_removed": 33,
+  "screen_excluded": 434,
+  "screen_seek": 416,
+  "core_unique": 50,
+  "core_detailed_assessed": 43,
+  "supplementary_unique": 22,
+  "indexed_detailed_assessed": 26,
+  "pending_indexed": 48,
+  "search_queries": 10,
+  "unresolved_indexed_total": 384,
+  "per_domain": {
+    "hydraulics": 229,
+    "differentiable": 126,
+    "drainage": 403,
+    "gpu": 92
+  },
+  "assessment_states": {
+    "assessed_detailed": 26,
+    "excluded_at_screening": 434,
+    "report_not_retrieved": 232,
+    "awaiting_eligibility_or_appraisal": 48,
+    "excluded_fulltext_language": 4,
+    "invalid_file_not_retrieved": 2,
+    "fulltext_identity_unverified": 27,
+    "excluded_fulltext_scope": 1,
+    "retrieval_route_incomplete": 75,
+    "excluded_fulltext_report_type": 1
+  }
+}

@@ -1,0 +1,1262 @@
+[
+  {
+    "record_id": "OA0201",
+    "title": "Legitimizing differentiated flood protection levels – Consequences of the European flood risk management plan",
+    "decision": "exclude",
+    "reason": "Flood protection policy/legitimacy; no computational hydraulic propagation or gradient-sensitive design identified by title.",
+    "basis": "title and supplied OpenAlex metadata; abstract unavailable",
+    "reviewer": "Single AI-assisted domain screening process",
+    "screened_date": "2026-11-19",
+    "provisional_fulltext_eligibility": false
+  },
+  {
+    "record_id": "OA0202",
+    "title": "The necessity of the riverbed management treatment in the mirror of the introduction of the differentiated flood-prevention",
+    "decision": "exclude",
+    "reason": "Qualitative riverbed-maintenance/flood-protection strategy; abstract does not report a computational hydraulic study.",
+    "basis": "title and supplied OpenAlex abstract",
+    "reviewer": "Single AI-assisted domain screening process",
+    "screened_date": "2026-11-19",
+    "provisional_fulltext_eligibility": false
+  },
+  {
+    "record_id": "OA0203",
+    "title": "Combining Geospatial Data and Numerical Models to Map and Differentiate Flooding Extents Caused by Two Tropical Storms in the Philippines",
+    "decision": "seek_fulltext",
+    "reason": "Potentially relevant computational flood hydraulics/uncertainty study; retain for full-text eligibility, including potential handoff to hydraulics domain.",
+    "basis": "title and supplied OpenAlex abstract",
+    "reviewer": "Single AI-assisted domain screening process",
+    "screened_date": "2026-11-19",
+    "provisional_fulltext_eligibility": true
+  },
+  {
+    "record_id": "OA0204",
+    "title": "Differentiating “floods” and “floods” : apparent paradox between flood intensity reconstructions at high and low elevation sites in NW Alps over the last 2 millennia",
+    "decision": "exclude",
+    "reason": "Paleoflood intensity reconstruction; no computational hydraulic design/derivative method.",
+    "basis": "title and supplied OpenAlex metadata; abstract unavailable",
+    "reviewer": "Single AI-assisted domain screening process",
+    "screened_date": "2026-11-19",
+    "provisional_fulltext_eligibility": false
+  },
+  {
+    "record_id": "OA0205",
+    "title": "Origin of two differentiation trends in the Emeishan flood ba-salts",
+    "decision": "exclude",
+    "reason": "Geology/petrology/paleontology/flood-sediment study; no relevant computational hydraulic method.",
+    "basis": "title and supplied OpenAlex metadata; abstract unavailable",
+    "reviewer": "Single AI-assisted domain screening process",
+    "screened_date": "2026-11-19",
+    "provisional_fulltext_eligibility": false
+  },
+  {
+    "record_id": "OA0206",
+    "title": "Vulnerability analysis of the gender-differentiated impact of flooding in Budalangi Flood Plains, Kenya",
+    "decision": "exclude",
+    "reason": "Social vulnerability, governance, spatial risk/resilience differentiation or historical/statistical flood characterization; no computational hydraulic propagation or gradient-sensitive flood/drainage optimization identified.",
+    "basis": "title and supplied OpenAlex abstract",
+    "reviewer": "Single AI-assisted domain screening process",
+    "screened_date": "2026-11-19",
+    "provisional_fulltext_eligibility": false
+  },
+  {
+    "record_id": "OA0207",
+    "title": "DISC-Flood: Differentiable Inference of Statistical Components for SAR Flood Mapping",
+    "decision": "exclude",
+    "reason": "SAR segmentation/image classification; differentiation concerns statistical image inference, not hydraulic flooding gradients.",
+    "basis": "title and supplied OpenAlex abstract",
+    "reviewer": "Single AI-assisted domain screening process",
+    "screened_date": "2026-11-19",
+    "provisional_fulltext_eligibility": false
+  },
+  {
+    "record_id": "OA0208",
+    "title": "Urban flood risk differentiation under land use scenario simulation",
+    "decision": "exclude",
+    "reason": "Random-forest/multicriteria flood-risk and land-use susceptibility assessment; no surface-flow solver or hydraulic design optimization.",
+    "basis": "title and supplied OpenAlex abstract",
+    "reviewer": "Single AI-assisted domain screening process",
+    "screened_date": "2026-11-19",
+    "provisional_fulltext_eligibility": false
+  },
+  {
+    "record_id": "OA0209",
+    "title": "Differentiation of flood driving mechanisms between large and small floods for a flood event data set in Germany",
+    "decision": "exclude",
+    "reason": "Conference abstract only; protocol requires full research report, not abstract/slides.",
+    "basis": "title and supplied OpenAlex metadata; abstract unavailable",
+    "reviewer": "Single AI-assisted domain screening process",
+    "screened_date": "2026-11-19",
+    "provisional_fulltext_eligibility": false
+  },
+  {
+    "record_id": "OA0210",
+    "title": "Designing pluvial flood-safe urban landscapes using differentiable surrogate flood models",
+    "decision": "seek_fulltext",
+    "reason": "Direct shallow-water hydraulic adjoint/AD, gradient calibration/control, or numerical derivative/solver method potentially relevant to RQ1/RQ2.",
+    "basis": "title and supplied OpenAlex abstract",
+    "reviewer": "Single AI-assisted domain screening process",
+    "screened_date": "2026-11-19",
+    "provisional_fulltext_eligibility": true
+  },
+  {
+    "record_id": "OA0211",
+    "title": "Niche differentiation and regeneration in the seasonally flooded Melaleuca forests of northern Australia",
+    "decision": "exclude",
+    "reason": "Ecology, genetics, vegetation, crop response or soil ecology; no flood hydraulic propagation/design method.",
+    "basis": "title and supplied OpenAlex abstract",
+    "reviewer": "Single AI-assisted domain screening process",
+    "screened_date": "2026-11-19",
+    "provisional_fulltext_eligibility": false
+  },
+  {
+    "record_id": "OA0212",
+    "title": "Building hazard maps with differentiated risk perception for flood impact assessment",
+    "decision": "seek_fulltext",
+    "reason": "Potentially relevant computational flood hydraulics/uncertainty study; retain for full-text eligibility, including potential handoff to hydraulics domain.",
+    "basis": "title and supplied OpenAlex abstract",
+    "reviewer": "Single AI-assisted domain screening process",
+    "screened_date": "2026-11-19",
+    "provisional_fulltext_eligibility": true
+  },
+  {
+    "record_id": "OA0213",
+    "title": "Environmental vulnerability and resilience: Social differentiation in short‐ and long‐term flood impacts",
+    "decision": "exclude",
+    "reason": "Social vulnerability, governance, spatial risk/resilience differentiation or historical/statistical flood characterization; no computational hydraulic propagation or gradient-sensitive flood/drainage optimization identified.",
+    "basis": "title and supplied OpenAlex abstract",
+    "reviewer": "Single AI-assisted domain screening process",
+    "screened_date": "2026-11-19",
+    "provisional_fulltext_eligibility": false
+  },
+  {
+    "record_id": "OA0214",
+    "title": "Social attitudes towards floods in Poland - spatial differentiation",
+    "decision": "exclude",
+    "reason": "Conference abstract only; protocol requires full research report, not abstract/slides.",
+    "basis": "title and supplied OpenAlex metadata; abstract unavailable",
+    "reviewer": "Single AI-assisted domain screening process",
+    "screened_date": "2026-11-19",
+    "provisional_fulltext_eligibility": false
+  },
+  {
+    "record_id": "OA0215",
+    "title": "Socially Differentiated Urban Flood Governance in Mexico: Ambiguous Negotiations and Fragmented Contestations",
+    "decision": "exclude",
+    "reason": "Social vulnerability, governance, spatial risk/resilience differentiation or historical/statistical flood characterization; no computational hydraulic propagation or gradient-sensitive flood/drainage optimization identified.",
+    "basis": "title and supplied OpenAlex abstract",
+    "reviewer": "Single AI-assisted domain screening process",
+    "screened_date": "2026-11-19",
+    "provisional_fulltext_eligibility": false
+  },
+  {
+    "record_id": "OA0216",
+    "title": "Differentiated strategy is a crucial approach to improve urban flood resilience",
+    "decision": "seek_fulltext",
+    "reason": "Uncertain from title/available abstract whether physical hydraulic modelling meets scope; retain conservatively for full-text scope/type confirmation.",
+    "basis": "title and supplied OpenAlex metadata; abstract unavailable",
+    "reviewer": "Single AI-assisted domain screening process",
+    "screened_date": "2026-11-19",
+    "provisional_fulltext_eligibility": true
+  },
+  {
+    "record_id": "OA0217",
+    "title": "Study on flooding displacement based on the influence of fluid gravity differentiation",
+    "decision": "exclude",
+    "reason": "Social vulnerability, governance, spatial risk/resilience differentiation or historical/statistical flood characterization; no computational hydraulic propagation or gradient-sensitive flood/drainage optimization identified.",
+    "basis": "title and supplied OpenAlex abstract",
+    "reviewer": "Single AI-assisted domain screening process",
+    "screened_date": "2026-11-19",
+    "provisional_fulltext_eligibility": false
+  },
+  {
+    "record_id": "OA0218",
+    "title": "Differentiation of the Emeishan Flood Basalts at the Base and throughout the Crust of Southwest China",
+    "decision": "exclude",
+    "reason": "Geology/petrology/paleontology/flood-sediment study; no relevant computational hydraulic method.",
+    "basis": "title and supplied OpenAlex abstract",
+    "reviewer": "Single AI-assisted domain screening process",
+    "screened_date": "2026-11-19",
+    "provisional_fulltext_eligibility": false
+  },
+  {
+    "record_id": "OA0219",
+    "title": "Spatial Differentiation of Livelihoods and Gender Experiences in Flood-Related Migration",
+    "decision": "exclude",
+    "reason": "Social vulnerability, governance, spatial risk/resilience differentiation or historical/statistical flood characterization; no computational hydraulic propagation or gradient-sensitive flood/drainage optimization identified.",
+    "basis": "title and supplied OpenAlex abstract",
+    "reviewer": "Single AI-assisted domain screening process",
+    "screened_date": "2026-11-19",
+    "provisional_fulltext_eligibility": false
+  },
+  {
+    "record_id": "OA0220",
+    "title": "Automatic Differentiation: A Tool for Variational Data Assimilation and Adjoint Sensitivity Analysis for Flood Modeling",
+    "decision": "seek_fulltext",
+    "reason": "Direct shallow-water hydraulic adjoint/AD, gradient calibration/control, or numerical derivative/solver method potentially relevant to RQ1/RQ2.",
+    "basis": "title and supplied OpenAlex metadata; abstract unavailable",
+    "reviewer": "Single AI-assisted domain screening process",
+    "screened_date": "2026-11-19",
+    "provisional_fulltext_eligibility": true
+  },
+  {
+    "record_id": "OA0221",
+    "title": "Dryness-wetness change and regional differentiation of flood-drought disasters in Guangdong during 1480-1940AD",
+    "decision": "exclude",
+    "reason": "Social vulnerability, governance, spatial risk/resilience differentiation or historical/statistical flood characterization; no computational hydraulic propagation or gradient-sensitive flood/drainage optimization identified.",
+    "basis": "title and supplied OpenAlex metadata; abstract unavailable",
+    "reviewer": "Single AI-assisted domain screening process",
+    "screened_date": "2026-11-19",
+    "provisional_fulltext_eligibility": false
+  },
+  {
+    "record_id": "OA0222",
+    "title": "Tracing the volcanic sources and differentiation of flood basalts using handheld XRF",
+    "decision": "exclude",
+    "reason": "Geology/petrology/paleontology/flood-sediment study; no relevant computational hydraulic method.",
+    "basis": "title and supplied OpenAlex abstract",
+    "reviewer": "Single AI-assisted domain screening process",
+    "screened_date": "2026-11-19",
+    "provisional_fulltext_eligibility": false
+  },
+  {
+    "record_id": "OA0223",
+    "title": "Flood as a fine scale driver of both floristic and functional differentiation in a ripariansystem",
+    "decision": "exclude",
+    "reason": "Ecology, genetics, vegetation, crop response or soil ecology; no flood hydraulic propagation/design method.",
+    "basis": "title and supplied OpenAlex abstract",
+    "reviewer": "Single AI-assisted domain screening process",
+    "screened_date": "2026-11-19",
+    "provisional_fulltext_eligibility": false
+  },
+  {
+    "record_id": "OA0224",
+    "title": "Flood as a fine scale driver of both floristic and functional differentiation in a ripariansystem",
+    "decision": "exclude",
+    "reason": "Ecology, genetics, vegetation, crop response or soil ecology; no flood hydraulic propagation/design method.",
+    "basis": "title and supplied OpenAlex abstract",
+    "reviewer": "Single AI-assisted domain screening process",
+    "screened_date": "2026-11-19",
+    "provisional_fulltext_eligibility": false
+  },
+  {
+    "record_id": "OA0225",
+    "title": "Unraveling the differentiation of a flood basalt sequence using Magma Chamber Simulator",
+    "decision": "exclude",
+    "reason": "Geology/petrology/paleontology/flood-sediment study; no relevant computational hydraulic method.",
+    "basis": "title and supplied OpenAlex metadata; abstract unavailable",
+    "reviewer": "Single AI-assisted domain screening process",
+    "screened_date": "2026-11-19",
+    "provisional_fulltext_eligibility": false
+  },
+  {
+    "record_id": "OA0226",
+    "title": "The Differentiation of a Flood Basalt Sequence Modeled Using the Magma Chamber Simulator",
+    "decision": "exclude",
+    "reason": "Geology/petrology/paleontology/flood-sediment study; no relevant computational hydraulic method.",
+    "basis": "title and supplied OpenAlex metadata; abstract unavailable",
+    "reviewer": "Single AI-assisted domain screening process",
+    "screened_date": "2026-11-19",
+    "provisional_fulltext_eligibility": false
+  },
+  {
+    "record_id": "OA0227",
+    "title": "Differentiated Spatial-Temporal Flood Vulnerability and Risk Assessment in Lowland Plains in Eastern Uganda",
+    "decision": "seek_fulltext",
+    "reason": "Potentially relevant computational flood hydraulics/uncertainty study; retain for full-text eligibility, including potential handoff to hydraulics domain.",
+    "basis": "title and supplied OpenAlex abstract",
+    "reviewer": "Single AI-assisted domain screening process",
+    "screened_date": "2026-11-19",
+    "provisional_fulltext_eligibility": true
+  },
+  {
+    "record_id": "OA0228",
+    "title": "Urban Flood Resilience in a Megacity Context: Multidimensional Assessment and Spatial Differentiation in Shenzhen",
+    "decision": "exclude",
+    "reason": "Social vulnerability, governance, spatial risk/resilience differentiation or historical/statistical flood characterization; no computational hydraulic propagation or gradient-sensitive flood/drainage optimization identified.",
+    "basis": "title and supplied OpenAlex abstract",
+    "reviewer": "Single AI-assisted domain screening process",
+    "screened_date": "2026-11-19",
+    "provisional_fulltext_eligibility": false
+  },
+  {
+    "record_id": "OA0229",
+    "title": "Locally adapted fish populations maintain small-scale genetic differentiation despite perturbation by a catastrophic flood event",
+    "decision": "exclude",
+    "reason": "Ecology, genetics, vegetation, crop response or soil ecology; no flood hydraulic propagation/design method.",
+    "basis": "title and supplied OpenAlex abstract",
+    "reviewer": "Single AI-assisted domain screening process",
+    "screened_date": "2026-11-19",
+    "provisional_fulltext_eligibility": false
+  },
+  {
+    "record_id": "OA0230",
+    "title": "Evidence of ecotypic differentiation between populations of the tree species Parapiptadenia rigida due to flooding",
+    "decision": "exclude",
+    "reason": "Ecology, genetics, vegetation, crop response or soil ecology; no flood hydraulic propagation/design method.",
+    "basis": "title and supplied OpenAlex abstract",
+    "reviewer": "Single AI-assisted domain screening process",
+    "screened_date": "2026-11-19",
+    "provisional_fulltext_eligibility": false
+  },
+  {
+    "record_id": "OA0231",
+    "title": "Supplementary material to \"Hazard maps with differentiated exceedance probability for flood impact assessment\"",
+    "decision": "exclude",
+    "reason": "Supplementary material; not independent primary research report.",
+    "basis": "title and supplied OpenAlex metadata; abstract unavailable",
+    "reviewer": "Single AI-assisted domain screening process",
+    "screened_date": "2026-11-19",
+    "provisional_fulltext_eligibility": false
+  },
+  {
+    "record_id": "OA0232",
+    "title": "The species coexisted in mangrove communities through niche differentiation of flooding time and salinity",
+    "decision": "exclude",
+    "reason": "Ecology, genetics, vegetation, crop response or soil ecology; no flood hydraulic propagation/design method.",
+    "basis": "title and supplied OpenAlex metadata; abstract unavailable",
+    "reviewer": "Single AI-assisted domain screening process",
+    "screened_date": "2026-11-19",
+    "provisional_fulltext_eligibility": false
+  },
+  {
+    "record_id": "OA0233",
+    "title": "Spatial differentiation and refined susceptibility mapping of flash floods in Chongqing, southwest China",
+    "decision": "exclude",
+    "reason": "Susceptibility mapping without hydraulic propagation or flood/drainage optimization.",
+    "basis": "title and supplied OpenAlex abstract",
+    "reviewer": "Single AI-assisted domain screening process",
+    "screened_date": "2026-11-19",
+    "provisional_fulltext_eligibility": false
+  },
+  {
+    "record_id": "OA0234",
+    "title": "A prompt-guided differentiable physics model for flood forecasting in data-scarce basins",
+    "decision": "seek_fulltext",
+    "reason": "Uncertain from title/available abstract whether physical hydraulic modelling meets scope; retain conservatively for full-text scope/type confirmation.",
+    "basis": "title and supplied OpenAlex metadata; abstract unavailable",
+    "reviewer": "Single AI-assisted domain screening process",
+    "screened_date": "2026-11-19",
+    "provisional_fulltext_eligibility": true
+  },
+  {
+    "record_id": "OA0235",
+    "title": "Geographically induced and the spatially differentiated dimension of flood vulnerability in Greater Kumasi Metropolis, Ghana",
+    "decision": "exclude",
+    "reason": "Social vulnerability, governance, spatial risk/resilience differentiation or historical/statistical flood characterization; no computational hydraulic propagation or gradient-sensitive flood/drainage optimization identified.",
+    "basis": "title and supplied OpenAlex abstract",
+    "reviewer": "Single AI-assisted domain screening process",
+    "screened_date": "2026-11-19",
+    "provisional_fulltext_eligibility": false
+  },
+  {
+    "record_id": "OA0236",
+    "title": "Spatial–temporal characteristics and driving factors of flash floods in Shaanxi Province considering regional differentiation",
+    "decision": "exclude",
+    "reason": "Social vulnerability, governance, spatial risk/resilience differentiation or historical/statistical flood characterization; no computational hydraulic propagation or gradient-sensitive flood/drainage optimization identified.",
+    "basis": "title and supplied OpenAlex abstract",
+    "reviewer": "Single AI-assisted domain screening process",
+    "screened_date": "2026-11-19",
+    "provisional_fulltext_eligibility": false
+  },
+  {
+    "record_id": "OA0237",
+    "title": "Differentiating the effects of logging, river engineering, and hydropower dams on flooding in the Skokomish River, Washington, USA",
+    "decision": "seek_fulltext",
+    "reason": "Potentially relevant computational flood hydraulics/uncertainty study; retain for full-text eligibility, including potential handoff to hydraulics domain.",
+    "basis": "title and supplied OpenAlex metadata; abstract unavailable",
+    "reviewer": "Single AI-assisted domain screening process",
+    "screened_date": "2026-11-19",
+    "provisional_fulltext_eligibility": true
+  },
+  {
+    "record_id": "OA0238",
+    "title": "Risk Assessment of Flood Disasters with Multi-Source Data and Its Spatial Differentiation Characteristics",
+    "decision": "exclude",
+    "reason": "Spatial risk assessment using multisource data, no hydraulic method identified.",
+    "basis": "title and supplied OpenAlex abstract",
+    "reviewer": "Single AI-assisted domain screening process",
+    "screened_date": "2026-11-19",
+    "provisional_fulltext_eligibility": false
+  },
+  {
+    "record_id": "OA0239",
+    "title": "DiffSWE2d: a differentiable Shallow Water Equations solver for end-to-end flood and tsunami modelling",
+    "decision": "seek_fulltext",
+    "reason": "Direct shallow-water hydraulic adjoint/AD, gradient calibration/control, or numerical derivative/solver method potentially relevant to RQ1/RQ2.",
+    "basis": "title and supplied OpenAlex abstract",
+    "reviewer": "Single AI-assisted domain screening process",
+    "screened_date": "2026-11-19",
+    "provisional_fulltext_eligibility": true
+  },
+  {
+    "record_id": "OA0240",
+    "title": "Bidirectional vegetation replacement and spatial differentiation of the estuarine Red Beach under extreme flooding",
+    "decision": "exclude",
+    "reason": "Ecology, genetics, vegetation, crop response or soil ecology; no flood hydraulic propagation/design method.",
+    "basis": "title and supplied OpenAlex metadata; abstract unavailable",
+    "reviewer": "Single AI-assisted domain screening process",
+    "screened_date": "2026-11-19",
+    "provisional_fulltext_eligibility": false
+  },
+  {
+    "record_id": "OA0241",
+    "title": "Stressed, anxious, and sick from the floods: A photovoice study of climate extremes, differentiated vulnerabilities, and health in Old Fadama, Accra, Ghana",
+    "decision": "exclude",
+    "reason": "Social vulnerability, governance, spatial risk/resilience differentiation or historical/statistical flood characterization; no computational hydraulic propagation or gradient-sensitive flood/drainage optimization identified.",
+    "basis": "title and supplied OpenAlex metadata; abstract unavailable",
+    "reviewer": "Single AI-assisted domain screening process",
+    "screened_date": "2026-11-19",
+    "provisional_fulltext_eligibility": false
+  },
+  {
+    "record_id": "OA0242",
+    "title": "Genetic differentiation of the millipede Pycnotropis epiclysmus inhabiting seasonally inundated and non-flooded Amazonian forests",
+    "decision": "exclude",
+    "reason": "Ecology, genetics, vegetation, crop response or soil ecology; no flood hydraulic propagation/design method.",
+    "basis": "title and supplied OpenAlex abstract",
+    "reviewer": "Single AI-assisted domain screening process",
+    "screened_date": "2026-11-19",
+    "provisional_fulltext_eligibility": false
+  },
+  {
+    "record_id": "OA0243",
+    "title": "NON-TIDAL MARSHES’ DIFFERENTIATION OF SMALL AND MEDIUM STEPPE RIVERS IN DIFFERENT LEVELS OF FLOODING",
+    "decision": "exclude",
+    "reason": "Ecology, genetics, vegetation, crop response or soil ecology; no flood hydraulic propagation/design method.",
+    "basis": "title and supplied OpenAlex abstract",
+    "reviewer": "Single AI-assisted domain screening process",
+    "screened_date": "2026-11-19",
+    "provisional_fulltext_eligibility": false
+  },
+  {
+    "record_id": "OA0244",
+    "title": "Code and data for \"Climate warming differentiates global rain-on-snow events and flood characteristics\"",
+    "decision": "exclude",
+    "reason": "Social vulnerability, governance, spatial risk/resilience differentiation or historical/statistical flood characterization; no computational hydraulic propagation or gradient-sensitive flood/drainage optimization identified.",
+    "basis": "title and supplied OpenAlex metadata; abstract unavailable",
+    "reviewer": "Single AI-assisted domain screening process",
+    "screened_date": "2026-11-19",
+    "provisional_fulltext_eligibility": false
+  },
+  {
+    "record_id": "OA0245",
+    "title": "Differentiable Hybrid Hydrological Model for Short-Term Flood Forecasting with Future Meteorological Information",
+    "decision": "seek_fulltext",
+    "reason": "Differentiable channel routing explicitly compared with Muskingum routing; retain to assess hydraulic relevance rather than exclude as generic lumped runoff.",
+    "basis": "title and supplied OpenAlex abstract",
+    "reviewer": "Single AI-assisted domain screening process",
+    "screened_date": "2026-11-19",
+    "provisional_fulltext_eligibility": true
+  },
+  {
+    "record_id": "OA0246",
+    "title": "The Ecological Differentiation of Particle-Attached and Free-Living Bacterial Communities in a Seasonal Flooding Lake—the Poyang Lake",
+    "decision": "exclude",
+    "reason": "Ecology, genetics, vegetation, crop response or soil ecology; no flood hydraulic propagation/design method.",
+    "basis": "title and supplied OpenAlex metadata; abstract unavailable",
+    "reviewer": "Single AI-assisted domain screening process",
+    "screened_date": "2026-11-19",
+    "provisional_fulltext_eligibility": false
+  },
+  {
+    "record_id": "OA0247",
+    "title": "Inunda: A GPU-Native, Agent-enabled, Differentiable Solver for High-Resolution Flood Inundation Modeling",
+    "decision": "seek_fulltext",
+    "reason": "Direct shallow-water hydraulic adjoint/AD, gradient calibration/control, or numerical derivative/solver method potentially relevant to RQ1/RQ2.",
+    "basis": "title and supplied OpenAlex abstract",
+    "reviewer": "Single AI-assisted domain screening process",
+    "screened_date": "2026-11-19",
+    "provisional_fulltext_eligibility": true
+  },
+  {
+    "record_id": "OA0248",
+    "title": "Comparison of annual maximum series and flood-type-differentiated mixture models of partial duration series",
+    "decision": "exclude",
+    "reason": "Statistical flood-frequency mixture model, no hydraulic propagation/design.",
+    "basis": "title and supplied OpenAlex abstract",
+    "reviewer": "Single AI-assisted domain screening process",
+    "screened_date": "2026-11-19",
+    "provisional_fulltext_eligibility": false
+  },
+  {
+    "record_id": "OA0249",
+    "title": "The flooded habitat adaptation, niche differentiation, and evolution of Myristicaceae trees in the Western Ghats biodiversity hotspot in India",
+    "decision": "exclude",
+    "reason": "Ecology, genetics, vegetation, crop response or soil ecology; no flood hydraulic propagation/design method.",
+    "basis": "title and supplied OpenAlex abstract",
+    "reviewer": "Single AI-assisted domain screening process",
+    "screened_date": "2026-11-19",
+    "provisional_fulltext_eligibility": false
+  },
+  {
+    "record_id": "OA0250",
+    "title": "Evolutive Characteristics and Differentiation Rules of Agricultural Flood in Dongting Lake Basin from 1950 to 2009",
+    "decision": "exclude",
+    "reason": "Social vulnerability, governance, spatial risk/resilience differentiation or historical/statistical flood characterization; no computational hydraulic propagation or gradient-sensitive flood/drainage optimization identified.",
+    "basis": "title and supplied OpenAlex abstract",
+    "reviewer": "Single AI-assisted domain screening process",
+    "screened_date": "2026-11-19",
+    "provisional_fulltext_eligibility": false
+  },
+  {
+    "record_id": "OA0251",
+    "title": "Differentiable Hybrid Hydrological Model with Adaptive Runoff Generation Improves Cross-Regional Flood Prediction",
+    "decision": "exclude",
+    "reason": "Dataset for generic hybrid hydrological prediction; not independent full research report.",
+    "basis": "title and supplied OpenAlex metadata; abstract unavailable",
+    "reviewer": "Single AI-assisted domain screening process",
+    "screened_date": "2026-11-19",
+    "provisional_fulltext_eligibility": false
+  },
+  {
+    "record_id": "OA0252",
+    "title": "Data-driven evacuation time prediction for train passengers under floods: A differentiated deep learning framework",
+    "decision": "exclude",
+    "reason": "Passenger evacuation-time prediction; no hydraulic propagation or drainage optimization.",
+    "basis": "title and supplied OpenAlex metadata; abstract unavailable",
+    "reviewer": "Single AI-assisted domain screening process",
+    "screened_date": "2026-11-19",
+    "provisional_fulltext_eligibility": false
+  },
+  {
+    "record_id": "OA0253",
+    "title": "Recovery of biochemical functionality in polluted flood-plain soils: The role of microhabitat differentiation through revegetation and rehabilitation of the river dynamics",
+    "decision": "exclude",
+    "reason": "Ecology, genetics, vegetation, crop response or soil ecology; no flood hydraulic propagation/design method.",
+    "basis": "title and supplied OpenAlex metadata; abstract unavailable",
+    "reviewer": "Single AI-assisted domain screening process",
+    "screened_date": "2026-11-19",
+    "provisional_fulltext_eligibility": false
+  },
+  {
+    "record_id": "OA0254",
+    "title": "A differentiable Xin’anjiang model incorporating transfer learning for cross-basin flood prediction under data scarcity",
+    "decision": "seek_fulltext",
+    "reason": "Uncertain from title/available abstract whether physical hydraulic modelling meets scope; retain conservatively for full-text scope/type confirmation.",
+    "basis": "title and supplied OpenAlex metadata; abstract unavailable",
+    "reviewer": "Single AI-assisted domain screening process",
+    "screened_date": "2026-11-19",
+    "provisional_fulltext_eligibility": true
+  },
+  {
+    "record_id": "OA0255",
+    "title": "Intraspecific differentiation in seed flooding tolerance ofEchinochloa crusgallivar.zelayensispopulation in shores of a giant reservoir along altitudinal gradients",
+    "decision": "exclude",
+    "reason": "Ecology, genetics, vegetation, crop response or soil ecology; no flood hydraulic propagation/design method.",
+    "basis": "title and supplied OpenAlex abstract",
+    "reviewer": "Single AI-assisted domain screening process",
+    "screened_date": "2026-11-19",
+    "provisional_fulltext_eligibility": false
+  },
+  {
+    "record_id": "OA0256",
+    "title": "Research concerning the behaviour of some winter wheat cultivars with differentiated fertilisation in the flooding valley of the Mureş River.",
+    "decision": "exclude",
+    "reason": "Ecology, genetics, vegetation, crop response or soil ecology; no flood hydraulic propagation/design method.",
+    "basis": "title and supplied OpenAlex metadata; abstract unavailable",
+    "reviewer": "Single AI-assisted domain screening process",
+    "screened_date": "2026-11-19",
+    "provisional_fulltext_eligibility": false
+  },
+  {
+    "record_id": "OA0257",
+    "title": "Improving Operational Extreme Flood Forecasting and Climate Change Impact Assessment with Physics-Embedded Differentiable Modeling",
+    "decision": "exclude",
+    "reason": "Conference abstract only; protocol requires full research report, not abstract/slides.",
+    "basis": "title and supplied OpenAlex abstract",
+    "reviewer": "Single AI-assisted domain screening process",
+    "screened_date": "2026-11-19",
+    "provisional_fulltext_eligibility": false
+  },
+  {
+    "record_id": "OA0258",
+    "title": "Differentiation of populations of Agrostis tenuis Sibth. and Dactylis glomerata L. in the flood meadow habitats of the Luga river",
+    "decision": "exclude",
+    "reason": "Ecology, genetics, vegetation, crop response or soil ecology; no flood hydraulic propagation/design method.",
+    "basis": "title and supplied OpenAlex abstract",
+    "reviewer": "Single AI-assisted domain screening process",
+    "screened_date": "2026-11-19",
+    "provisional_fulltext_eligibility": false
+  },
+  {
+    "record_id": "OA0259",
+    "title": "Using optimized portable X-ray fluorescence (pXRF) analysis to differentiate continental flood basalt formations",
+    "decision": "exclude",
+    "reason": "Geology/petrology/paleontology/flood-sediment study; no relevant computational hydraulic method.",
+    "basis": "title and supplied OpenAlex metadata; abstract unavailable",
+    "reviewer": "Single AI-assisted domain screening process",
+    "screened_date": "2026-11-19",
+    "provisional_fulltext_eligibility": false
+  },
+  {
+    "record_id": "OA0260",
+    "title": "Mush Column to Flood Basalt Differentiation: A Systematic Transition from Deep Ferrar Dolerites to the Kirkpatrick Basalt",
+    "decision": "exclude",
+    "reason": "Geology/petrology/paleontology/flood-sediment study; no relevant computational hydraulic method.",
+    "basis": "title and supplied OpenAlex metadata; abstract unavailable",
+    "reviewer": "Single AI-assisted domain screening process",
+    "screened_date": "2026-11-19",
+    "provisional_fulltext_eligibility": false
+  },
+  {
+    "record_id": "OA0261",
+    "title": "Recent population differentiation in the habitat specialist Glossy Antshrike (Aves: Thamnophilidae) across Amazonian seasonally flooded forests",
+    "decision": "exclude",
+    "reason": "Ecology, genetics, vegetation, crop response or soil ecology; no flood hydraulic propagation/design method.",
+    "basis": "title and supplied OpenAlex abstract",
+    "reviewer": "Single AI-assisted domain screening process",
+    "screened_date": "2026-11-19",
+    "provisional_fulltext_eligibility": false
+  },
+  {
+    "record_id": "OA0262",
+    "title": "Differentiating between urban flood risk as a unitary problem and as a strand in a braided problem set: Implications for administrative coordination",
+    "decision": "exclude",
+    "reason": "Social vulnerability, governance, spatial risk/resilience differentiation or historical/statistical flood characterization; no computational hydraulic propagation or gradient-sensitive flood/drainage optimization identified.",
+    "basis": "title and supplied OpenAlex abstract",
+    "reviewer": "Single AI-assisted domain screening process",
+    "screened_date": "2026-11-19",
+    "provisional_fulltext_eligibility": false
+  },
+  {
+    "record_id": "OA0263",
+    "title": "Spatiotemporal Differentiation Evaluation of Flood Adaptability in Waterfront Cities Based on PSR Framework and Game Theory Combined Weighting",
+    "decision": "exclude",
+    "reason": "Social vulnerability, governance, spatial risk/resilience differentiation or historical/statistical flood characterization; no computational hydraulic propagation or gradient-sensitive flood/drainage optimization identified.",
+    "basis": "title and supplied OpenAlex abstract",
+    "reviewer": "Single AI-assisted domain screening process",
+    "screened_date": "2026-11-19",
+    "provisional_fulltext_eligibility": false
+  },
+  {
+    "record_id": "OA0264",
+    "title": "Spatiotemporal differentiation characteristics of flood risk based on spatial statistical analysis: a study of Jing–Jin–Ji region in China",
+    "decision": "exclude",
+    "reason": "Social vulnerability, governance, spatial risk/resilience differentiation or historical/statistical flood characterization; no computational hydraulic propagation or gradient-sensitive flood/drainage optimization identified.",
+    "basis": "title and supplied OpenAlex metadata; abstract unavailable",
+    "reviewer": "Single AI-assisted domain screening process",
+    "screened_date": "2026-11-19",
+    "provisional_fulltext_eligibility": false
+  },
+  {
+    "record_id": "OA0265",
+    "title": "Result for \"A Differentiable Xin'anjiang Model Incorporating Transfer Learning for Cross-Basin Flood Prediction under Data Scarcity\"",
+    "decision": "exclude",
+    "reason": "Result artifact for lumped Xin’anjiang prediction study, not independent primary report.",
+    "basis": "title and supplied OpenAlex abstract",
+    "reviewer": "Single AI-assisted domain screening process",
+    "screened_date": "2026-11-19",
+    "provisional_fulltext_eligibility": false
+  },
+  {
+    "record_id": "OA0266",
+    "title": "The fate of Salicaceae seedlings related to the dynamics of alluvial bars during floods: differentiating bed erosion, uprooting and burying",
+    "decision": "exclude",
+    "reason": "Ecology, genetics, vegetation, crop response or soil ecology; no flood hydraulic propagation/design method.",
+    "basis": "title and supplied OpenAlex abstract",
+    "reviewer": "Single AI-assisted domain screening process",
+    "screened_date": "2026-11-19",
+    "provisional_fulltext_eligibility": false
+  },
+  {
+    "record_id": "OA0267",
+    "title": "Differentiated hydrodynamic assessment of pluvial and fluvial flooding in the downstream Periyar catchment under return period based scenarios",
+    "decision": "seek_fulltext",
+    "reason": "Potentially relevant computational flood hydraulics/uncertainty study; retain for full-text eligibility, including potential handoff to hydraulics domain.",
+    "basis": "title and supplied OpenAlex abstract",
+    "reviewer": "Single AI-assisted domain screening process",
+    "screened_date": "2026-11-19",
+    "provisional_fulltext_eligibility": true
+  },
+  {
+    "record_id": "OA0268",
+    "title": "Code for \"A Differentiable Xin'anjiang Model Incorporating Transfer Learning for Cross-Basin Flood Prediction under Data Scarcity\"",
+    "decision": "exclude",
+    "reason": "Code artifact for generic lumped Xin’anjiang prediction; not full research report.",
+    "basis": "title and supplied OpenAlex abstract",
+    "reviewer": "Single AI-assisted domain screening process",
+    "screened_date": "2026-11-19",
+    "provisional_fulltext_eligibility": false
+  },
+  {
+    "record_id": "OA0269",
+    "title": "Types of glacial outburst flood outlets differentiated by englacial feeding systems at the end of the Weichselian glaciation (NE Poland)",
+    "decision": "exclude",
+    "reason": "Conference abstract only; protocol requires full research report, not abstract/slides.",
+    "basis": "title and supplied OpenAlex abstract",
+    "reviewer": "Single AI-assisted domain screening process",
+    "screened_date": "2026-11-19",
+    "provisional_fulltext_eligibility": false
+  },
+  {
+    "record_id": "OA0270",
+    "title": "Depth differentiated source and flux of N2O emissions from continuously flooded and alternate wet and dry rice systems",
+    "decision": "exclude",
+    "reason": "Ecology, genetics, vegetation, crop response or soil ecology; no flood hydraulic propagation/design method.",
+    "basis": "title and supplied OpenAlex metadata; abstract unavailable",
+    "reviewer": "Single AI-assisted domain screening process",
+    "screened_date": "2026-11-19",
+    "provisional_fulltext_eligibility": false
+  },
+  {
+    "record_id": "OA0271",
+    "title": "Integrating Flood Control Safety into Social–Ecological Development: Spatial Differentiation and Governance Implications in the Haihe River Basin",
+    "decision": "exclude",
+    "reason": "Social vulnerability, governance, spatial risk/resilience differentiation or historical/statistical flood characterization; no computational hydraulic propagation or gradient-sensitive flood/drainage optimization identified.",
+    "basis": "title and supplied OpenAlex abstract",
+    "reviewer": "Single AI-assisted domain screening process",
+    "screened_date": "2026-11-19",
+    "provisional_fulltext_eligibility": false
+  },
+  {
+    "record_id": "OA0272",
+    "title": "Genetic differentiation of elm (Ulmus minor MILL., Ulmus laevis Pallas) in mixed stands from the elbe flood-plains",
+    "decision": "exclude",
+    "reason": "Ecology, genetics, vegetation, crop response or soil ecology; no flood hydraulic propagation/design method.",
+    "basis": "title and supplied OpenAlex metadata; abstract unavailable",
+    "reviewer": "Single AI-assisted domain screening process",
+    "screened_date": "2026-11-19",
+    "provisional_fulltext_eligibility": false
+  },
+  {
+    "record_id": "OA0273",
+    "title": "Giant plagioclase in the Steens Basalt, southeast Oregon, USA: Tracking the balance of differentiation processes in continental flood basalt evolution",
+    "decision": "exclude",
+    "reason": "Geology/petrology/paleontology/flood-sediment study; no relevant computational hydraulic method.",
+    "basis": "title and supplied OpenAlex abstract",
+    "reviewer": "Single AI-assisted domain screening process",
+    "screened_date": "2026-11-19",
+    "provisional_fulltext_eligibility": false
+  },
+  {
+    "record_id": "OA0274",
+    "title": "Code for \"Improving Cross-Basin Flood Prediction in Data-Scarce Regions using Differentiable Hydrological Modelling and Transfer Learning\"",
+    "decision": "exclude",
+    "reason": "Code artifact for cross-basin hydrological prediction, not independent research report.",
+    "basis": "title and supplied OpenAlex abstract",
+    "reviewer": "Single AI-assisted domain screening process",
+    "screened_date": "2026-11-19",
+    "provisional_fulltext_eligibility": false
+  },
+  {
+    "record_id": "OA0275",
+    "title": "Disaster loss-based flood risk assessment of the Guangdong-Hong Kong-Macao Greater Bay Area and the differentiated spatial pattern",
+    "decision": "exclude",
+    "reason": "Social vulnerability, governance, spatial risk/resilience differentiation or historical/statistical flood characterization; no computational hydraulic propagation or gradient-sensitive flood/drainage optimization identified.",
+    "basis": "title and supplied OpenAlex metadata; abstract unavailable",
+    "reviewer": "Single AI-assisted domain screening process",
+    "screened_date": "2026-11-19",
+    "provisional_fulltext_eligibility": false
+  },
+  {
+    "record_id": "OA0276",
+    "title": "The blessing of a great flood: differentiation of mortality patterns in the large mammal record of the Lower Pleistocene fluvial site of Untermassfeld (Germany) and its relevance for the interpretation of faunal assemblages from archaeological sites",
+    "decision": "exclude",
+    "reason": "Geology/petrology/paleontology/flood-sediment study; no relevant computational hydraulic method.",
+    "basis": "title and supplied OpenAlex metadata; abstract unavailable",
+    "reviewer": "Single AI-assisted domain screening process",
+    "screened_date": "2026-11-19",
+    "provisional_fulltext_eligibility": false
+  },
+  {
+    "record_id": "OA0277",
+    "title": "Supplemental Material: Giant plagioclase in the Steens Basalt, southeast Oregon, USA: Tracking the balance of differentiation processes in continental flood basalt evolution",
+    "decision": "exclude",
+    "reason": "Geology/petrology/paleontology/flood-sediment study; no relevant computational hydraulic method.",
+    "basis": "title and supplied OpenAlex abstract",
+    "reviewer": "Single AI-assisted domain screening process",
+    "screened_date": "2026-11-19",
+    "provisional_fulltext_eligibility": false
+  },
+  {
+    "record_id": "OA0278",
+    "title": "Effects of Drought-floods Abrupt Alternation During Panicle Differentiation Stage on Matter Accumulation and Yield Formation in Double-season Super Hybrid Rice",
+    "decision": "exclude",
+    "reason": "Ecology, genetics, vegetation, crop response or soil ecology; no flood hydraulic propagation/design method.",
+    "basis": "title and supplied OpenAlex metadata; abstract unavailable",
+    "reviewer": "Single AI-assisted domain screening process",
+    "screened_date": "2026-11-19",
+    "provisional_fulltext_eligibility": false
+  },
+  {
+    "record_id": "OA0279",
+    "title": "The Campinas Jaguariúna Sill, NE Paraná Continental Flood Basalt Province, Brazil: insights on the mechanisms of emplacement and differentiation from geochemical and magnetic data",
+    "decision": "exclude",
+    "reason": "Geology/petrology/paleontology/flood-sediment study; no relevant computational hydraulic method.",
+    "basis": "title and supplied OpenAlex abstract",
+    "reviewer": "Single AI-assisted domain screening process",
+    "screened_date": "2026-11-19",
+    "provisional_fulltext_eligibility": false
+  },
+  {
+    "record_id": "OA0280",
+    "title": "Flood Gradient-Driven Coupling Differentiation of Soil-Vegetation-Water Systems in Temperate Fluvial Floodplains: A Case Study of the Liaohe River (Shenyang Section)",
+    "decision": "exclude",
+    "reason": "Ecology, genetics, vegetation, crop response or soil ecology; no flood hydraulic propagation/design method.",
+    "basis": "title and supplied OpenAlex abstract",
+    "reviewer": "Single AI-assisted domain screening process",
+    "screened_date": "2026-11-19",
+    "provisional_fulltext_eligibility": false
+  },
+  {
+    "record_id": "OA0281",
+    "title": "RACISMO AMBIENTAL E EXPOSIÇÃO DIFERENCIADA A DESASTRES: O QUE OS DADOS DE DESLIZAMENTOS E ENCHENTES REVELAM SOBRE A DISTRIBUIÇÃO RACIAL DO RISCO CLIMÁTICO NO BRASIL",
+    "decision": "exclude",
+    "reason": "Portuguese social/environmental-racism exposure study, also outside hydraulic methods scope.",
+    "basis": "title and supplied OpenAlex abstract",
+    "reviewer": "Single AI-assisted domain screening process",
+    "screened_date": "2026-11-19",
+    "provisional_fulltext_eligibility": false
+  },
+  {
+    "record_id": "OA0282",
+    "title": "The use of digital elevation model (DTM) in the facies differentiation analysis of flood sediments of the Vistula river between Basonia and Solec upon Vistula and its importance for the concentration of heavy metals.",
+    "decision": "exclude",
+    "reason": "Geology/petrology/paleontology/flood-sediment study; no relevant computational hydraulic method.",
+    "basis": "title and supplied OpenAlex metadata; abstract unavailable",
+    "reviewer": "Single AI-assisted domain screening process",
+    "screened_date": "2026-11-19",
+    "provisional_fulltext_eligibility": false
+  },
+  {
+    "record_id": "OA0283",
+    "title": "a (o m ft oeunnti ) n an cdom th p e arison to som inten duration of tehenodrrmyaplero io r d. avTeh ra ugse , b cu y l ti a v lt aetr io in ngprtahcet ic cerso . p, genotype, planting date, and m th u es sesid ty ef iann it d io ndsu . raM ti eotneoarroelotghieca key characteristics of Agriculture is usually the first economic sector to phe t be considered as region spe lcid fi rcosuignh ce ttdheefiantim tio onss abreeao ff f e te c n te dqub ic ykd ly roduegph le ttbeedc , aeusspeec so ia illlymiofis th tu erepesruipopdl ie osftsaotm io ric cendaoerfen diti ini c ti l o im on astethraetgriemseu lt dienpe deficiencies of precipi moisture deficiency is associated with high tempera on the ns differentiate me n te doernotl . ogFiocraledxraomupglhet , tduurreisngan th dewgirnodwyincgon se d a it sioonnsi . s T cr h it e ic a ti l m in in tgheofdertaeirnm fa i l llm es asgn th abna si ssom of e th sepencu if m ie bderthorfesdhao ys l with precipitation nation of impacts. Crop or forage yields may be nor (e.g., itude of the deficiency over so dmreap th e e ri rod th o an f ti t m he etm im al eloyr ( i a .e b . o , vceo in ncoirdm in aglwdiu th ri n cr g i ti acadlrpohueg no hltog if icraalinsfta ag ll esi ) saOsrm ga unc fo h r Britain, fifteen days, none of which received and effective (i.e., low intensity and high soil infil in thos iz aeats0. rieogni215 on 93m6m ]) . oSfupcrh ec a ip idteaftiinoint io [B n ri is ti suhnrReaailn is ftailcl trat H io yndrroaltoeg ). ical droughts are associated with the effects c se oam so mno al n . an M d os etxst where precipitation distributi m en e d te eodropleorg io ic daslw dr i o th uoguhttrd ai enff in al oln is of periods of precipitation shortfall on surface or sub relate actual precipitation depa itio a n re slsaukre fa cleevw els a , tegr ro su upnpdlwya ( tie .e r) ., rsa tr th ea emrftlhoawn , rweistehrvpor ir eca ip nid a ti mmoeun sc tasleosn . H monthly, seasonal, wa rtteurreyse ar t , ooraavnen ra ugaeltHay ti dornolsohgo ic rt aflald ls r o ( uDgrhatcsuapreetusaul. al1 ly 98o0u , t K of le pmheaSse1o9r8l7a ) g . are Aegqruiaclu ly lt uvraarliuam ble a . n perceptions of these conditions tdhreo ug o h cc ts u . rrM en e c te eoroof lo g m ic e a te lod ro ro lo uggihctasl re asnudltfargorm ic u p lt ruerca i l m on etperoercoilpoigtiacta io lddrroouugghhttto li n a ks various characteristics of pitation deficiencies; agricultural droughts are largely and potential nesvhaopro ta tr gaenss , gdriifcfuelrteun ra cles im bpea tw cts, focusing the result of soil moisture deficiencies. More time deficits, and piration (ET), seoeinlawca tu te arlien la o ps th es erbceo fo mrpeopnreenctispio ta fttihoenhdyedfr ic oileongciiceasla sy re s te d m et e (e c . tge . d , cdheapreancd te ern is tto ic nsop re fvoa rt i h li . ngAw plant’s demand for water is reservoirs, groundwater). As a result, impacts are out growth, and s t he ofphtyhse ic al sp eeactih fi ecrcpolnadnitt , i ons, biological of phase with those in other economic sectors. Also, the soil. and biological p it rsopsetratg ie esooffw riv a e te rs r ) i n is hoyfd te ro nlougsiecdalfo st rom ra ugletispy le st eam nd s ( ceo .g m ., preets in er gvopiu rs r , dorfocu ro gphst sh Aonu ld opaecrcaotu ional definition of agricultural poses (e.g., power generation, flood control, irri example, adted fi icfifeen re tnstub st natge fo srotfhe cr voap riable susceptibility gation, recreation), further complicating the sequence stage wil soil moisture idneavneleoaprm ly egnrt. o w Fo th r a in n d th q es ueansttiofriacgae ti osnyso te f m im sepsaccatlsa . te Csodm ur pientg it idornoufg or htw , aatnedrrseoq il u ir m em oi lsthuarveeliist tle su impact on final crop yield if top-conflicts between water users increase significantly. moisture en ctosn . ti Hnouw es e , v ffi ear ci , einft th teodm ef e ic eiten early growth The frequency and severity of hydrological drought result. substantial yie c ld y o lo fsss ub m so aiyli ( s19o6f6 te ) n de dfeifniendedaadtrotuhgehtr iv yeerarbaassionnescian le . whW ic hhiptphlee the The impacts of drought are crop specific because a ru gngo re ff g . atLeow ru -n fl oofwfifsre less than the long-term average betw m ee onstcrw op ea s. thPelra -s netn in s g it idvaetepshaenndolm og aitcuarla ti s o ta ngepserv io a d ry stfiomremapney ri osd tr efaam lls s . bIefqu th eenca ie cstuhaalvfelobweefnordea te srem le icnteeddahlisgohv te a m ry p between crops and locations. A period of hydrological drought lioswc on a si cdeerrtead in tothbreesihnop ld ro , gr th es esn . d se rnysic ti ovnedi era g ti roonts ur wt hmeasy tr ecsositnhca id teocw cu it rhsiancarsis ti occailatw io enatw stage for one he it r h -b Hio li w ty e v th ear, ttm he usntubmebeexrco ee fddeadystoanddeftihneelaevheyldorfop lo rgoibcaa l c ca ri n ti coafltesn ta rgeedu fo crea th neotrh is ekro cr fodpr . o A cr gorp ic while missing a drought period is somewhat arbitrary. These cri",
+    "decision": "exclude",
+    "reason": "Corrupted metadata for generic drought/agriculture text, no hydraulic modelling study identifiable.",
+    "basis": "title and supplied OpenAlex metadata; abstract unavailable",
+    "reviewer": "Single AI-assisted domain screening process",
+    "screened_date": "2026-11-19",
+    "provisional_fulltext_eligibility": false
+  },
+  {
+    "record_id": "OA0284",
+    "title": "Automatic Differentiation: A Powerful Device for the Estimation of Hydraulic Parameters",
+    "decision": "exclude",
+    "reason": "Conference abstract only; protocol requires full research report, not abstract/slides.",
+    "basis": "title and supplied OpenAlex metadata; abstract unavailable",
+    "reviewer": "Single AI-assisted domain screening process",
+    "screened_date": "2026-11-19",
+    "provisional_fulltext_eligibility": false
+  },
+  {
+    "record_id": "OA0285",
+    "title": "Efficient reliability estimate of passive thermal hydraulic safety system with automatic differentiation",
+    "decision": "exclude",
+    "reason": "Nuclear/passive thermal-hydraulic safety system; unrelated hydraulic meaning.",
+    "basis": "title and supplied OpenAlex metadata; abstract unavailable",
+    "reviewer": "Single AI-assisted domain screening process",
+    "screened_date": "2026-11-19",
+    "provisional_fulltext_eligibility": false
+  },
+  {
+    "record_id": "OA0286",
+    "title": "Automatic differentiation strategy for the local sensitivity analysis of a one‐dimensional hydraulic model",
+    "decision": "seek_fulltext",
+    "reason": "Direct shallow-water hydraulic adjoint/AD, gradient calibration/control, or numerical derivative/solver method potentially relevant to RQ1/RQ2.",
+    "basis": "title and supplied OpenAlex abstract",
+    "reviewer": "Single AI-assisted domain screening process",
+    "screened_date": "2026-11-19",
+    "provisional_fulltext_eligibility": true
+  },
+  {
+    "record_id": "OA0287",
+    "title": "High‐resolution, monotone solution of the adjoint shallow‐water equations",
+    "decision": "seek_fulltext",
+    "reason": "Direct shallow-water hydraulic adjoint/AD, gradient calibration/control, or numerical derivative/solver method potentially relevant to RQ1/RQ2.",
+    "basis": "title and supplied OpenAlex abstract",
+    "reviewer": "Single AI-assisted domain screening process",
+    "screened_date": "2026-11-19",
+    "provisional_fulltext_eligibility": true
+  },
+  {
+    "record_id": "OA0288",
+    "title": "Flood hydrograph estimation using an adjoint shallow-water model",
+    "decision": "seek_fulltext",
+    "reason": "Direct shallow-water hydraulic adjoint/AD, gradient calibration/control, or numerical derivative/solver method potentially relevant to RQ1/RQ2.",
+    "basis": "title and supplied OpenAlex metadata; abstract unavailable",
+    "reviewer": "Single AI-assisted domain screening process",
+    "screened_date": "2026-11-19",
+    "provisional_fulltext_eligibility": true
+  },
+  {
+    "record_id": "OA0289",
+    "title": "Estimation of river discharge hydrograph by using adjoint shallow-water model",
+    "decision": "seek_fulltext",
+    "reason": "Direct shallow-water hydraulic adjoint/AD, gradient calibration/control, or numerical derivative/solver method potentially relevant to RQ1/RQ2.",
+    "basis": "title and supplied OpenAlex metadata; abstract unavailable",
+    "reviewer": "Single AI-assisted domain screening process",
+    "screened_date": "2026-11-19",
+    "provisional_fulltext_eligibility": true
+  },
+  {
+    "record_id": "OA0290",
+    "title": "Inverse estimation of time-series variation of bed roughness coefficients by using adjoint shallow-water model",
+    "decision": "seek_fulltext",
+    "reason": "Direct shallow-water hydraulic adjoint/AD, gradient calibration/control, or numerical derivative/solver method potentially relevant to RQ1/RQ2.",
+    "basis": "title and supplied OpenAlex abstract",
+    "reviewer": "Single AI-assisted domain screening process",
+    "screened_date": "2026-11-19",
+    "provisional_fulltext_eligibility": true
+  },
+  {
+    "record_id": "OA0291",
+    "title": "INVERSE ESTIMATION OF RIVER DISCHARGE HYDROGRAPH IN OPEN-CHANNELS WITH FLOOD PLAINS BY USING ADJOINT SHALLOW-WATER MODEL",
+    "decision": "seek_fulltext",
+    "reason": "Direct shallow-water hydraulic adjoint/AD, gradient calibration/control, or numerical derivative/solver method potentially relevant to RQ1/RQ2.",
+    "basis": "title and supplied OpenAlex abstract",
+    "reviewer": "Single AI-assisted domain screening process",
+    "screened_date": "2026-11-19",
+    "provisional_fulltext_eligibility": true
+  },
+  {
+    "record_id": "OA0292",
+    "title": "INVERSE ESTIMATION OF BED ROUGHNESS COEFFICIENTS IN OPEN-CHANNELS WITH FLOOD PLAINS BY USING ADJOINT SHALLOW-WATER MODEL",
+    "decision": "seek_fulltext",
+    "reason": "Direct shallow-water hydraulic adjoint/AD, gradient calibration/control, or numerical derivative/solver method potentially relevant to RQ1/RQ2.",
+    "basis": "title and supplied OpenAlex abstract",
+    "reviewer": "Single AI-assisted domain screening process",
+    "screened_date": "2026-11-19",
+    "provisional_fulltext_eligibility": true
+  },
+  {
+    "record_id": "OA0293",
+    "title": "Adjoint Sensitivity Analysis for Shallow-Water Wave Control",
+    "decision": "seek_fulltext",
+    "reason": "Direct shallow-water hydraulic adjoint/AD, gradient calibration/control, or numerical derivative/solver method potentially relevant to RQ1/RQ2.",
+    "basis": "title and supplied OpenAlex abstract",
+    "reviewer": "Single AI-assisted domain screening process",
+    "screened_date": "2026-11-19",
+    "provisional_fulltext_eligibility": true
+  },
+  {
+    "record_id": "OA0294",
+    "title": "Strict self-adjointness and shallow water models",
+    "decision": "exclude",
+    "reason": "Self-adjointness/Lie symmetries of generalized wave PDE; no computational surface-flood hydraulic solver, gradient validation, or design application.",
+    "basis": "title and supplied OpenAlex abstract",
+    "reviewer": "Single AI-assisted domain screening process",
+    "screened_date": "2026-11-19",
+    "provisional_fulltext_eligibility": false
+  },
+  {
+    "record_id": "OA0295",
+    "title": "Adjoint-based acoustic inversion for the physical characterization of a shallow water environment",
+    "decision": "exclude",
+    "reason": "Underwater acoustics/tomography/geoacoustic inversion; shallow-water acoustic environment is not shallow-water hydraulic flow.",
+    "basis": "title and supplied OpenAlex abstract",
+    "reviewer": "Single AI-assisted domain screening process",
+    "screened_date": "2026-11-19",
+    "provisional_fulltext_eligibility": false
+  },
+  {
+    "record_id": "OA0296",
+    "title": "Adjoint-Assisted Inversion for Shallow Water Environment Parameters",
+    "decision": "seek_fulltext",
+    "reason": "Uncertain from title/available abstract whether physical hydraulic modelling meets scope; retain conservatively for full-text scope/type confirmation.",
+    "basis": "title and supplied OpenAlex metadata; abstract unavailable",
+    "reviewer": "Single AI-assisted domain screening process",
+    "screened_date": "2026-11-19",
+    "provisional_fulltext_eligibility": true
+  },
+  {
+    "record_id": "OA0297",
+    "title": "Bathymetry inversion in shallow water using an adjoint method",
+    "decision": "exclude",
+    "reason": "Conference abstract only; protocol requires full research report, not abstract/slides.",
+    "basis": "title and supplied OpenAlex abstract",
+    "reviewer": "Single AI-assisted domain screening process",
+    "screened_date": "2026-11-19",
+    "provisional_fulltext_eligibility": false
+  },
+  {
+    "record_id": "OA0298",
+    "title": "Adjoint approach to the physical characterization of a shallow-water environment",
+    "decision": "exclude",
+    "reason": "Underwater acoustics/tomography/geoacoustic inversion; shallow-water acoustic environment is not shallow-water hydraulic flow.",
+    "basis": "title and supplied OpenAlex abstract",
+    "reviewer": "Single AI-assisted domain screening process",
+    "screened_date": "2026-11-19",
+    "provisional_fulltext_eligibility": false
+  },
+  {
+    "record_id": "OA0299",
+    "title": "MODE AND WAVENUMBER INVERSION IN SHALLOW WATER USING AN ADJOINT METHOD",
+    "decision": "exclude",
+    "reason": "Underwater acoustics/tomography/geoacoustic inversion; shallow-water acoustic environment is not shallow-water hydraulic flow.",
+    "basis": "title and supplied OpenAlex abstract",
+    "reviewer": "Single AI-assisted domain screening process",
+    "screened_date": "2026-11-19",
+    "provisional_fulltext_eligibility": false
+  },
+  {
+    "record_id": "OA0300",
+    "title": "On the use of discrete adjoints in goal error estimation for shallow water equations",
+    "decision": "seek_fulltext",
+    "reason": "Direct shallow-water hydraulic adjoint/AD, gradient calibration/control, or numerical derivative/solver method potentially relevant to RQ1/RQ2.",
+    "basis": "title and supplied OpenAlex abstract",
+    "reviewer": "Single AI-assisted domain screening process",
+    "screened_date": "2026-11-19",
+    "provisional_fulltext_eligibility": true
+  },
+  {
+    "record_id": "OA0301",
+    "title": "Dassflow :a Direct and Adjoint model for 2D Shallow Water flows",
+    "decision": "seek_fulltext",
+    "reason": "Direct shallow-water hydraulic adjoint/AD, gradient calibration/control, or numerical derivative/solver method potentially relevant to RQ1/RQ2.",
+    "basis": "title and supplied OpenAlex abstract",
+    "reviewer": "Single AI-assisted domain screening process",
+    "screened_date": "2026-11-19",
+    "provisional_fulltext_eligibility": true
+  },
+  {
+    "record_id": "OA0302",
+    "title": "On the Dynamics of Adjustment in the f-Plane Shallow Water Adjoint System",
+    "decision": "seek_fulltext",
+    "reason": "Uncertain from title/available abstract whether physical hydraulic modelling meets scope; retain conservatively for full-text scope/type confirmation.",
+    "basis": "title and supplied OpenAlex abstract",
+    "reviewer": "Single AI-assisted domain screening process",
+    "screened_date": "2026-11-19",
+    "provisional_fulltext_eligibility": true
+  },
+  {
+    "record_id": "OA0303",
+    "title": "Adjoint Model of 2-D Parallel Shallow Water Model",
+    "decision": "seek_fulltext",
+    "reason": "Direct shallow-water hydraulic adjoint/AD, gradient calibration/control, or numerical derivative/solver method potentially relevant to RQ1/RQ2.",
+    "basis": "title and supplied OpenAlex abstract",
+    "reviewer": "Single AI-assisted domain screening process",
+    "screened_date": "2026-11-19",
+    "provisional_fulltext_eligibility": true
+  },
+  {
+    "record_id": "OA0304",
+    "title": "Optimal Control of Shallow Water Flows Using Adjoint Equation Method",
+    "decision": "seek_fulltext",
+    "reason": "Direct shallow-water hydraulic adjoint/AD, gradient calibration/control, or numerical derivative/solver method potentially relevant to RQ1/RQ2.",
+    "basis": "title and supplied OpenAlex abstract",
+    "reviewer": "Single AI-assisted domain screening process",
+    "screened_date": "2026-11-19",
+    "provisional_fulltext_eligibility": true
+  },
+  {
+    "record_id": "OA0305",
+    "title": "An Unsteady Entropy Adjoint Approach for Adaptive Solution of the Shallow-Water Equations",
+    "decision": "seek_fulltext",
+    "reason": "Direct shallow-water hydraulic adjoint/AD, gradient calibration/control, or numerical derivative/solver method potentially relevant to RQ1/RQ2.",
+    "basis": "title and supplied OpenAlex abstract",
+    "reviewer": "Single AI-assisted domain screening process",
+    "screened_date": "2026-11-19",
+    "provisional_fulltext_eligibility": true
+  },
+  {
+    "record_id": "OA0306",
+    "title": "On certain shallow water models, scaling invariance and strict self-adjointness",
+    "decision": "exclude",
+    "reason": "Self-adjointness/Lie symmetries of generalized wave PDE; no computational surface-flood hydraulic solver, gradient validation, or design application.",
+    "basis": "title and supplied OpenAlex abstract",
+    "reviewer": "Single AI-assisted domain screening process",
+    "screened_date": "2026-11-19",
+    "provisional_fulltext_eligibility": false
+  },
+  {
+    "record_id": "OA0307",
+    "title": "The adjoint method of optimal control for the acoustic monitoring of a shallow water environment",
+    "decision": "exclude",
+    "reason": "Underwater acoustics/tomography/geoacoustic inversion; shallow-water acoustic environment is not shallow-water hydraulic flow.",
+    "basis": "title and supplied OpenAlex abstract",
+    "reviewer": "Single AI-assisted domain screening process",
+    "screened_date": "2026-11-19",
+    "provisional_fulltext_eligibility": false
+  },
+  {
+    "record_id": "OA0308",
+    "title": "An Unsteady Entropy Adjoint Approach for Adaptive Solution of the Shallow-Water Equations",
+    "decision": "seek_fulltext",
+    "reason": "Direct shallow-water hydraulic adjoint/AD, gradient calibration/control, or numerical derivative/solver method potentially relevant to RQ1/RQ2.",
+    "basis": "title and supplied OpenAlex metadata; abstract unavailable",
+    "reviewer": "Single AI-assisted domain screening process",
+    "screened_date": "2026-11-19",
+    "provisional_fulltext_eligibility": true
+  },
+  {
+    "record_id": "OA0309",
+    "title": "Optimal system, nonlinear self-adjointness and conservation laws for generalized shallow water wave equation",
+    "decision": "exclude",
+    "reason": "Self-adjointness/Lie symmetries of generalized wave PDE; no computational surface-flood hydraulic solver, gradient validation, or design application.",
+    "basis": "title and supplied OpenAlex abstract",
+    "reviewer": "Single AI-assisted domain screening process",
+    "screened_date": "2026-11-19",
+    "provisional_fulltext_eligibility": false
+  },
+  {
+    "record_id": "OA0310",
+    "title": "Adjoint-based shallow water tomography with partially known bottom geoacoustic properties",
+    "decision": "exclude",
+    "reason": "Underwater acoustics/tomography/geoacoustic inversion; shallow-water acoustic environment is not shallow-water hydraulic flow.",
+    "basis": "title and supplied OpenAlex abstract",
+    "reviewer": "Single AI-assisted domain screening process",
+    "screened_date": "2026-11-19",
+    "provisional_fulltext_eligibility": false
+  },
+  {
+    "record_id": "OA0311",
+    "title": "Validation of adjoint-generated environmental gradients for the acoustic monitoring of a shallow water area",
+    "decision": "exclude",
+    "reason": "Underwater acoustics/tomography/geoacoustic inversion; shallow-water acoustic environment is not shallow-water hydraulic flow.",
+    "basis": "title and supplied OpenAlex abstract",
+    "reviewer": "Single AI-assisted domain screening process",
+    "screened_date": "2026-11-19",
+    "provisional_fulltext_eligibility": false
+  },
+  {
+    "record_id": "OA0312",
+    "title": "Application of variational adjoint inversion method in one-dimensional shallow water model",
+    "decision": "seek_fulltext",
+    "reason": "Direct shallow-water hydraulic adjoint/AD, gradient calibration/control, or numerical derivative/solver method potentially relevant to RQ1/RQ2.",
+    "basis": "title and supplied OpenAlex abstract",
+    "reviewer": "Single AI-assisted domain screening process",
+    "screened_date": "2026-11-19",
+    "provisional_fulltext_eligibility": true
+  },
+  {
+    "record_id": "OA0313",
+    "title": "Application of the Adjoint Method for the Reconstruction of the Boundary Condition in Unsteady Shallow Water Flow Simulation",
+    "decision": "seek_fulltext",
+    "reason": "Direct shallow-water hydraulic adjoint/AD, gradient calibration/control, or numerical derivative/solver method potentially relevant to RQ1/RQ2.",
+    "basis": "title and supplied OpenAlex metadata; abstract unavailable",
+    "reviewer": "Single AI-assisted domain screening process",
+    "screened_date": "2026-11-19",
+    "provisional_fulltext_eligibility": true
+  },
+  {
+    "record_id": "OA0314",
+    "title": "A GPU accelerated adjoint-based optimizer for inverse modeling of the two-dimensional shallow water equations",
+    "decision": "seek_fulltext",
+    "reason": "Direct shallow-water hydraulic adjoint/AD, gradient calibration/control, or numerical derivative/solver method potentially relevant to RQ1/RQ2.",
+    "basis": "title and supplied OpenAlex metadata; abstract unavailable",
+    "reviewer": "Single AI-assisted domain screening process",
+    "screened_date": "2026-11-19",
+    "provisional_fulltext_eligibility": true
+  },
+  {
+    "record_id": "OA0315",
+    "title": "Application of an adjoint-based optimization procedure for the optimal control of internal boundary conditions in the shallow water equations",
+    "decision": "seek_fulltext",
+    "reason": "Direct shallow-water hydraulic adjoint/AD, gradient calibration/control, or numerical derivative/solver method potentially relevant to RQ1/RQ2.",
+    "basis": "title and supplied OpenAlex abstract",
+    "reviewer": "Single AI-assisted domain screening process",
+    "screened_date": "2026-11-19",
+    "provisional_fulltext_eligibility": true
+  },
+  {
+    "record_id": "OA0316",
+    "title": "A numerical adjoint parabolic equation (PE) method for tomography and geoacoustic inversion in shallow water",
+    "decision": "exclude",
+    "reason": "Underwater acoustics/tomography/geoacoustic inversion; shallow-water acoustic environment is not shallow-water hydraulic flow.",
+    "basis": "title and supplied OpenAlex abstract",
+    "reviewer": "Single AI-assisted domain screening process",
+    "screened_date": "2026-11-19",
+    "provisional_fulltext_eligibility": false
+  },
+  {
+    "record_id": "OA0317",
+    "title": "Shallow water tidal constituents in the Bohai Sea and the Yellow Sea from a numerical adjoint model with TOPEX/POSEIDON altimeter data",
+    "decision": "seek_fulltext",
+    "reason": "Uncertain from title/available abstract whether physical hydraulic modelling meets scope; retain conservatively for full-text scope/type confirmation.",
+    "basis": "title and supplied OpenAlex metadata; abstract unavailable",
+    "reviewer": "Single AI-assisted domain screening process",
+    "screened_date": "2026-11-19",
+    "provisional_fulltext_eligibility": true
+  },
+  {
+    "record_id": "OA0318",
+    "title": "A study of self-adjointness, Lie analysis, wave structures, and conservation laws of the completely generalized shallow water equation",
+    "decision": "exclude",
+    "reason": "Self-adjointness/Lie symmetries of generalized wave PDE; no computational surface-flood hydraulic solver, gradient validation, or design application.",
+    "basis": "title and supplied OpenAlex abstract",
+    "reviewer": "Single AI-assisted domain screening process",
+    "screened_date": "2026-11-19",
+    "provisional_fulltext_eligibility": false
+  },
+  {
+    "record_id": "OA0319",
+    "title": "A dynamic hp-adaptive discontinuous Galerkin model for shallow water flows on the sphere with adjoint capabilities",
+    "decision": "seek_fulltext",
+    "reason": "Uncertain from title/available abstract whether physical hydraulic modelling meets scope; retain conservatively for full-text scope/type confirmation.",
+    "basis": "title and supplied OpenAlex metadata; abstract unavailable",
+    "reviewer": "Single AI-assisted domain screening process",
+    "screened_date": "2026-11-19",
+    "provisional_fulltext_eligibility": true
+  },
+  {
+    "record_id": "OA0320",
+    "title": "Inverse Estimation of Bed Roughness Coefficients of Open-channel by Using Shallow-water Adjoint Model",
+    "decision": "seek_fulltext",
+    "reason": "Direct shallow-water hydraulic adjoint/AD, gradient calibration/control, or numerical derivative/solver method potentially relevant to RQ1/RQ2.",
+    "basis": "title and supplied OpenAlex abstract",
+    "reviewer": "Single AI-assisted domain screening process",
+    "screened_date": "2026-11-19",
+    "provisional_fulltext_eligibility": true
+  },
+  {
+    "record_id": "OA0321",
+    "title": "Study on Variational Data Assimilation Adjoint Code Techniquefor Shallow Water Tide Wave Model",
+    "decision": "seek_fulltext",
+    "reason": "Direct shallow-water hydraulic adjoint/AD, gradient calibration/control, or numerical derivative/solver method potentially relevant to RQ1/RQ2.",
+    "basis": "title and supplied OpenAlex abstract",
+    "reviewer": "Single AI-assisted domain screening process",
+    "screened_date": "2026-11-19",
+    "provisional_fulltext_eligibility": true
+  },
+  {
+    "record_id": "OA0322",
+    "title": "Recovery of a Time-Dependent Bottom Topography Function from the Shallow Water Equations via an Adjoint Approach",
+    "decision": "seek_fulltext",
+    "reason": "Direct shallow-water hydraulic adjoint/AD, gradient calibration/control, or numerical derivative/solver method potentially relevant to RQ1/RQ2.",
+    "basis": "title and supplied OpenAlex abstract",
+    "reviewer": "Single AI-assisted domain screening process",
+    "screened_date": "2026-11-19",
+    "provisional_fulltext_eligibility": true
+  },
+  {
+    "record_id": "OA0323",
+    "title": "Inverse estimation of bed roughness coefficients of open-channel by using adjoint model in shallow-water flows",
+    "decision": "seek_fulltext",
+    "reason": "Direct shallow-water hydraulic adjoint/AD, gradient calibration/control, or numerical derivative/solver method potentially relevant to RQ1/RQ2.",
+    "basis": "title and supplied OpenAlex metadata; abstract unavailable",
+    "reviewer": "Single AI-assisted domain screening process",
+    "screened_date": "2026-11-19",
+    "provisional_fulltext_eligibility": true
+  },
+  {
+    "record_id": "OA0324",
+    "title": "Interpolation of water surface profile in unsteady open channel flow using the adjoint method based on 2D shallow water equations",
+    "decision": "seek_fulltext",
+    "reason": "Direct shallow-water hydraulic adjoint/AD, gradient calibration/control, or numerical derivative/solver method potentially relevant to RQ1/RQ2.",
+    "basis": "title and supplied OpenAlex abstract",
+    "reviewer": "Single AI-assisted domain screening process",
+    "screened_date": "2026-11-19",
+    "provisional_fulltext_eligibility": true
+  },
+  {
+    "record_id": "OA0325",
+    "title": "Hydrograd v2.0: a differentiable two-dimensional shallow-water model on unstructured meshes with steady and unsteady adjoints for calibration and closure learning",
+    "decision": "seek_fulltext",
+    "reason": "Direct shallow-water hydraulic adjoint/AD, gradient calibration/control, or numerical derivative/solver method potentially relevant to RQ1/RQ2.",
+    "basis": "title and supplied OpenAlex abstract",
+    "reviewer": "Single AI-assisted domain screening process",
+    "screened_date": "2026-11-19",
+    "provisional_fulltext_eligibility": true
+  },
+  {
+    "record_id": "OA0326",
+    "title": "Lie-Symmetry Analysis, Optimal System, Analytic Solutions, Nonlinear Self-Adjointness and Conservation Laws of a (3+1)-Dimensional Generalized Hirota-Satsuma-Ito Equation for the Shallow Water Waves",
+    "decision": "exclude",
+    "reason": "Self-adjointness/Lie symmetries of generalized wave PDE; no computational surface-flood hydraulic solver, gradient validation, or design application.",
+    "basis": "title and supplied OpenAlex metadata; abstract unavailable",
+    "reviewer": "Single AI-assisted domain screening process",
+    "screened_date": "2026-11-19",
+    "provisional_fulltext_eligibility": false
+  }
+]

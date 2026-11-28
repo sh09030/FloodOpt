@@ -1,0 +1,4 @@
+chunk_steps,forward_max_difference_m,loss_difference,relative_gradient_difference
+5,0.0,0.0,0.9399132023187442
+20,0.0,0.0,0.7903210118135562
+50,0.0,0.0,0.4938815465224239

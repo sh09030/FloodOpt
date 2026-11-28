@@ -1,0 +1,10 @@
+PyTorch 2.8.0, CPU float64
+Two-cell regression: 6 full histories passed at atol=1e-12, rtol=0.
+Max depth difference: 0.000e+00 m
+Max shared-face discharge difference: 0.000e+00 m²/s
+Strip: 40 wet cells, 200 m long, dt=0.10 s, duration=60 s.
+Storage (initial, final): 207.519884823733, 207.519884823733 m³
+Max absolute and relative volume error: 8.527e-14 m³, 4.109e-16
+Min depth: 0.200000 m
+Max CFL: 0.030653 (limit 0.7)
+Boundary discharge: zero at both ends throughout.

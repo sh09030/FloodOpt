@@ -1,0 +1,31 @@
+test_2d_wave_moves_in_both_directions (test_differentiable_hydraulics.DifferentiableChecks) ... ok
+test_analytic_one_cell_complete_event_gradient (test_differentiable_hydraulics.DifferentiableChecks) ... ok
+test_capacity_limited_removal_has_correct_volume_units (test_differentiable_hydraulics.DifferentiableChecks) ... ok
+test_dry_faces_have_finite_capacity_gradients (test_differentiable_hydraulics.DifferentiableChecks) ... ok
+test_exact_multiple_roundoff_does_not_add_zero_length_step (test_differentiable_hydraulics.DifferentiableChecks) ... ok
+test_forward_matches_existing_solver_without_drainage (test_differentiable_hydraulics.DifferentiableChecks) ... ok
+test_invalid_controls_and_fields_are_rejected (test_differentiable_hydraulics.DifferentiableChecks) ... ok
+test_lake_at_rest_over_nonuniform_terrain (test_differentiable_hydraulics.DifferentiableChecks) ... ok
+test_noninteger_event_duration_reaches_exact_endpoint (test_differentiable_hydraulics.DifferentiableChecks) ... ok
+test_nonuniform_rain_drain_closed_domain_ledger (test_differentiable_hydraulics.DifferentiableChecks) ... ok
+test_rainfall_is_available_to_drain_and_is_audited (test_differentiable_hydraulics.DifferentiableChecks) ... ok
+test_roughness_gradient_agrees_with_directional_difference (test_differentiable_hydraulics.DifferentiableChecks) ... ok
+test_saturation_tie_has_different_one_sided_slopes (test_differentiable_hydraulics.DifferentiableChecks) ... ok
+test_smooth_multicell_loss_passes_gradcheck (test_differentiable_hydraulics.DifferentiableChecks) ... ok
+test_truncation_keeps_forward_state_but_changes_sensitivity (test_differentiable_hydraulics.DifferentiableChecks) ... ok
+test_water_limited_removal_preserves_nonnegative_depth (test_differentiable_hydraulics.DifferentiableChecks) ... ok
+test_2d_rejects_nonadvancing_controls (test_hydraulic_solver.HydraulicChecks) ... ok
+test_2d_sources_and_rest (test_hydraulic_solver.HydraulicChecks) ... ok
+test_2d_strip_and_rotation (test_hydraulic_solver.HydraulicChecks) ... ok
+test_diffusive_small_slope_does_not_grow (test_hydraulic_solver.HydraulicChecks) ... ok
+test_dry_wet_reversal_and_budget (test_hydraulic_solver.HydraulicChecks) ... ok
+test_historic_regression (test_hydraulic_solver.HydraulicChecks) ... ok
+test_one_cell_donor (test_hydraulic_solver.HydraulicChecks) ... ok
+test_reference_integration (test_hydraulic_solver.HydraulicChecks) ... ok
+test_rest_over_terrain (test_hydraulic_solver.HydraulicChecks) ... ok
+test_theta_one_is_bates (test_hydraulic_solver.HydraulicChecks) ... ok
+
+----------------------------------------------------------------------
+Ran 26 tests in 0.705s
+
+OK

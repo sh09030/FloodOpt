@@ -1,0 +1,122 @@
+[
+  {
+    "id": "R1",
+    "study": "Guo and Leitao 2025",
+    "doi": "10.2166/bgs.2025.042",
+    "assessment": "Targeted full text",
+    "established": "Surrogate gradients optimize terrain and building configurations; altered designs are evaluated in CADDIES.",
+    "relevance_and_boundary": "Drainage network construction is outside the design scope; drainage placement is future work. No directional gradient check was identified in the inspected main text.",
+    "locator": "Sections 2.1–2.3, pp.126–127; 3.4, p.129; 5–6, pp.131–136.",
+    "source": "sources/Guo-Leitao-2025-highlighted-drainage-future-work.txt"
+  },
+  {
+    "id": "R2",
+    "study": "Li 2026 Inunda",
+    "doi": "10.48550/arXiv.2607.09614",
+    "assessment": "Targeted full text",
+    "established": "Differentiable local-inertial surface solver; rate- and water-limited inlet sink. Describes truncated backpropagation and checkpointing.",
+    "relevance_and_boundary": "Already establishes the inlet abstraction. The inspected manuscript does not demonstrate the proposed budgeted inlet allocation experiment. External SWMM exchanges are detached.",
+    "locator": "Sections 2.4–2.5, PDF pp.4–5; supplied manuscript headed 13 July 2026, stamped arXiv v1 10 July.",
+    "source": "sources/Inuanda_2026_annotated.txt"
+  },
+  {
+    "id": "R3",
+    "study": "Monnier et al 2016",
+    "doi": "10.1016/j.advwatres.2016.07.005",
+    "assessment": "Targeted full text newly closed",
+    "established": "Wet–dry finite-volume hydraulics, adjoint sensitivities and inverse estimation. Explicit directional finite-difference gradient validation procedure.",
+    "relevance_and_boundary": "Refutes a broad claim that hydraulic gradient verification is absent. Experiments infer roughness and inflow rather than allocate inlet capacity under a design budget.",
+    "locator": "HAL hal-01344008v2, 2019 deposit of 2016 study; Section 4.4 and Table 1, PDF pp.26–29; Appendix B, pp.33–35.",
+    "source": "sources/Monnier2016_verified.txt"
+  },
+  {
+    "id": "R4",
+    "study": "Liu 2026 Hydrograd",
+    "doi": "10.48550/arXiv.2611.11540",
+    "assessment": "Targeted full text",
+    "established": "Steady and unsteady differentiable SWE methods; finite-difference checks distinguish smooth and wetting behaviour.",
+    "relevance_and_boundary": "Table 1 reports derivative discrepancies up to 0.11 in wetting cases. This motivates testing decision consequences; it does not establish that every AD gradient is wrong.",
+    "locator": "Sections 2.3–2.6; 4.5–4.6, Table 1, PDF p.22; 5.3, p.25. Preprint v1.",
+    "source": "sources/Hydrograd2026.txt"
+  },
+  {
+    "id": "R5",
+    "study": "Cardoso Bihlo and Bihlo 2026 Aegir",
+    "doi": "10.48550/arXiv.2604.07129",
+    "assessment": "Targeted full text newly closed",
+    "established": "Differentiable coastal hydrodynamics demonstrates breakwater placement and topology design with a material-volume penalty.",
+    "relevance_and_boundary": "Refutes generic novelty of gradient-based flood protection design with a budget. Coastal barriers differ from water-limited drainage sinks; penalty formulation is not a proof of hard feasibility.",
+    "locator": "Sections 3.3, PDF pp.5–6; 4.2.1–4.2.2, pp.11–12; Appendix A.2, pp.21–22. Preprint v1.",
+    "source": "sources/Aegir2026_verified.txt"
+  },
+  {
+    "id": "R6",
+    "study": "Xu 2026 DiffSWE2d",
+    "doi": "10.48550/arXiv.2609.11426",
+    "assessment": "Targeted full text",
+    "established": "PyTorch finite-volume SWE and boundary inversion; a withheld gauge evaluates the inferred tsunami forcing.",
+    "relevance_and_boundary": "Hydraulic inversion already exists in PyTorch. CFL time selection is detached; no inlet-capacity allocation study was identified in the inspected sections.",
+    "locator": "Sections 2.2–2.5, PDF pp.2–4; Section 4, pp.6–9; Section 5, pp.9–10. Preprint v1.",
+    "source": "sources/DiffSWE2026.txt"
+  },
+  {
+    "id": "R7",
+    "study": "Pujol et al 2022",
+    "doi": "10.5194/gmd-15-6085-2022",
+    "assessment": "Targeted full text",
+    "established": "Conservative multidimensional hydrological–hydraulic coupling with algorithmically differentiated variational assimilation.",
+    "relevance_and_boundary": "Good stage fits can coexist with poorly recovered upstream hydrographs. A low loss alone does not identify a unique physical parameter field.",
+    "locator": "Sections 2.2–2.4, pp.6089–6093; 3.3.2, pp.6103–6105; Appendix A, pp.6107–6109.",
+    "source": "sources/Pujol2022.txt"
+  },
+  {
+    "id": "R8",
+    "study": "Martinez et al 2021",
+    "doi": "10.3390/hydrology8030110",
+    "assessment": "Targeted full text",
+    "established": "SWMM/NSGA-II green infrastructure allocation and combined green–grey hydraulic assessment; limits infiltration by available water.",
+    "relevance_and_boundary": "Design optimization and water-availability clipping are established. Some storage becomes unused after combined assessment, showing why final hydraulic evaluation matters.",
+    "locator": "Section 3.1, PDF pp.4–5; Section 3.3, Eq.13, p.7; Sections 5–6, pp.13–14.",
+    "source": "sources/drainage/martinez2021.txt"
+  },
+  {
+    "id": "R9",
+    "study": "Zhang et al 2026",
+    "doi": "10.1016/j.watres.2025.125188",
+    "assessment": "Partial article and repository",
+    "established": "Publisher abstract/conclusion describe neural surrogate gradients for drainage MPC with L-BFGS-B. Retrieved code supplies TensorFlow objective gradients to SciPy.",
+    "relevance_and_boundary": "Operational controls differ from permanent capacity allocation. Full article and supplement are unresolved, so detailed gradient testing, timing fairness and validation coverage remain unknown.",
+    "locator": "Publisher abstract/conclusions; GNN-UDS surrogate/mpc.py, lines 589–597 and 700–709, retrieved 19 Nov 2026.",
+    "source": "gap_assessment/sources/zhang_mpc_code.py"
+  },
+  {
+    "id": "R10",
+    "study": "Pujol et al 2024",
+    "doi": "10.1016/j.jhydrol.2024.131885",
+    "assessment": "Abstract only access limited",
+    "established": "Institutional abstract reports differentiable urban SWE inference of friction and inflow using gauges and high-water marks.",
+    "relevance_and_boundary": "This is a close urban hydraulic comparator. The available abstract cannot establish the presence or absence of detailed gradient checks or design experiments.",
+    "locator": "IRD Horizon fdi:010091323, abstract; HAL hal-04643149v1 returned an access challenge.",
+    "source": "https://www.documentation.ird.fr/hor/fdi:010091323"
+  },
+  {
+    "id": "R11",
+    "study": "Pujol Chen and Garambois 2025",
+    "doi": "10.1016/j.advwatres.2025.104978",
+    "assessment": "Publisher preview only",
+    "established": "Publisher preview describes rainfall/infiltration SWE source terms and gradient-based inference of distributed infiltration parameters.",
+    "relevance_and_boundary": "Source-term gradients and identifiability are directly relevant. Full methods, derivative checks and any optimization overlap remain unresolved.",
+    "locator": "Publisher overview of Sections 2–3 and conclusion; HAL hal-05228260 identified, full text not assessed.",
+    "source": "https://www.sciencedirect.com/science/article/pii/S0309170825000922"
+  },
+  {
+    "id": "R12",
+    "study": "Souhar and Faure 2011",
+    "doi": "10.1002/fld.2263",
+    "assessment": "Abstract only access limited",
+    "established": "Abstract describes automatic differentiation for local hydraulic sensitivity and comparison against forward divided differences.",
+    "relevance_and_boundary": "Older hydraulic differentiation precedent. The available 2007 two-dimensional paper has a different DOI and is not a substitute for this 2011 article.",
+    "locator": "Publisher abstract; full text of the exact 2011 article remains unresolved.",
+    "source": "https://doi.org/10.1002/fld.2263"
+  }
+]

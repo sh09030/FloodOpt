@@ -1,0 +1,27 @@
+{
+  "steps": 39,
+  "final_time_s": 120.0,
+  "final_max_depth_m": 0.021385798666672718,
+  "min_depth_m": 0.0,
+  "max_cfl": 0.6947073489395406,
+  "max_mass_residual_m3": 2.842170943040401e-14,
+  "mean_squared_depth_loss_m2": 5.450778017098515e-05,
+  "final_max_froude_wet_cells": 0.7609720383629914,
+  "froude_reporting_threshold_m": 0.001,
+  "final_water_ledger": {
+    "time_s": 120.0,
+    "dt_s": 2.5,
+    "volume_m3": 48.69244404195883,
+    "rainfall_m3": 16.74,
+    "drained_m3": 0.2532175619962727,
+    "net_boundary_m3": 32.205661603955086,
+    "roundoff_added_m3": 0.0,
+    "residual_m3": 1.4210854715202004e-14,
+    "raw_residual_m3": 1.4210854715202004e-14,
+    "max_cfl": 0.32750136312076467,
+    "min_depth_m": 0.0,
+    "limited_faces": 24,
+    "water_limited_cells": 0
+  },
+  "scope": "Local-inertial surface routing and local drainage sink; not full sewer hydraulics"
+}

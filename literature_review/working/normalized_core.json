@@ -1,0 +1,1507 @@
+[
+  {
+    "id": "Bates2010",
+    "title": "A simple inertial formulation of the shallow water equations for efficient two-dimensional flood inundation modelling",
+    "authors": [
+      "Paul D. Bates",
+      "Matthew S. Horritt",
+      "Timothy J. Fewtrell"
+    ],
+    "year": 2010,
+    "doi": "10.1016/j.jhydrol.2010.03.027",
+    "url": "https://doi.org/10.1016/j.jhydrol.2010.03.027",
+    "fulltext_url": "User-supplied PDF in ../Papers",
+    "fulltext_path": "/Users/mac/Desktop/FYP/FloodOpt/literature_review/sources/Bates et al 2010 new lisflood (1).txt",
+    "access_status": "full_text_retrieved",
+    "full_read_status": "Methods, results and discussion inspected from available full text; selective critical reading, not a claim of line-by-line reading",
+    "full_read": true,
+    "study_role": "primary_method_and_experiments",
+    "exact_locators": [
+      "pp.34–36: Eqs.(3)–(5), derivation and time-step restriction; pp.36–41: Tests1–3 and Table1; pp.41–43: Test4 Greenfields; p.44: Discussion and conclusions"
+    ],
+    "methods": "Staggered raster continuity and local-inertial momentum, semi-implicit friction; horizontal/adverse-plane wave tests, wetting/drying and Glasgow urban comparison.",
+    "findings": "Retaining local acceleration permits a hyperbolic time-step restriction. Test4 reports 1 cm depth RMS difference from diffusive code and 1.47 versus 155 min on the reported implementation.",
+    "limitations": "Urban comparator is another model; low-friction instabilities remain. Across-publication runtime comparisons explicitly use different machines/compilers.",
+    "engineering_appraisal": {
+      "validation": "Analytical comparisons verify idealised wave propagation; urban agreement is model intercomparison rather than independent field depth validation.",
+      "conservation": "Shared face flux continuity is structurally conservative; this does not alone prove positivity or conservation after corrective depth clipping.",
+      "convergence": "Resolution sensitivity studied for selected cases; no universal convergence order or applicability theorem.",
+      "data": "User PDF preserved read-only. Urban DEM, inflow and roughness described; no new data downloaded.",
+      "reference": "Analytical solutions plus Hunter2005 adaptive diffusion; do not call either full-SWE truth for all flows."
+    },
+    "review_date": "2026-11-19",
+    "domain": "hydraulics",
+    "read": true
+  },
+  {
+    "id": "deAlmeida2012",
+    "title": "Improving the stability of a simple formulation of the shallow water equations for 2-D flood modeling",
+    "authors": [
+      "Gustavo A. M. de Almeida",
+      "Paul Bates",
+      "Jim E. Freer",
+      "Maxime Souvignet"
+    ],
+    "year": 2012,
+    "doi": "10.1029/2011wr011570",
+    "url": "https://doi.org/10.1029/2011WR011570",
+    "fulltext_url": "User-supplied PDF in ../Papers",
+    "fulltext_path": "/Users/mac/Desktop/FYP/FloodOpt/literature_review/sources/Water Resources Research - 2012 - Almeida - Improving the stability of a simple formulation of the shallow water equations.txt",
+    "access_status": "full_text_retrieved",
+    "full_read_status": "Methods, results and discussion inspected from available full text; selective critical reading, not a claim of line-by-line reading",
+    "full_read": true,
+    "study_role": "primary_method_and_experiments",
+    "exact_locators": [
+      "pp.3–4: paras17–24, Eqs.(14)–(23); modified-equation analysis and q-centered/q-upwind schemes in section3; pp.10–12: paras64–68; p.13: paras69–72"
+    ],
+    "methods": "Modified-equation analysis motivates added numerical diffusion; q-upwind and q-centered alternatives tested on idealised cases and North Greenwich London topography.",
+    "findings": "q-centered suppresses low-friction oscillations. London n=0.025 example gives mass error above 3000 m3 for prior method versus 9.6 m3 for q-centered; para67.",
+    "limitations": "q-upwind has a zeroth-order error that does not vanish with refinement. Extra numerical diffusion may smear waves. Robustness of simplified equations does not establish full-SWE applicability.",
+    "engineering_appraisal": {
+      "validation": "Analytical/controlled cases plus comparison on realistic urban terrain; no independent observed London flood-depth validation established here.",
+      "conservation": "Para67 explains clipping negative depths to zero adds mass. Para68 reports modest per-run overhead and faster runs when longer stable steps are used.",
+      "convergence": "Modified-equation analysis distinguishes consistency of q-centered from q-upwind; idealised parameter tests rather than broad spatial-grid convergence campaign.",
+      "data": "EA LiDAR and OS building data for London; input data uncertainty not comprehensively propagated.",
+      "reference": "Bates2010 semi-implicit scheme and analytical solutions. Runtime comparison contains explicit single-thread hardware context."
+    },
+    "review_date": "2026-11-19",
+    "domain": "hydraulics",
+    "read": true
+  },
+  {
+    "id": "deAlmeida2013",
+    "title": "Applicability of the local inertial approximation of the shallow water equations to flood modeling",
+    "authors": [
+      "Gustavo A. M. de Almeida",
+      "Paul Bates"
+    ],
+    "year": 2013,
+    "doi": "10.1002/wrcr.20366",
+    "url": "https://doi.org/10.1002/wrcr.20366",
+    "fulltext_url": "User-supplied PDF in ../Papers",
+    "fulltext_path": "/Users/mac/Desktop/FYP/FloodOpt/literature_review/sources/Water Resources Research - 2013 - Almeida - Applicability of the local inertial approximation of the shallow water.txt",
+    "access_status": "full_text_retrieved",
+    "full_read_status": "Methods, results and discussion inspected from available full text; selective critical reading, not a claim of line-by-line reading",
+    "full_read": true,
+    "study_role": "primary_theory_and_verification",
+    "exact_locators": [
+      "pp.4834–4836: Eqs.(4)–(16); p.4837: paras23–27; p.4838: Fig.2; pp.4841–4842: Eqs.(23)–(26), Figs.9–10; p.4843: paras40–45"
+    ],
+    "methods": "Characteristic/steady-profile analysis and four sets of one-dimensional controlled tests against full-dynamic analytical or high-accuracy reference solutions, using improved local-inertial scheme.",
+    "findings": "Accuracy depends on Froude number and depth gradients. Simplification attenuates depth gradients and underestimates wave speed; low-subcritical examples generally agree well.",
+    "limitations": "Only one-dimensional idealised tests; Fr<0.5 is a useful evidence region, not a universal hard cutoff. Numerical stabilisation cannot restore omitted advection.",
+    "engineering_appraisal": {
+      "validation": "Strong verification against deliberately designed full-dynamic solutions; not observed-event validation.",
+      "conservation": "Conservative continuity provided; paper chiefly isolates structural hydraulic error, not a general positivity/conservation guarantee.",
+      "convergence": "Para27 and Fig.2 check grid truncation errors relative to 0.1m results to isolate approximation error.",
+      "data": "Analytically specified geometry/conditions reproducible from equations; no field observations needed for these tests.",
+      "reference": "MacDonald-type steady problems and constant-velocity wave references; adverse-plane reference obtained by fourth-order Runge–Kutta integration."
+    },
+    "review_date": "2026-11-19",
+    "domain": "hydraulics",
+    "read": true
+  },
+  {
+    "id": "BatesDeRoo2000",
+    "title": "A simple raster-based model for flood inundation simulation",
+    "authors": [
+      "P. D. Bates",
+      "A. P. J. De Roo"
+    ],
+    "year": 2000,
+    "doi": "10.1016/s0022-1694(00)00278-x",
+    "url": "https://doi.org/10.1016/S0022-1694(00)00278-X",
+    "fulltext_url": "https://www.catalytics.asia/wp-content/themes/catalytics/flood/Bates%20and%20De%20Roo%202000%20lisfloodI.pdf",
+    "fulltext_path": "/Users/mac/Desktop/FYP/FloodOpt/literature_review/sources/BatesDeRoo2000.pdf",
+    "access_status": "full_text_retrieved",
+    "full_read_status": "Methods, results and discussion inspected from available full text; selective critical reading, not a claim of line-by-line reading",
+    "full_read": true,
+    "study_role": "primary_method_and_experiments",
+    "exact_locators": [
+      "pp.57–60 (PDF4–7): routing, Eqs.(1)–(6); p.66 (PDF13): Table5; pp.70–75 (PDF17–22): discussion and limits"
+    ],
+    "methods": "Kinematic 1D channel with raster diffusion-wave floodplain; January1995 Meuse event over 35km, 100/50/25m grids; planar and finite-element comparators.",
+    "findings": "Fine raster representation predicts observed extent competitively, but observation accuracy limits discrimination; shorter gauge-adjacent reach also favours planar approximation.",
+    "limitations": "Single event; comparator resolutions/process representations differ; paper explicitly says dynamic validation is partial and model choice remains open.",
+    "engineering_appraisal": {
+      "validation": "Air photographs, SAR and downstream gauge provide field evidence; extent is stronger than dynamic verification.",
+      "conservation": "Eq.(5) scales drying outflows; Eq.(6) and Table5 report per-step and cumulative mass errors. Small per-step errors must not substitute for cumulative budget.",
+      "convergence": "Three grid sizes assess mapping sensitivity, not clean convergence at fixed geometry.",
+      "data": "Published terrain/hydrometric sources; downloaded PDF is third-party host of primary article, not a secondary summary.",
+      "reference": "Observed flood maps plus planar and finite-element comparators; no proof simplest physics is universally sufficient."
+    },
+    "review_date": "2026-11-19",
+    "domain": "hydraulics",
+    "read": true
+  },
+  {
+    "id": "HorrittBates2001",
+    "title": "Predicting floodplain inundation: raster-based modelling versus the finite-element approach",
+    "authors": [
+      "M. S. Horritt",
+      "P. D. Bates"
+    ],
+    "year": 2001,
+    "doi": "10.1002/hyp.188",
+    "url": "https://doi.org/10.1002/hyp.188",
+    "fulltext_url": "https://catalytics.asia/wp-content/themes/catalytics/flood/Horritt%20and%20Bates%202001.pdf",
+    "fulltext_path": "/Users/mac/Desktop/FYP/FloodOpt/literature_review/sources/HorrittBates2001.pdf",
+    "access_status": "full_text_retrieved",
+    "full_read_status": "Methods, results and discussion inspected from available full text; selective critical reading, not a claim of line-by-line reading",
+    "full_read": true,
+    "study_role": "primary_method_and_experiments",
+    "exact_locators": [
+      "pp.827–829 (PDF3–5): model descriptions; p.831 (PDF7): validation and calibration; pp.835–837 (PDF11–13): Eq.(8), TableV; pp.840–841 (PDF16–17): uncertainty and conclusions"
+    ],
+    "methods": "Calibrates raster kinematic/diffusive channel alternatives and TELEMAC2D on short upper-Thames reach against SAR shoreline; compares planar baseline.",
+    "findings": "Similar calibrated extent can coexist with different channel water profiles. Shoreline uncertainty masks differences among hydraulic formulations.",
+    "limitations": "Same-event calibrated fit is not independent prediction; one short reach; extent objective misses local dynamic errors.",
+    "engineering_appraisal": {
+      "validation": "SAR shoreline agreement; explicit observational error envelope contextualises model discrimination.",
+      "conservation": "Eq.(8) and TableV report mass-budget error rates; authors compare magnitudes to inflow/process uncertainty.",
+      "convergence": "Matched-domain comparison improves on earlier comparison; not formal convergence analysis.",
+      "data": "Survey/topography and SAR observations described; paper PDF preserved.",
+      "reference": "Planar baseline helps ensure extent prediction is not trivial; finite-element result is a comparator, not truth."
+    },
+    "review_date": "2026-11-19",
+    "domain": "hydraulics",
+    "read": true
+  },
+  {
+    "id": "HorrittBates2002",
+    "title": "Evaluation of 1D and 2D numerical models for predicting river flood inundation",
+    "authors": [
+      "M. S. Horritt",
+      "P. D. Bates"
+    ],
+    "year": 2002,
+    "doi": "10.1016/s0022-1694(02)00121-x",
+    "url": "https://doi.org/10.1016/S0022-1694(02)00121-X",
+    "fulltext_url": "https://repository.geologyscience.ru/bitstreams/19fc9c9d-b194-454a-adb3-85c1c188a690/download",
+    "fulltext_path": "/Users/mac/Desktop/FYP/FloodOpt/literature_review/sources/HorrittBates2002.pdf",
+    "access_status": "full_text_retrieved",
+    "full_read_status": "Methods, results and discussion inspected from available full text; selective critical reading, not a claim of line-by-line reading",
+    "full_read": true,
+    "study_role": "primary_method_and_experiments",
+    "exact_locators": [
+      "pp.91–93 (PDF5–7): site/boundaries and calibration; pp.94–96 (PDF8–10): Tables1–3; pp.97–99 (PDF11–13): discussion/conclusions"
+    ],
+    "methods": "Cross-event calibration/validation of HEC-RAS, LISFLOOD-FP and TELEMAC2D using Severn1998 and2000 SAR extent and hydrograph travel times.",
+    "findings": "Predictive ranking changes with calibration evidence; optimum fitted extent alone conceals transferable-response differences.",
+    "limitations": "One valley geometry; limited SAR validity especially2000; measured downstream boundary and travel-time validation are not fully independent, acknowledged p.92.",
+    "engineering_appraisal": {
+      "validation": "Cross-event transfer is stronger field evidence than same-event fitting, though still site-limited.",
+      "conservation": "Storage effects discussed; no dedicated reported mass-budget verification campaign established in this paper.",
+      "convergence": "No formal convergence campaign; consistent LiDAR representation and re-projection are key experimental choices.",
+      "data": "19 surveyed sections, LiDAR terrain and satellite/hydrometric observations described.",
+      "reference": "Observed flood extent and floodwave travel time; each model is assessed on transferred calibration, not merely mutual agreement."
+    },
+    "review_date": "2026-11-19",
+    "domain": "hydraulics",
+    "read": true
+  },
+  {
+    "id": "Neal2012",
+    "title": "How much physical complexity is needed to model flood inundation?",
+    "authors": [
+      "Jeffrey Neal",
+      "Ignacio Villanueva",
+      "Nigel Wright",
+      "Thomas Willis",
+      "Timothy Fewtrell",
+      "Paul Bates"
+    ],
+    "year": 2012,
+    "doi": "10.1002/hyp.8339",
+    "url": "https://doi.org/10.1002/hyp.8339",
+    "fulltext_url": "https://eprints.whiterose.ac.uk/id/eprint/79279/1/Neal_revised.pdf",
+    "fulltext_path": "/Users/mac/Desktop/FYP/FloodOpt/literature_review/sources/Neal2012.pdf",
+    "access_status": "full_text_retrieved",
+    "full_read_status": "Methods, results and discussion inspected from available full text; selective critical reading, not a claim of line-by-line reading",
+    "full_read": true,
+    "study_role": "primary_method_and_experiments",
+    "exact_locators": [
+      "Accepted manuscript PDF4–7: sections1–3, shared-code design/budget; PDF7–14: sections3.1–3.4; PDF17–18: conclusions; PDF24: Table2; PDF25: Table3; PDF26: Table4"
+    ],
+    "methods": "Three formulations in shared LISFLOOD-FP code, common data/continuity; four EA benchmark cases including bump, extended floodplain, valley flooding and field-scale dam-break.",
+    "findings": "Local-inertial is efficient on gradually varying cases; omitted dynamics compromise supercritical flows. Wet/dry, friction and resampling choices can rival equation-complexity effects.",
+    "limitations": "Industry-code spread is not observational truth; not every EA test used. First-order Roe and local-inertial implementations carry numerical differences beyond equation content.",
+    "engineering_appraisal": {
+      "validation": "Controlled numerical benchmarking, not fresh observational flood validation.",
+      "conservation": "Table4 reports case-specific errors: ACC28.527% in test6b, versus <0.001% in tests4 and5 at50m. Budget quality is regime-dependent.",
+      "convergence": "Resolution/DEM sensitivity examined especially valley case; changing terrain representation confounds pure numerical order.",
+      "data": "Accepted manuscript has title author order differing from repository cover metadata; use title-page order. Hardware/compiler and thresholds in Table2.",
+      "reference": "Roe full-SWE and six industry codes provide context; none is assumed exact physical truth."
+    },
+    "review_date": "2026-11-19",
+    "domain": "hydraulics",
+    "read": true
+  },
+  {
+    "id": "Shaw2021",
+    "title": "LISFLOOD-FP 8.0: the new discontinuous Galerkin shallow-water solver for multi-core CPUs and GPUs",
+    "authors": [
+      "James Shaw",
+      "Georges Kesserwani",
+      "Jeffrey Neal",
+      "Paul Bates",
+      "Mohammad Kazem Sharifian"
+    ],
+    "year": 2021,
+    "doi": "10.5194/gmd-14-3577-2021",
+    "url": "https://doi.org/10.5194/gmd-14-3577-2021",
+    "fulltext_url": "https://gmd.copernicus.org/articles/14/3577/2021/gmd-14-3577-2021.pdf",
+    "fulltext_path": "/Users/mac/Desktop/FYP/FloodOpt/literature_review/sources/Shaw2021.pdf",
+    "access_status": "full_text_retrieved",
+    "full_read_status": "Methods, results and discussion inspected from available full text; selective critical reading, not a claim of line-by-line reading",
+    "full_read": true,
+    "study_role": "primary_method_and_experiments",
+    "exact_locators": [
+      "pp.3579–3584: section2 and equations; pp.3585–3587: section3.1.2–3.1.3; pp.3589–3591: rapid-valley flow; pp.3593–3596: observed gauges, survey maps and model references; pp.3597–3598: Tables3–5; p.3599: code/data availability"
+    ],
+    "methods": "DG2/FV1 full-SWE solvers compared with ACC on EA cases and rainfall-driven Eden/StormDesmond2015; CPU/GPU scalability and resolution evaluated.",
+    "findings": "Higher order can sharpen fronts and improve coarse-grid terrain representation; full-SWE avoids local-inertial supercritical limitations. Hardware acceleration benefits are case-dependent.",
+    "limitations": "Catchment DG2 runtime restricted independent runs to40m; 20/10m DG2 maps are downscaled40m output. Rainfall uncertainty not propagated.",
+    "engineering_appraisal": {
+      "validation": "Observed16-gauge hydrographs and surveyed extent are distinct from model-reference metrics. Gauging positions adjusted; small channels and DEM errors complicate interpretation.",
+      "conservation": "Conservative/full-SWE and well-balanced wet/dry formulations described; do not infer zero mass error in every published case without its budget.",
+      "convergence": "Flat-plane grid refinement isolates numerics; catchment refinement changes resolved topography. Catchment depth RMSE uses FV1 10m reference.",
+      "data": "Open code and simulation-result archives linked in article; rainfall/DEM/boundary assumptions explicit.",
+      "reference": "Table3 maximum-extent reference=ACC10m; Table4 depth reference=FV1 10m; both model comparisons, not observational errors."
+    },
+    "review_date": "2026-11-19",
+    "domain": "hydraulics",
+    "read": true
+  },
+  {
+    "id": "Hunter2005",
+    "title": "An adaptive time step solution for raster-based storage cell modelling of floodplain inundation",
+    "authors": [
+      "Neil M. Hunter",
+      "Matthew S. Horritt",
+      "Paul D. Bates",
+      "Matthew D. Wilson",
+      "Micha G. F. Werner"
+    ],
+    "year": 2005,
+    "doi": "10.1016/j.advwatres.2005.03.007",
+    "url": "https://doi.org/10.1016/j.advwatres.2005.03.007",
+    "fulltext_url": "https://www.sciencedirect.com/science/article/pii/S0309170805000850",
+    "fulltext_path": null,
+    "access_status": "publisher_abstract_and_indexed_extracts",
+    "full_read_status": "Abstract/metadata and indexed extracts only; full text not retrieved",
+    "full_read": false,
+    "study_role": "method_context_access_limited",
+    "exact_locators": [
+      "Publisher abstract and section4 excerpt; indexed primary-article copy indicates pp.981–985, Figs.4–9, but full text was not retrieved"
+    ],
+    "methods": "Adaptive-time-step solution for explicit raster storage-cell diffusion.",
+    "findings": "Publisher abstract reports improved analytical wave agreement and realistic friction sensitivity.",
+    "limitations": "Do not use uninspected tables or exact numerical errors; Academia download403.",
+    "engineering_appraisal": {
+      "validation": "Analytical validation claimed in abstract; detailed audit incomplete.",
+      "conservation": "Publisher section4 excerpt identifies volume-ratio metric; cannot audit all reported values.",
+      "convergence": "Abstract claims grid/initial-step independence over tested cases; no independent audit.",
+      "data": "No complete source file retrieved.",
+      "reference": "Method context only; substantive adaptive-diffusion interpretation also checked against supplied Bates2010."
+    },
+    "review_date": "2026-11-19",
+    "domain": "hydraulics",
+    "read": false
+  },
+  {
+    "id": "Coulthard2013",
+    "title": "Integrating the LISFLOOD-FP 2D hydrodynamic model with the CAESAR model: implications for modelling landscape evolution",
+    "authors": [
+      "Tom J. Coulthard",
+      "Jeff C. Neal",
+      "Paul D. Bates",
+      "Jorge Ramirez",
+      "Gustavo A. M. de Almeida",
+      "Greg R. Hancock"
+    ],
+    "year": 2013,
+    "doi": "10.1002/esp.3478",
+    "url": "https://doi.org/10.1002/esp.3478",
+    "fulltext_url": "https://hull-repository.worktribe.com/output/368990",
+    "fulltext_path": null,
+    "access_status": "repository_metadata_abstract_only",
+    "full_read_status": "Abstract/metadata and indexed extracts only; full text not retrieved",
+    "full_read": false,
+    "study_role": "context_access_limited",
+    "exact_locators": [
+      "Repository abstract/metadata only; pp.1897–1906 bibliographic span, not inspected page evidence"
+    ],
+    "methods": "Couples hydrodynamics and landscape evolution.",
+    "findings": "Abstract describes advantages relative to earlier steady-flow routing.",
+    "limitations": "Repository and ResearchGate downloads403; no hydraulic performance or limiter claims extracted as full-text evidence.",
+    "engineering_appraisal": {
+      "validation": "Not assessable from abstract.",
+      "conservation": "Not assessable from abstract.",
+      "convergence": "Not assessable from abstract.",
+      "data": "No full text retrieved.",
+      "reference": "Contextual coupling precedent only."
+    },
+    "review_date": "2026-11-19",
+    "domain": "hydraulics",
+    "read": false
+  },
+  {
+    "id": "GuoLeitao2025",
+    "title": "Designing pluvial flood-safe urban landscapes using differentiable surrogate flood models",
+    "authors": [
+      "Zifeng Guo",
+      "João P. Leitão"
+    ],
+    "year": 2025,
+    "doi": "10.2166/bgs.2025.042",
+    "url": "https://doi.org/10.2166/bgs.2025.042",
+    "publication_status": "Peer-reviewed journal article",
+    "fulltext_path": "/Users/mac/Desktop/FYP/FloodOpt/literature_review/sources/Guo-Leitao-2025-highlighted-drainage-future-work.txt",
+    "full_read": true,
+    "reading_status": "Full main text read; extracted text inspected, no independent numerical replication",
+    "exact_locators": [
+      "§2.1–2.3 pp126–127",
+      "§3.2–3.4 pp128–129",
+      "§5.1–5.4 pp131–134",
+      "§6 pp135–136"
+    ],
+    "findings": [
+      "U-Net differentiates hazard objective with respect to terrain/building raster inputs; CADDIES supplies training targets.",
+      "Validation evaluates modified designs with CADDIES, not only surrogate predictions (§3.4).",
+      "§6 explicitly excludes drainage-network construction and proposes drainage placement as future research."
+    ],
+    "limitations": [
+      "Iterative design degrades surrogate accuracy; augmentation reduces but does not eliminate distribution shift.",
+      "Urban patches exclude upstream catchment influence; building re-binarization changes predictions; engineering feasibility constraints deferred."
+    ],
+    "gradient_check": "No finite-difference/Taylor verification of terrain gradients reported in main text.",
+    "physical_conservation": "No continuity-constrained surrogate construction or water-balance audit reported.",
+    "appraisal": "Direct precedent for gradient-based flood-aware terrain design; not direct hydraulic differentiation and not tested drain-capacity allocation.",
+    "domain": "differentiable",
+    "read": true
+  },
+  {
+    "id": "Li2026Inunda",
+    "title": "Inunda: A GPU-Native, Differentiable Solver for High-Resolution Flood Inundation Modeling",
+    "authors": [
+      "Zhi Li"
+    ],
+    "year": 2026,
+    "doi": "10.48550/arxiv.2607.09614",
+    "url": "https://arxiv.org/abs/2607.09614",
+    "publication_status": "arXiv preprint; supplied July13 manuscript title differs from arXiv metadata including Agent-enabled",
+    "fulltext_path": "/Users/mac/Desktop/FYP/FloodOpt/literature_review/sources/Inuanda_2026_annotated.txt",
+    "full_read": true,
+    "reading_status": "Full main text read; extracted text inspected, no independent numerical replication",
+    "exact_locators": [
+      "§2.1–2.2 p3",
+      "§2.4 pp4–5",
+      "§2.5 p5",
+      "§3.1 pp5–9",
+      "§3.3 pp11–12",
+      "§4 p13"
+    ],
+    "findings": [
+      "PyTorch staggered local-inertial finite-volume-style flux/depth update.",
+      "§2.5 already describes differentiable capacity-limited inlet drainage, pipe reservoir and optional lagged outfall; inlet capacity can in principle be calibrated.",
+      "§2.5 also describes bidirectional SWMM surface exchange, but exchange is detached because SWMM is external.",
+      "§2.4 uses square-root floors, truncated BPTT with detached chunk state and checkpointing."
+    ],
+    "limitations": [
+      "Neglects advective momentum; critical-flow cap enforces Fr≤1.",
+      "Truncated BPTT loses cross-chunk sensitivity; SWMM detachment loses sewer feedback derivatives.",
+      "Comparison mixes stage NSE and discharge NSE and heterogeneous published/recomputed HWM products; not controlled solver ranking.",
+      "§4 synthetic free outfalls omit tailwater feedback."
+    ],
+    "gradient_check": "No finite-difference/Taylor gradient verification reported in supplied main text. Forward case performance does not establish gradient accuracy.",
+    "physical_conservation": "Shared face fluxes conserve intercell mass by construction (§2.2); infiltration/drain sinks claimed water/rate-limited. No independent coupled full-domain balance reproduced.",
+    "appraisal": "Decisive prior art against first differentiable local-inertial solver or first differentiable inlet sink; possible gap is validated constrained design application and complete-event gradient audit.",
+    "version": "arXiv v1 10 July2026; supplied manuscript dated13 July2026; version/title mismatch retained transparently",
+    "domain": "differentiable",
+    "read": true
+  },
+  {
+    "id": "SouharFaure2011",
+    "title": "Automatic differentiation strategy for the local sensitivity analysis of a one-dimensional hydraulic model",
+    "authors": [
+      "O. Souhar",
+      "J.-B. Faure"
+    ],
+    "year": 2011,
+    "doi": "10.1002/fld.2263",
+    "url": "https://onlinelibrary.wiley.com/doi/10.1002/fld.2263",
+    "publication_status": "Peer-reviewed journal article",
+    "fulltext_path": null,
+    "full_read": false,
+    "reading_status": "Abstract/metadata only; do not treat as full-text inclusion",
+    "exact_locators": [
+      "Publisher abstract; International Journal for Numerical Methods in Fluids66(2):253–268"
+    ],
+    "findings": [
+      "Publisher abstract reports Tapenade tangent-linear derivatives of Mage discharge/water level with respect to Strickler friction."
+    ],
+    "limitations": [
+      "Fulltext unavailable (publisher PDF403); detailed numerical and discontinuity treatment cannot be appraised."
+    ],
+    "gradient_check": "Abstract reports comparison with forward divided differences; no numerical error claimed here.",
+    "physical_conservation": "Not assessable from abstract.",
+    "appraisal": "Historical primary evidence that hydraulic AD predates modern tensor frameworks; limited to abstract-level contextual use.",
+    "access_failure": "PDF https://onlinelibrary.wiley.com/doi/pdf/10.1002/fld.2263 HTTP403",
+    "domain": "differentiable",
+    "read": false
+  },
+  {
+    "id": "Monnier2016",
+    "title": "Inverse algorithms for 2D shallow water equations in presence of wet dry fronts: Application to flood plain dynamics",
+    "authors": [
+      "J. Monnier",
+      "F. Couderc",
+      "D. Dartus",
+      "K. Larnier",
+      "R. Madec",
+      "J.-P. Vila"
+    ],
+    "year": 2016,
+    "doi": "10.1016/j.advwatres.2016.07.005",
+    "url": "https://doi.org/10.1016/j.advwatres.2016.07.005",
+    "publication_status": "Peer-reviewed journal article",
+    "fulltext_path": null,
+    "full_read": false,
+    "reading_status": "Abstract/metadata only; do not treat as full-text inclusion",
+    "exact_locators": [
+      "Publisher abstract; Advances in Water Resources97:11–24",
+      "Author bibliography links HAL hal-01344008"
+    ],
+    "findings": [
+      "Abstract explicitly combines positive/stable finite-volume wet-dry forward scheme and variational inverse algorithms, assessed on benchmarks and Lèze floodplain."
+    ],
+    "limitations": [
+      "HAL document access did not yield usable PDF during retrieval; fulltext not read."
+    ],
+    "gradient_check": "Not assessable from abstract.",
+    "physical_conservation": "Conservative scheme is a stated aim; precise tests not appraised.",
+    "appraisal": "Direct older precedent; detailed scheme claims independently supported via fully read Pujol2022 appendix, not attributed as full-read Monnier2016.",
+    "access_failure": "HAL retrieval stalled/protected; publisher abstract only",
+    "domain": "differentiable",
+    "read": false
+  },
+  {
+    "id": "Pujol2022",
+    "title": "Multi-dimensional hydrological–hydraulic model with variational data assimilation for river networks and floodplains",
+    "authors": [
+      "Léo Pujol",
+      "Pierre-André Garambois",
+      "Jérôme Monnier"
+    ],
+    "year": 2022,
+    "doi": "10.5194/gmd-15-6085-2022",
+    "url": "https://gmd.copernicus.org/articles/15/6085/2022/",
+    "publication_status": "Peer-reviewed journal article",
+    "fulltext_path": "/Users/mac/Desktop/FYP/FloodOpt/literature_review/sources/Pujol2022.txt",
+    "full_read": true,
+    "reading_status": "Full main text read; extracted text inspected, no independent numerical replication",
+    "exact_locators": [
+      "§2.2 pp6089–6090",
+      "§2.3–2.4 pp6090–6093",
+      "§3.1 p6094",
+      "§3.3.2 pp6103–6105",
+      "AppendixA pp6107–6109"
+    ],
+    "findings": [
+      "Whole GR4H+multi-D hydraulic chain differentiated with Tapenade adjoint.",
+      "Shared 2D SWE solver connects 1D-like reaches and2D zooms through conservative interface sums.",
+      "§3.1 explicitly says twin observations have no noise.",
+      "Adour test fits observed synthetic signatures despite imperfect recovery of individual upstream hydrographs."
+    ],
+    "limitations": [
+      "Noisy inverse realism not tested; some hydrological parameters narrowly bounded around known truth.",
+      "§3.2.1 second-order interface reconstruction causes small jumps; further implementation deferred.",
+      "Equifinality persists under tidal backwater even with good stage fit."
+    ],
+    "gradient_check": "§4 says adjoint validated; main article does not report an explicit numerical finite-difference/Taylor convergence table for gradients. Do not infer one from optimizer convergence.",
+    "physical_conservation": "AppendixA derives HLLC, well-balanced hydrostatic reconstruction and wet-dry limiter; §2.2.3 flux sums preserve multi-D interface transfer.",
+    "appraisal": "Strong peer-reviewed evidence against novelty framed as direct differentiable hydraulic-hydrological coupling; real geometry and synthetic inference must be separated.",
+    "domain": "differentiable",
+    "read": true
+  },
+  {
+    "id": "Pujol2024",
+    "title": "Adjoint-based sensitivity analysis and assimilation of multi-source data for the inference of spatio-temporal parameters in a 2D urban flood hydraulic model",
+    "authors": [
+      "Léo Pujol",
+      "P.-A. Garambois",
+      "C. Delenne",
+      "J.-L. Perrin"
+    ],
+    "year": 2024,
+    "doi": "10.1016/j.jhydrol.2024.131885",
+    "url": "https://www.documentation.ird.fr/hor/fdi:010091323",
+    "publication_status": "Peer-reviewed journal article",
+    "fulltext_path": null,
+    "full_read": false,
+    "reading_status": "Abstract/metadata only; do not treat as full-text inclusion",
+    "exact_locators": [
+      "IRD institutional abstract; Journal of Hydrology643:131885"
+    ],
+    "findings": [
+      "Institutional abstract reports differentiable2D urban hydraulic model, local gradients/DGSM, and simultaneous friction/inflow inference from limnigraphs and high-water marks."
+    ],
+    "limitations": [
+      "Publisher403 and HAL Anubis access denial; no fulltext methods/results appraisal."
+    ],
+    "gradient_check": "Not assessable from abstract.",
+    "physical_conservation": "Not assessable from abstract.",
+    "appraisal": "Urban adjoint calibration precedent; exclude quantitative synthesis until fulltext available.",
+    "access_failure": "ScienceDirect403; https://hal.science/hal-04643149v1 Anubis access denied",
+    "domain": "differentiable",
+    "read": false
+  },
+  {
+    "id": "LiuSong2025",
+    "title": "Scientific Machine Learning of Flow Resistance Using Universal Shallow Water Equations with Differentiable Programming",
+    "authors": [
+      "Xiaofeng Liu",
+      "Yalan Song"
+    ],
+    "year": 2025,
+    "doi": "10.1029/2025wr040265",
+    "url": "https://doi.org/10.1029/2025WR040265",
+    "publication_status": "Peer-reviewed Water Resources Research61(9); read earlier arXiv manuscript",
+    "fulltext_path": "/Users/mac/Desktop/FYP/FloodOpt/literature_review/sources/LiuSong2025.txt",
+    "full_read": true,
+    "reading_status": "Full main text read; extracted text inspected, no independent numerical replication",
+    "exact_locators": [
+      "§2.2–2.4 pp5–9 of read manuscript",
+      "§3.1 p10",
+      "§3.2–3.4 pp10–17",
+      "§4 pp17,20–21"
+    ],
+    "findings": [
+      "Direct Julia finite-volume SWE model; neural network replaces resistance closure rather than entire hydrodynamics.",
+      "§4 states experiments use forward-mode AD; reverse/adjoint backends available but tested only on small problems.",
+      "Five-zone inversion and learned known resistance laws use synthetic targets on real Savannah geometry."
+    ],
+    "limitations": [
+      "§3.1 adds resistance to regulate shock/differentiability.",
+      "§4 acknowledges synthetic empirical-law labels cannot discover omitted seasonal/sediment physics.",
+      "Explicit integration stiffness and high-dimensional forward-mode scaling constrain applications.",
+      "Read manuscript is preprint, not downloaded final publisher version."
+    ],
+    "gradient_check": "No explicit finite-difference gradient accuracy test found in read main manuscript.",
+    "physical_conservation": "Continuity and momentum retained in finite-volume backbone; learned closure does not replace balance equations. No explicit global water-balance error table found.",
+    "appraisal": "Separate hybrid closure model from trained full surrogate. Authors’ broad out-of-sample claim exceeds synthetic demonstration.",
+    "version": "arXiv2502.12396v1 submitted18Feb2025; final journal metadata verified independently",
+    "domain": "differentiable",
+    "read": true
+  },
+  {
+    "id": "Zhang2026",
+    "title": "Differentiable neural network-based models enable gradient-based optimization for model predictive control of urban drainage networks",
+    "authors": [
+      "Zhiyu Zhang",
+      "Wenchong Tian",
+      "Zhenliang Liao",
+      "Zhiguo Yuan"
+    ],
+    "year": 2026,
+    "doi": "10.1016/j.watres.2025.125188",
+    "url": "https://doi.org/10.1016/j.watres.2025.125188",
+    "publication_status": "Peer-reviewed Water Research291:125188; online17Dec2025",
+    "fulltext_path": null,
+    "full_read": false,
+    "reading_status": "Abstract/metadata only; do not treat as full-text inclusion",
+    "exact_locators": [
+      "Publisher abstract and article-preview Methods/Conclusions; CityU institutional metadata"
+    ],
+    "findings": [
+      "Differentiable NN internal models and L-BFGS-B support urban drainage MPC; comparison with genetic algorithm reported.",
+      "Underlying SWMM generates training data; differentiability belongs to learned internal model."
+    ],
+    "limitations": [
+      "Fulltext download unavailable; cannot independently audit training regime, exact timing comparison, conservation, or gradient verification."
+    ],
+    "gradient_check": "Not assessable from abstract/preview.",
+    "physical_conservation": "Do not infer conservation from spatio-temporal NN label.",
+    "appraisal": "Clear overlapping application class, but not direct differentiation through SWMM. Abstract speedup deliberately excluded from quantitative synthesis.",
+    "access_failure": "ScienceDirect open403; institutional repository gives metadata, no accessible PDF; GitHub tree checked but no paper identified",
+    "domain": "differentiable",
+    "read": false
+  },
+  {
+    "id": "CardosoBihlo2026",
+    "title": "A solver-in-the-loop framework for end-to-end differentiable coastal hydrodynamics",
+    "authors": [
+      "Elsa Cardoso-Bihlo",
+      "Alex Bihlo"
+    ],
+    "year": 2026,
+    "doi": "10.48550/arxiv.2604.07129",
+    "url": "https://arxiv.org/abs/2604.07129",
+    "publication_status": "arXiv preprint",
+    "fulltext_path": "/Users/mac/Desktop/FYP/FloodOpt/literature_review/sources/Aegir2026.pdf",
+    "full_read": false,
+    "reading_status": "Abstract/metadata only; do not treat as full-text inclusion",
+    "exact_locators": [
+      "arXiv abstract; v1 submitted8Apr2026"
+    ],
+    "findings": [
+      "AegirJAX differentiable nonhydrostatic shallow-water coastal solver with bathymetry/source inversion and breakwater topology optimization."
+    ],
+    "limitations": [
+      "PDF retrieved but not read completely within this subreview; coastal rather than urban drainage context."
+    ],
+    "gradient_check": "Not appraised.",
+    "physical_conservation": "Not appraised.",
+    "appraisal": "Candidate for follow-up, not full-read synthesis inclusion.",
+    "retrieval_reading_note": "PDF retrieved; abstract/metadata screened only",
+    "domain": "differentiable",
+    "read": false
+  },
+  {
+    "id": "Xu2026",
+    "title": "DiffSWE2d: a differentiable Shallow Water Equations solver for end-to-end flood and tsunami modelling",
+    "authors": [
+      "Zhonghou Xu"
+    ],
+    "year": 2026,
+    "doi": "10.48550/arxiv.2609.11426",
+    "url": "https://arxiv.org/abs/2609.11426",
+    "publication_status": "arXiv preprint",
+    "fulltext_path": "/Users/mac/Desktop/FYP/FloodOpt/literature_review/sources/DiffSWE2026.txt",
+    "full_read": true,
+    "reading_status": "Full main text read; extracted text inspected, no independent numerical replication",
+    "exact_locators": [
+      "§2.2–2.5 pp2–4",
+      "§3 pp5–6",
+      "§4 pp6–9",
+      "§5 pp9–10"
+    ],
+    "findings": [
+      "PyTorch full nonlinear SWE HLLC/MUSCL solver.",
+      "Continuous wetting film and native active-branch AD; CFL step detached (§2.5.4).",
+      "Boundary B-spline tsunami inversion demonstrates optimization and withheld-gauge evaluation."
+    ],
+    "limitations": [
+      "§5 explicitly lists nondifferentiable/detached wetdry, time-step, limiter, flux-region and clipping operations.",
+      "More gauges improve inversion; long unrolling memory expensive.",
+      "Forward experimental benchmarks do not constitute independent urban drainage validation."
+    ],
+    "gradient_check": "No explicit finite-difference/Taylor gradient check reported; inversion loss decrease is a functionality demonstration.",
+    "physical_conservation": "Conservative finite-volume formulation; introduced water film requires explicit accounting before claiming exact dry-domain balance.",
+    "appraisal": "Direct full SWE tensor differentiation already exists; transparent conditional-gradient limitations important for FloodOpt.",
+    "version": "v1 submitted10Sep2026 11:56:00UTC",
+    "domain": "differentiable",
+    "read": true
+  },
+  {
+    "id": "Liu2026Hydrograd",
+    "title": "Hydrograd v2.0: a differentiable two-dimensional shallow-water model on unstructured meshes with steady and unsteady adjoints for calibration and closure learning",
+    "authors": [
+      "Xiaofeng Liu"
+    ],
+    "year": 2026,
+    "doi": "10.48550/arxiv.2611.11540",
+    "url": "https://arxiv.org/abs/2611.11540",
+    "publication_status": "arXiv preprint",
+    "fulltext_path": "/Users/mac/Desktop/FYP/FloodOpt/literature_review/sources/Hydrograd2026.txt",
+    "full_read": true,
+    "reading_status": "Full main text read; extracted text inspected, no independent numerical replication",
+    "exact_locators": [
+      "§2.3–2.6 pp6–11",
+      "§3 pp12–13",
+      "§4.5–4.6 pp19–22; Table1 p22",
+      "§4.7 p23 Table2",
+      "§5.3 p25; AppendixA p27"
+    ],
+    "findings": [
+      "JAX finite-volume fullSWE, unstructured meshes, wetdry, local NN closures.",
+      "Steady IFT gradient; explicit checkpointed reverseAD; implicit per-step adjoint.",
+      "Table1 checks gradients against central finite differences.",
+      "Explicit CFL step frozen in derivative; implicit gradient fixed timesteps; wetdry/max branches piecewise smooth."
+    ],
+    "limitations": [
+      "§5.3 reports Newton failures during wetting for some hydrographs; nonconvexity and sparse observation ill-conditioning persist.",
+      "CPU sparse factorization bottleneck; largest steady IFT case exceeds GPU memory.",
+      "Preprint evidence not peer-reviewed as of cutoff."
+    ],
+    "gradient_check": "Table1 steady zonal roughness ≤3.4e-8 relative difference; explicit flood2.7e-6 to2.2e-3; implicit post-peak1e-9–1e-7 but up to0.11 during wetting. Authors attribute wetting discrepancy to nonsmooth finite-difference quotient; independent replication needed.",
+    "physical_conservation": "§3.1 dry/wet dam-break tests report relative volume change<1e-14 and emergent-island lake-at-rest test.",
+    "appraisal": "Strongest gradient-verification comparator located; use latest eligible preprint separately from journal evidence.",
+    "version": "arXiv v1 submitted8Nov2026 18:28:26UTC, verified submission history; before19Nov cutoff",
+    "domain": "differentiable",
+    "read": true
+  },
+  {
+    "id": "pathirana2011",
+    "title": "A simple 2-D inundation model for incorporating flood damage in urban drainage planning",
+    "authors": [
+      "A. Pathirana",
+      "S. Tsegaye",
+      "B. Gersonius",
+      "K. Vairavamoorthy"
+    ],
+    "year": 2011,
+    "doi": "10.5194/hess-15-2747-2011",
+    "doi_url": "https://doi.org/10.5194/hess-15-2747-2011",
+    "study_type": "primary numerical case study",
+    "fulltext_status": "retrieved",
+    "read_status": "full text retrieved; methods, results, discussion and limitations examined in extracted text",
+    "source_file": "/Users/mac/Desktop/FYP/FloodOpt/literature_review/sources/drainage/pathirana2011.pdf",
+    "text_file": "/Users/mac/Desktop/FYP/FloodOpt/literature_review/sources/drainage/pathirana2011.txt",
+    "sha256": "efb15af532be45774a75358c773040bcbe4002552882c49e8b93e37e93080229",
+    "method": "Simplified shallow water inundation model coupled to EPA SWMM5; idealized tests and Brazil demonstration; flood damage calculation",
+    "evidence_locators": [
+      "Sect. 2.1 model formulation, PDF p.2",
+      "Sect. 3 and 3.1 model coupling",
+      "Abstract and case study section"
+    ],
+    "findings": "Demonstrates fast sewer-overflow-to-surface inundation and spatial damage assessment. Coupling is unidirectional mass transfer.",
+    "limitations": "Neglects convective acceleration and return flow; simplified demonstration does not establish universal hydraulic accuracy.",
+    "critical_appraisal": "Useful foundational process comparator; do not describe as bidirectional coupling or a modern differentiable optimizer.",
+    "domain": "drainage",
+    "read": true
+  },
+  {
+    "id": "barreiro2023",
+    "title": "Development of a 1D/2D Urban Flood Model Using the Open-Source Models SWMM and MOHID Land",
+    "authors": [
+      "João Barreiro",
+      "Flávio Santos",
+      "Filipa Ferreira",
+      "Ramiro Neves",
+      "José S. Matos"
+    ],
+    "year": 2023,
+    "doi": "10.3390/su15010707",
+    "doi_url": "https://doi.org/10.3390/su15010707",
+    "study_type": "primary numerical case study",
+    "fulltext_status": "retrieved",
+    "read_status": "full text retrieved; methods, results, discussion and limitations examined in extracted text",
+    "source_file": "/Users/mac/Desktop/FYP/FloodOpt/literature_review/sources/drainage/barreiro2023.pdf",
+    "text_file": "/Users/mac/Desktop/FYP/FloodOpt/literature_review/sources/drainage/barreiro2023.txt",
+    "sha256": "94ffe4766ea3323daaca88673c013c95cc699447db82947a9504483e41a1ee1c",
+    "method": "Sequential offline SWMM/MOHID Land coupling through timeseries with stormwater inlet interception and manhole surcharge; synthetic street and Albufeira tests",
+    "evidence_locators": [
+      "Sect. 2.2.1-2.2.3",
+      "Sect. 4 conclusions, PDF pp.14-15",
+      "Albufeira results, PDF p.14"
+    ],
+    "findings": "Represents surface-to-sewer inlet capture and sewer-to-surface overflow; convergence iteration proposed. Albufeira surface flooding occurred without manhole overflow.",
+    "limitations": "Authors explicitly lacked monitoring data for calibration/validation; design storms rather than event reconstruction. Iterative costs rise with overflow.",
+    "critical_appraisal": "Strong methodological account; qualitative consistency with flood history is weaker than event-based validation. Published online 30 Dec 2022, issue year 2023.",
+    "domain": "drainage",
+    "read": true
+  },
+  {
+    "id": "martinez2021",
+    "title": "Multi-Objective Model-Based Assessment of Green-Grey Infrastructures for Urban Flood Mitigation",
+    "authors": [
+      "Carlos Martínez",
+      "Zoran Vojinovic",
+      "Arlex Sanchez"
+    ],
+    "year": 2021,
+    "doi": "10.3390/hydrology8030110",
+    "doi_url": "https://doi.org/10.3390/hydrology8030110",
+    "study_type": "primary numerical case study",
+    "fulltext_status": "retrieved",
+    "read_status": "full text retrieved; methods, results, discussion and limitations examined in extracted text",
+    "source_file": "/Users/mac/Desktop/FYP/FloodOpt/literature_review/sources/drainage/martinez2021.pdf",
+    "text_file": "/Users/mac/Desktop/FYP/FloodOpt/literature_review/sources/drainage/martinez2021.txt",
+    "sha256": "8dd0addc1a74a43de5704a19088388ceba3c61fd3f78eea473a9ccb871321d2d",
+    "method": "Three-stage optimization/assessment: NSGA-II SWMM GI allocation; pipe/storage sizing using 1D/2D; combined evaluation with rainfall/runoff/infiltration in Surf-2D, Dhaka",
+    "evidence_locators": [
+      "Sect. 3.1, PDF pp.4-5",
+      "Sect. 3.3, Eq.(13), PDF p.7",
+      "Sect. 5-6, PDF pp.13-14"
+    ],
+    "findings": "Surface hydrology representation changes flood damage and storage usefulness; some initially selected tanks remain unfilled after combined GI assessment. Eq.(13) limits infiltration by available surface depth.",
+    "limitations": "Single frequent two-year rainfall example; sequential combination does not prove joint global optimum. Damage-function and soil parameter dependence.",
+    "critical_appraisal": "Directly relevant hydraulic/cost baseline. Explicit availability clipping demonstrates physical water limitation is established numerical practice.",
+    "domain": "drainage",
+    "read": true
+  },
+  {
+    "id": "sun2022",
+    "title": "The Multi-Objective Optimization of Low-Impact Development Facilities in Shallow Mountainous Areas Using Genetic Algorithms",
+    "authors": [
+      "Huiyi Sun",
+      "Yuxiang Dong",
+      "Yue Lai",
+      "Xuanyin Li",
+      "Xiaoyu Ge",
+      "Chensong Lin"
+    ],
+    "year": 2022,
+    "doi": "10.3390/w14192986",
+    "doi_url": "https://doi.org/10.3390/w14192986",
+    "study_type": "primary numerical case study",
+    "fulltext_status": "retrieved",
+    "read_status": "full text retrieved; methods, results, discussion and limitations examined in extracted text",
+    "source_file": "/Users/mac/Desktop/FYP/FloodOpt/literature_review/sources/drainage/sun2022.pdf",
+    "text_file": "/Users/mac/Desktop/FYP/FloodOpt/literature_review/sources/drainage/sun2022.txt",
+    "sha256": "5096d16cae5fc4a9deb9eb1277ed29834f83676f7cd5448d62db8aa935d147a8",
+    "method": "SWMM/NSGA-II optimizes LID layout for peak runoff, construction cost and area; area/storage constraints; TOPSIS selection",
+    "evidence_locators": [
+      "Sect. 2.4 calibration, PDF p.6",
+      "Sect. 2.5-2.6",
+      "Sect. 3.1 and Fig.7, PDF p.12",
+      "Sect.4, PDF pp.16-17"
+    ],
+    "findings": "20,000 SWMM calls yield 100 nondominated solutions; preference weights influence selected design.",
+    "limitations": "Water-quality objectives omitted; calibration check describes one event (12 July 2021), not broad independent storm validation. Published costs show scale inconsistencies across prose/table, so avoid transplanting absolute costs.",
+    "critical_appraisal": "Useful example of spatial feasibility and explicit simulation budget; very high peak reductions are site/event-specific.",
+    "domain": "drainage",
+    "read": true
+  },
+  {
+    "id": "cui2025",
+    "title": "Multi-Objective Optimal Planning and Deciding of Low Impact Development for an Intending Urban Area",
+    "authors": [
+      "Tingting Cui",
+      "Qitao Gao",
+      "Yuqiao Long"
+    ],
+    "year": 2025,
+    "doi": "10.3390/w17020154",
+    "doi_url": "https://doi.org/10.3390/w17020154",
+    "study_type": "primary numerical case study",
+    "fulltext_status": "retrieved",
+    "read_status": "full text retrieved; methods, results, discussion and limitations examined in extracted text",
+    "source_file": "/Users/mac/Desktop/FYP/FloodOpt/literature_review/sources/drainage/cui2025.pdf",
+    "text_file": "/Users/mac/Desktop/FYP/FloodOpt/literature_review/sources/drainage/cui2025.txt",
+    "sha256": "e2b2641eb15350be62e279f586694bb6253b32b72955a6f63cf43747069e50f9",
+    "method": "SWMM-NSGA-II runoff/COD/cost planning in 175 subcatchments; structural decision approach; 40 return-period/duration combinations",
+    "evidence_locators": [
+      "Sect.3.1.1, PDF pp.4-5",
+      "Sect.3.1.2, PDF p.5",
+      "Sect.4.2-4.3, PDF pp.12-14",
+      "Sect.5, PDF pp.16-17"
+    ],
+    "findings": "Rainfall duration/return period alters cost-effectiveness fronts; LID more effective for frequent lighter storms. Population/generation size trades compute against front approximation.",
+    "limitations": "No future-site monitoring data; parameters checked against empirical runoff coefficients, not observed hydrographs; COD concentration uncalibrated. Sensitivity/uncertainty deferred.",
+    "critical_appraisal": "Strong procedural planning illustration, limited predictive confidence. Preference weights are decisions rather than objective proof of the best design.",
+    "domain": "drainage",
+    "read": true
+  },
+  {
+    "id": "dong2021",
+    "title": "Optimizing Green-Gray Infrastructure for Non-Point Source Pollution Control under Future Uncertainties",
+    "authors": [
+      "Xinyu Dong",
+      "Peng Yuan",
+      "Yonghui Song",
+      "Wenxuan Yi"
+    ],
+    "year": 2021,
+    "doi": "10.3390/ijerph18147586",
+    "doi_url": "https://doi.org/10.3390/ijerph18147586",
+    "study_type": "primary numerical case study",
+    "fulltext_status": "retrieved",
+    "read_status": "full text retrieved; methods, results, discussion and limitations examined in extracted text",
+    "source_file": "/Users/mac/Desktop/FYP/FloodOpt/literature_review/sources/drainage/dong2021.pdf",
+    "text_file": "/Users/mac/Desktop/FYP/FloodOpt/literature_review/sources/drainage/dong2021.txt",
+    "sha256": "21823fc93ce32a10742b1f5e47924cfe98a5e1bd48f9b833821afba85a1973e8",
+    "method": "SWMM dynamic-wave/NSGA-II GI area and storage-size planning, Nanchang; lifecycle costs/TSS; urbanization and climate scenarios",
+    "evidence_locators": [
+      "Sect.2.3.2 Eqs.(3)-(5), PDF pp.5-6",
+      "Sect.2.5 optimization",
+      "Sect.3.1, PDF pp.8-9",
+      "Sect.3.2-3.3 and Sect.4"
+    ],
+    "findings": "Runoff and TSS NSE calibration 0.89/0.82, validation 0.69/0.65. Cost-effectiveness/green-grey composition change with co-benefit coefficient and future scenarios; marginal benefits flatten.",
+    "limitations": "Co-benefits represented by simplified alpha coefficient; storage locations fixed. Scenario analysis does not constitute probability-based robustness or calibrated climate forecast.",
+    "critical_appraisal": "Valuable for explicit lifecycle costing and transparent sensitivity; outcome is pollution control, not automatically spatial flood damage.",
+    "domain": "drainage",
+    "read": true
+  },
+  {
+    "id": "oraei2012",
+    "title": "Multi-objective optimization for combined quality–quantity urban runoff control",
+    "authors": [
+      "S. Oraei Zare",
+      "B. Saghafian",
+      "A. Shamsai"
+    ],
+    "year": 2012,
+    "doi": "10.5194/hess-16-4531-2012",
+    "doi_url": "https://doi.org/10.5194/hess-16-4531-2012",
+    "study_type": "primary numerical case study",
+    "fulltext_status": "retrieved",
+    "read_status": "full text retrieved; methods, results, discussion and limitations examined in extracted text",
+    "source_file": "/Users/mac/Desktop/FYP/FloodOpt/literature_review/sources/drainage/oraei2012.pdf",
+    "text_file": "/Users/mac/Desktop/FYP/FloodOpt/literature_review/sources/drainage/oraei2012.txt",
+    "sha256": "d135f51ba4aa4b7d1008c7de83c2ec49bca6bae523c91e4653b1c6290c3bf20c",
+    "method": "SWMM SCS-CN/kinematic-wave with NSGA-II; 192 BMP and land-use variables across 32 Tehran subbasins; k-means scenarios",
+    "evidence_locators": [
+      "Sect.3.4.1-3.4.2 Eqs.(3)-(15), PDF p.5",
+      "Sect.4 results",
+      "Sect.5 summary and conclusions"
+    ],
+    "findings": "Combines implementation/maintenance/land-development and damage costs, pollutant constraints and runoff volume; clusters 200 Pareto points to ten groups.",
+    "limitations": "Kinematic-wave routing cannot support detailed backwater/surcharge claims; local costs/design guidance limit transferability. No empirical calibration evidence found in examined full text.",
+    "critical_appraisal": "Shows combined quality-quantity-cost planning long predates current ML optimization. Do not equate heuristic nondominance with certified global optimality.",
+    "domain": "drainage",
+    "read": true
+  },
+  {
+    "id": "park2026",
+    "title": "Benchmarking Multi-Objective Optimizers for Climate-Stressed Urban Drainage Network Retrofit Planning: A Simulation-Budget Comparison",
+    "authors": [
+      "Samuel Park",
+      "Jaekyoung Kim"
+    ],
+    "year": 2026,
+    "doi": "10.3390/w18222859",
+    "doi_url": "https://doi.org/10.3390/w18222859",
+    "study_type": "primary numerical case study",
+    "fulltext_status": "retrieved",
+    "read_status": "full text retrieved; methods, results, discussion and limitations examined in extracted text",
+    "source_file": "/Users/mac/Desktop/FYP/FloodOpt/literature_review/sources/drainage/park2026.pdf",
+    "text_file": "/Users/mac/Desktop/FYP/FloodOpt/literature_review/sources/drainage/park2026.txt",
+    "sha256": "705ff9fdeae97626e27517860a4babbfa360b8e6de081b6c400eda86fe062976",
+    "method": "11 optimizers/baselines, 2000 SWMM simulations per run, five seeds, screened relief-pipe candidates, Banpo Seoul; three objectives; rainfall stress tests",
+    "evidence_locators": [
+      "Sect.2.1 calibration, PDF p.3",
+      "Sect.2.3 and 2.5, PDF pp.4-6",
+      "Sect.4.6, PDF p.19",
+      "Sect.5, PDF pp.19-20"
+    ],
+    "findings": "Leading dominance-based algorithms similar; population choice changes NSGA-II more than differences among leaders. Node-level residual flooding reveals redistribution despite aggregate gains.",
+    "limitations": "One 1D network, candidate screening, one optimization storm and shared untuned configuration; no surface-flow return coupling. Reference front is pooled approximation.",
+    "critical_appraisal": "Especially useful fair-budget baseline; published 16 Nov 2026 and eligible only for review cutoffs on/after that date. Rankings explicitly conditional.",
+    "domain": "drainage",
+    "read": true
+  },
+  {
+    "id": "ibebuchi2026",
+    "title": "Equity-aware multi-objective optimization of nature-based solutions for flood susceptibility reduction",
+    "authors": [
+      "Chibuike Chiedozie Ibebuchi",
+      "Itohan-Osa Abu"
+    ],
+    "year": 2026,
+    "doi": "10.1007/s10669-026-10153-3",
+    "doi_url": "https://doi.org/10.1007/s10669-026-10153-3",
+    "study_type": "primary numerical case study",
+    "fulltext_status": "retrieved",
+    "read_status": "full text retrieved; methods, results, discussion and limitations examined in extracted text",
+    "source_file": "/Users/mac/Desktop/FYP/FloodOpt/literature_review/sources/drainage/ibebuchi2026.html",
+    "text_file": "/Users/mac/Desktop/FYP/FloodOpt/literature_review/sources/drainage/ibebuchi2026.txt",
+    "sha256": "39e482c92ab34043b1397f1c9dc0661887c3d921caf00b31c317e139caadeb04",
+    "method": "Maryland CBG-scale tree/wetland allocation; exact, greedy, random and PPO benchmarks; budget/suitability/capacity constraints; aggregate and vulnerability-weighted benefit",
+    "evidence_locators": [
+      "Sect.2.4-2.7, especially Eqs.(5)-(7)",
+      "Sect.3.2, Table 3",
+      "Sect.4.4 limitations",
+      "Sect.5 conclusion"
+    ],
+    "findings": "Moderate vulnerability weighting redirects modeled benefits at small aggregate susceptibility loss. Greedy approximates exact solutions while PPO remains suboptimal.",
+    "limitations": "Susceptibility outcomes, not hydraulic inundation/observed losses. Baseline balanced accuracy 0.65; effectiveness/curvature/cost/land fractions are scenario assumptions and uncertainty not propagated probabilistically.",
+    "critical_appraisal": "Important equity formulation with explicit limits. Online 11 Nov 2026; issue 2027. Not evidence that a specific physical flood intervention produces the modeled percentages.",
+    "domain": "drainage",
+    "read": true
+  },
+  {
+    "id": "rtc_dynamic2026",
+    "title": "Model Predictive Control for Multi-Objective Optimization of Separate Sewer Networks Based on Dynamic Weights",
+    "authors": [
+      "Chonghua Xue",
+      "Yaxin Ren",
+      "Xu Tan",
+      "Feng Xiong",
+      "Manman Liang",
+      "Shengkai Wang",
+      "Yimeng Zhao",
+      "Fengchang Zhao",
+      "Junqi Li"
+    ],
+    "year": 2026,
+    "doi": "10.3390/app16115177",
+    "doi_url": "https://doi.org/10.3390/app16115177",
+    "study_type": "primary numerical case study",
+    "fulltext_status": "retrieved",
+    "read_status": "full text retrieved; methods, results, discussion and limitations examined in extracted text",
+    "source_file": "/Users/mac/Desktop/FYP/FloodOpt/literature_review/sources/drainage/rtc_dynamic2026.pdf",
+    "text_file": "/Users/mac/Desktop/FYP/FloodOpt/literature_review/sources/drainage/rtc_dynamic2026.txt",
+    "sha256": "2a9e01d5939df82d34e0aea2cc65e07f40118f245fe6d2fe6b25484be358488a",
+    "method": "SWMM/NSGA-II rolling MPC; binary pump schedules, dynamic weights among overflow, energy, methane-emission potential; Changzhou separate sewers, RDII",
+    "evidence_locators": [
+      "Sect.2.1.3, PDF pp.5-6",
+      "Sect.2.2.2-2.2.3, PDF pp.6-8",
+      "Sect.3.1, PDF pp.10-11",
+      "Sect.4.4 and Sect.5, PDF pp.20-23"
+    ],
+    "findings": "Dynamic objective priorities improve simulated multiobjective performance against rule-based and static-weight MPC. Hydraulic validation NSE 0.62/0.59.",
+    "limitations": "Estimated steady control solve 470 s and initial 1560 s exceed 300 s interval, so strict realtime execution unproven. Methane is modeled potential. Text has F2/F4 monitoring-label inconsistency; later clarification identifies F4 as monitoring metric.",
+    "critical_appraisal": "Strong cautionary compute example: operational usefulness requires deadlines as well as hydraulic gains; simulated control is not demonstrated field deployment.",
+    "domain": "drainage",
+    "read": true
+  },
+  {
+    "id": "OA0701",
+    "title": "GPU Accelerated Discontinuous Galerkin Methods for Shallow Water Equations",
+    "authors": [
+      "Rajesh Gandham",
+      "David Guillermo Zapata-Medina",
+      "Tim Warburton"
+    ],
+    "year": 2015,
+    "doi": "10.4208/cicp.070114.271114a",
+    "url": "https://doi.org/10.4208/cicp.070114.271114a",
+    "domain": "gpu",
+    "full_read": true,
+    "read": true,
+    "fulltext_path": "/Users/mac/Desktop/FYP/FloodOpt/literature_review/sources/gpu/OA0701.txt",
+    "reading_status": "Selected fulltext methods/results/conclusion inspected; no independent numerical reproduction; targeted critical assessment",
+    "findings": "Full SWE DG with multirate stepping and a wet/dry positivity limiter; OCCA kernels compared across accelerator backends.",
+    "limitations": "Numerical verification and kernel throughput answer different questions. Idealised verification and hardware experiments do not establish observed urban flood accuracy.",
+    "exact_locators": [
+      "§§2–6 and §8; PDF pp2–16,21–24"
+    ],
+    "appraisal": "Numerical verification and kernel throughput answer different questions. Idealised verification and hardware experiments do not establish observed urban flood accuracy.",
+    "publication_status": "article"
+  },
+  {
+    "id": "OA0717",
+    "title": "A GPU Implementation for Two-Dimensional Shallow Water Modeling",
+    "authors": [
+      "Kerry A. Seitz",
+      "Kennedy, Alex",
+      "Owen Ransom",
+      "Bassam A. Younis",
+      "John D. Owens"
+    ],
+    "year": 2013,
+    "doi": "10.48550/arxiv.1309.1230",
+    "url": "https://doi.org/10.48550/arxiv.1309.1230",
+    "domain": "gpu",
+    "full_read": true,
+    "read": true,
+    "fulltext_path": "/Users/mac/Desktop/FYP/FloodOpt/literature_review/sources/gpu/OA0717.txt",
+    "reading_status": "Selected fulltext methods/results/conclusion inspected; no independent numerical reproduction; targeted critical assessment",
+    "findings": "GPU port of a two-dimensional finite-difference water model; shared-memory variants timed.",
+    "limitations": "§6.2 explicitly cannot handle dry cells. Table1 flags NaNs in an inlet-flood CPU comparison. Headline speedups therefore cannot certify usable wetting/drying flood simulation.",
+    "exact_locators": [
+      "Table1 PDFp7; §6.2 PDFp9"
+    ],
+    "appraisal": "§6.2 explicitly cannot handle dry cells. Table1 flags NaNs in an inlet-flood CPU comparison. Headline speedups therefore cannot certify usable wetting/drying flood simulation.",
+    "publication_status": "preprint"
+  },
+  {
+    "id": "OA0733",
+    "title": "A GPU-enabled finite volume solver for large shallow water simulations",
+    "authors": [
+      "Fabrice Zaoui"
+    ],
+    "year": 2018,
+    "doi": "10.48550/arxiv.1807.00672",
+    "url": "https://doi.org/10.48550/arxiv.1807.00672",
+    "domain": "gpu",
+    "full_read": true,
+    "read": true,
+    "fulltext_path": "/Users/mac/Desktop/FYP/FloodOpt/literature_review/sources/gpu/OA0733.txt",
+    "reading_status": "Selected fulltext methods/results/conclusion inspected; no independent numerical reproduction; targeted critical assessment",
+    "findings": "Unstructured HLLC finite-volume GPU solver compared with serial CPU over different grid sizes and GPU devices.",
+    "limitations": "Unpublished research manuscript; sensitivity of speedup to GPU, grid size and simulation duration. CPU/GPU numerical agreement is not observational validation.",
+    "exact_locators": [
+      "§§2–5; PDFpp2–8"
+    ],
+    "appraisal": "Unpublished research manuscript; sensitivity of speedup to GPU, grid size and simulation duration. CPU/GPU numerical agreement is not observational validation.",
+    "publication_status": "preprint"
+  },
+  {
+    "id": "OA0737",
+    "title": "GPU Acceleration of the Discontinuous Galerkin Shallow Water Equation Model with OpenACC",
+    "authors": [
+      "Chayanon Wichitrnithed",
+      "Eirik Valseth",
+      "Ethan J. Kubatko",
+      "Shintaro Bunya",
+      "Clint Dawson"
+    ],
+    "year": 2026,
+    "doi": "10.1061/jwped5.wweng-2426",
+    "url": "https://doi.org/10.1061/jwped5.wweng-2426",
+    "domain": "gpu",
+    "full_read": true,
+    "read": true,
+    "fulltext_path": "/Users/mac/Desktop/FYP/FloodOpt/literature_review/sources/gpu/OA0737.txt",
+    "reading_status": "Selected fulltext methods/results/conclusion inspected; no independent numerical reproduction; targeted critical assessment",
+    "findings": "OpenACC Fortran port of DG-SWEM using unified memory, with Hurricane Harvey computational tests.",
+    "limitations": "Portability and integration-kernel performance are supported for tested hardware; no gradient or drainage-design evidence. Multi-node overlap/communication optimization remains future work.",
+    "exact_locators": [
+      "Governing formulation and algorithms; performance sections; Conclusion PDFp23"
+    ],
+    "appraisal": "Portability and integration-kernel performance are supported for tested hardware; no gradient or drainage-design evidence. Multi-node overlap/communication optimization remains future work.",
+    "publication_status": "article"
+  },
+  {
+    "id": "OA0748",
+    "title": "GPU driven finite difference WENO scheme for real time solution of the shallow water equations",
+    "authors": [
+      "P. Parna",
+      "Karen A. Meyer",
+      "Ruth E. Falconer"
+    ],
+    "year": 2017,
+    "doi": "10.1016/j.compfluid.2017.11.012",
+    "url": "https://doi.org/10.1016/j.compfluid.2017.11.012",
+    "domain": "gpu",
+    "full_read": true,
+    "read": true,
+    "fulltext_path": "/Users/mac/Desktop/FYP/FloodOpt/literature_review/sources/gpu/OA0748.txt",
+    "reading_status": "Selected fulltext methods/results/conclusion inspected; no independent numerical reproduction; targeted critical assessment",
+    "findings": "Picard-integral finite-difference WENO GPU formulation with positivity preservation and moving shorelines.",
+    "limitations": "Conclusion identifies friction modelling and improved well-balanced wet/dry treatment as future work. Precision and speed conclusions are case/hardware specific.",
+    "exact_locators": [
+      "§2 Numerical Method; §5 Conclusions PDFpp39–40"
+    ],
+    "appraisal": "Conclusion identifies friction modelling and improved well-balanced wet/dry treatment as future work. Precision and speed conclusions are case/hardware specific.",
+    "publication_status": "article"
+  },
+  {
+    "id": "OA0752",
+    "title": "An entropy stable discontinuous Galerkin method for the shallow water equations on curvilinear meshes with wet/dry fronts accelerated by GPUs",
+    "authors": [
+      "Niklas Wintermeyer",
+      "Andrew R. Winters",
+      "Gregor J. Gassner",
+      "Tim Warburton"
+    ],
+    "year": 2018,
+    "doi": "10.1016/j.jcp.2018.08.038",
+    "url": "https://doi.org/10.1016/j.jcp.2018.08.038",
+    "domain": "gpu",
+    "full_read": true,
+    "read": true,
+    "fulltext_path": "/Users/mac/Desktop/FYP/FloodOpt/literature_review/sources/gpu/OA0752.txt",
+    "reading_status": "Selected fulltext methods/results/conclusion inspected; no independent numerical reproduction; targeted critical assessment",
+    "findings": "Entropy-stable DG scheme with shock capturing and positivity-preserving water-height limiter; GPU implementation.",
+    "limitations": "Positivity guarantee is conditional on nonnegative element mean; verified numerical properties do not establish realistic drainage-design accuracy.",
+    "exact_locators": [
+      "Numerical formulation and §7; PDFpp3–17,38"
+    ],
+    "appraisal": "Positivity guarantee is conditional on nonnegative element mean; verified numerical properties do not establish realistic drainage-design accuracy.",
+    "publication_status": "article"
+  },
+  {
+    "id": "OA0755",
+    "title": "Towards Portability at Scale: A Cross-Architecture Performance Evaluation of a GPU-enabled Shallow Water Solver",
+    "authors": [
+      "Johansell Villalobos",
+      "Daniel Caviedes‐Voullième",
+      "Silvio Rizzi",
+      "Esteban Meneses"
+    ],
+    "year": 2025,
+    "doi": "10.1109/sbac-pad66369.2025.00025",
+    "url": "https://doi.org/10.1109/sbac-pad66369.2025.00025",
+    "domain": "gpu",
+    "full_read": true,
+    "read": true,
+    "fulltext_path": "/Users/mac/Desktop/FYP/FloodOpt/literature_review/sources/gpu/OA0755.txt",
+    "reading_status": "Selected fulltext methods/results/conclusion inspected; no independent numerical reproduction; targeted critical assessment",
+    "findings": "SERGHEI-SWE performance-portability study across GPU architectures and HPC systems.",
+    "limitations": "Strong/weak scaling and memory-bound kernel behaviour support an execution study. Scaling efficiency and portability efficiency are different metrics; hardware results are not transferable speed guarantees.",
+    "exact_locators": [
+      "Performance sections and V Final Remarks; PDFpp5–10"
+    ],
+    "appraisal": "Strong/weak scaling and memory-bound kernel behaviour support an execution study. Scaling efficiency and portability efficiency are different metrics; hardware results are not transferable speed guarantees.",
+    "publication_status": "conference-paper"
+  },
+  {
+    "id": "OA0760",
+    "title": "High-order entropy stable discontinuous Galerkin methods for the shallow water equations: Curved triangular meshes and GPU acceleration",
+    "authors": [
+      "Xinhui Wu",
+      "Ethan J. Kubatko",
+      "Jesse Chan"
+    ],
+    "year": 2020,
+    "doi": "10.1016/j.camwa.2020.11.006",
+    "url": "https://doi.org/10.1016/j.camwa.2020.11.006",
+    "domain": "gpu",
+    "full_read": true,
+    "read": true,
+    "fulltext_path": "/Users/mac/Desktop/FYP/FloodOpt/literature_review/sources/gpu/OA0760.txt",
+    "reading_status": "Selected fulltext methods/results/conclusion inspected; no independent numerical reproduction; targeted critical assessment",
+    "findings": "High-order entropy-stable DG on curved triangular meshes; verification of well balancing and GPU/CPU computational cost.",
+    "limitations": "Theoretical and numerical properties are demonstrated for stated bathymetry and quadrature. Does not by itself validate dry-front drainage optimization.",
+    "exact_locators": [
+      "Governing equations and methods; §§5–6; PDFpp2–15,29"
+    ],
+    "appraisal": "Theoretical and numerical properties are demonstrated for stated bathymetry and quadrature. Does not by itself validate dry-front drainage optimization.",
+    "publication_status": "article"
+  },
+  {
+    "id": "OA0768",
+    "title": "Discharge hydrograph estimation at upstream-ungauged sections by coupling a Bayesian methodology and a 2-D GPU shallow water model",
+    "authors": [
+      "Alessia Ferrari",
+      "Marco D’Oria",
+      "Renato Vacondio",
+      "Alessandro Dal Palù",
+      "Paolo Mignosa",
+      "Maria Giovanna Tanda"
+    ],
+    "year": 2018,
+    "doi": "10.5194/hess-22-5299-2018",
+    "url": "https://doi.org/10.5194/hess-22-5299-2018",
+    "domain": "gpu",
+    "full_read": true,
+    "read": true,
+    "fulltext_path": "/Users/mac/Desktop/FYP/FloodOpt/literature_review/sources/gpu/OA0768.txt",
+    "reading_status": "Selected fulltext methods/results/conclusion inspected; no independent numerical reproduction; targeted critical assessment",
+    "findings": "Bayesian inverse inflow estimation using a GPU SWE forward model and parallel Jacobian calculations; synthetic and historical river cases.",
+    "limitations": "An inverse optimisation precedent without differentiation through an entire neural framework. Synthetic corrupted observations and historical reconstruction should be kept distinct.",
+    "exact_locators": [
+      "§§2–5 and §6; PDFpp4–17"
+    ],
+    "appraisal": "An inverse optimisation precedent without differentiation through an entire neural framework. Synthetic corrupted observations and historical reconstruction should be kept distinct.",
+    "publication_status": "article"
+  },
+  {
+    "id": "OA0770",
+    "title": "GPU-parallelisation of Haar wavelet-based grid resolution adaptation for fast finite volume modelling: application to shallow water flows",
+    "authors": [
+      "Alovya Ahmed Chowdhury",
+      "Georges Kesserwani",
+      "Charles Rougé",
+      "Paul Richmond"
+    ],
+    "year": 2023,
+    "doi": "10.2166/hydro.2023.154",
+    "url": "https://doi.org/10.2166/hydro.2023.154",
+    "domain": "gpu",
+    "full_read": true,
+    "read": true,
+    "fulltext_path": "/Users/mac/Desktop/FYP/FloodOpt/literature_review/sources/gpu/OA0770.txt",
+    "reading_status": "Selected fulltext methods/results/conclusion inspected; no independent numerical reproduction; targeted critical assessment",
+    "findings": "Wavelet-adaptive FV1 grid algorithm parallelised using Z-order layout and parallel tree traversal; benchmark/laboratory comparisons.",
+    "limitations": "Grid adaptation has its own cost and error threshold. Speed comparisons against uniform FV1 and sequential adaptive code have different meanings.",
+    "exact_locators": [
+      "§§2–3; §4 Conclusion PDFpp37–39; Figs15–18"
+    ],
+    "appraisal": "Grid adaptation has its own cost and error threshold. Speed comparisons against uniform FV1 and sequential adaptive code have different meanings.",
+    "publication_status": "article"
+  },
+  {
+    "id": "OA0771",
+    "title": "Multi-GPU implementation of a time-explicit finite volume solver using CUDA and a CUDA-Aware version of OpenMPI with application to shallow water flows",
+    "authors": [
+      "Vincent Delmas",
+      "Azzeddine Soulaïmani"
+    ],
+    "year": 2021,
+    "doi": "10.1016/j.cpc.2021.108190",
+    "url": "https://doi.org/10.1016/j.cpc.2021.108190",
+    "domain": "gpu",
+    "full_read": true,
+    "read": true,
+    "fulltext_path": "/Users/mac/Desktop/FYP/FloodOpt/literature_review/sources/gpu/OA0771.txt",
+    "reading_status": "Selected fulltext methods/results/conclusion inspected; no independent numerical reproduction; targeted critical assessment",
+    "findings": "CUDA-Fortran/OpenMPI multi-GPU unstructured finite-volume SWE solver; dam-break and river-domain scaling.",
+    "limitations": "Performance depends on per-device workload, partitioning and communication; river geometry alone does not establish independent observed validation.",
+    "exact_locators": [
+      "Methods and numerical experiments; §7 PDFp25"
+    ],
+    "appraisal": "Performance depends on per-device workload, partitioning and communication; river geometry alone does not establish independent observed validation.",
+    "publication_status": "article"
+  },
+  {
+    "id": "OA0773",
+    "title": "A controlled protocol for synchronized advancement cost in GPU shallow-water models: scoped comparisons and implementation decisions with RapidFlow v0.1",
+    "authors": [
+      "Shuo Wang",
+      "Qinlu Zhang",
+      "Yang Zhang"
+    ],
+    "year": 2026,
+    "doi": "10.5194/egusphere-2026-6487",
+    "url": "https://doi.org/10.5194/egusphere-2026-6487",
+    "domain": "gpu",
+    "full_read": true,
+    "read": true,
+    "fulltext_path": "/Users/mac/Desktop/FYP/FloodOpt/literature_review/sources/gpu/OA0773.txt",
+    "reading_status": "Selected fulltext methods/results/conclusion inspected; no independent numerical reproduction; targeted critical assessment",
+    "findings": "Controlled comparison protocol for filtering and compaction in a GPU solver, with explicit checks of complete discrete evolution.",
+    "limitations": "Preprint. Agreement between two sparse paths can share the same omitted momentum update; repaired examples and retained failures limit claims. Same-session timing does not establish general wet-fraction laws.",
+    "exact_locators": [
+      "§§2–4 and §7; PDFpp14–16,31–32"
+    ],
+    "appraisal": "Preprint. Agreement between two sparse paths can share the same omitted momentum update; repaired examples and retained failures limit claims. Same-session timing does not establish general wet-fraction laws.",
+    "publication_status": "preprint"
+  },
+  {
+    "id": "OA0776",
+    "title": "WarpFlow v1.0: A Single-Source CPU/GPU Shallow-Water Solver for Operational City-Scale Urban Flood Modeling",
+    "authors": [
+      "Lars Backhaus",
+      "Jürgen Stamm"
+    ],
+    "year": 2026,
+    "doi": "10.5194/egusphere-2026-5446",
+    "url": "https://doi.org/10.5194/egusphere-2026-5446",
+    "domain": "gpu",
+    "full_read": true,
+    "read": true,
+    "fulltext_path": "/Users/mac/Desktop/FYP/FloodOpt/literature_review/sources/gpu/OA0776.txt",
+    "reading_status": "Selected fulltext methods/results/conclusion inspected; no independent numerical reproduction; targeted critical assessment",
+    "findings": "Single-source full-SWE raster solver with CPU/dense/sparse GPU backends, public benchmark tests and Dresden showcase.",
+    "limitations": "Preprint. Operational city data partly restricted; coupled drainage plugin validation is deferred. Its reported runtime is a local result, not FloodOpt performance.",
+    "exact_locators": [
+      "Numerical §§2–3; benchmarks/performance §6; §8 PDFpp58–59"
+    ],
+    "appraisal": "Preprint. Operational city data partly restricted; coupled drainage plugin validation is deferred. Its reported runtime is a local result, not FloodOpt performance.",
+    "publication_status": "preprint"
+  },
+  {
+    "id": "OA0055",
+    "title": "Numerical stability analysis of the local inertial equation with semi- and fully implicit friction term treatments: assessment of the maximum allowable time step",
+    "authors": [
+      "Tomohiro Tanaka",
+      "Hidekazu Yoshioka"
+    ],
+    "year": 2017,
+    "doi": "10.15748/jasse.4.162",
+    "url": "https://doi.org/10.15748/jasse.4.162",
+    "domain": "hydraulics",
+    "full_read": true,
+    "read": true,
+    "fulltext_path": "/Users/mac/Desktop/FYP/FloodOpt/literature_review/sources/OA0055_hydraulics.txt",
+    "reading_status": "Selected fulltext methods/results/conclusion inspected; no independent numerical reproduction; targeted critical assessment",
+    "findings": "Nonlinear numerical stability analysis of semi-implicit and fully implicit local-inertial friction, checked on uniform-flow benchmarks.",
+    "limitations": "Standard gravity-wave CFL can overestimate admissible step for semi-implicit friction. Larger fully implicit stability bounds do not establish greater accuracy; field application deferred.",
+    "exact_locators": [
+      "Stability derivation §§2–4; §5 PDFpp11–12"
+    ],
+    "appraisal": "Standard gravity-wave CFL can overestimate admissible step for semi-implicit friction. Larger fully implicit stability bounds do not establish greater accuracy; field application deferred.",
+    "publication_status": "article"
+  },
+  {
+    "id": "OA0025",
+    "title": "A comparison of three dual drainage models: shallow water vs local inertial vs diffusive wave",
+    "authors": [
+      "Ricardo Martins",
+      "Jorge Leandro",
+      "Albert Chen",
+      "Slobodan Djordjević"
+    ],
+    "year": 2017,
+    "doi": "10.2166/hydro.2017.075",
+    "url": "https://doi.org/10.2166/hydro.2017.075",
+    "domain": "hydraulics",
+    "full_read": true,
+    "read": true,
+    "fulltext_path": "/Users/mac/Desktop/FYP/FloodOpt/literature_review/sources/OA0025_hydraulics.txt",
+    "reading_status": "Selected fulltext methods/results/conclusion inspected; no independent numerical reproduction; targeted critical assessment",
+    "findings": "Three surface approximations coupled to the same dynamic sewer model SIPSON in Keighley; exchanged volumes, heads, flows and extent compared.",
+    "limitations": "No candidate is assumed truth. Good low-slope model agreement and lower computational cost are not independent observation validation; wave speeds still differ.",
+    "exact_locators": [
+      "Methods; Conclusions PDFpp21–22"
+    ],
+    "appraisal": "No candidate is assumed truth. Good low-slope model agreement and lower computational cost are not independent observation validation; wave speeds still differ.",
+    "publication_status": "article"
+  },
+  {
+    "id": "OA0336",
+    "title": "A Disaggregation‐Emulation Approach for Optimization of Large Urban Drainage Systems",
+    "authors": [
+      "Omid Seyedashraf",
+      "Andrea Bottacin‐Busolin",
+      "Julien Harou"
+    ],
+    "year": 2021,
+    "doi": "10.1029/2020wr029098",
+    "url": "https://doi.org/10.1029/2020wr029098",
+    "domain": "drainage",
+    "full_read": true,
+    "read": true,
+    "fulltext_path": "/Users/mac/Desktop/FYP/FloodOpt/literature_review/sources/drainage_production/OA0336.txt",
+    "reading_status": "Selected fulltext methods/results/conclusion inspected; no independent numerical reproduction; targeted critical assessment",
+    "findings": "Disaggregation-emulation substitutes neural boundary responses around a hydraulic region of interest for many-objective SuDS design in two catchments.",
+    "limitations": "Reduces domain cost with an interface approximation; need to verify behaviour as interventions alter boundaries. Training cost and whole-optimization cost differ.",
+    "exact_locators": [
+      "§§2–4 and §5; articlep15/PDFp16"
+    ],
+    "appraisal": "Reduces domain cost with an interface approximation; need to verify behaviour as interventions alter boundaries. Training cost and whole-optimization cost differ.",
+    "publication_status": "article"
+  },
+  {
+    "id": "OA0353",
+    "title": "Many-Objective Optimization of Sustainable Drainage Systems in Urban Areas with Different Surface Slopes",
+    "authors": [
+      "Omid Seyedashraf",
+      "Andrea Bottacin‐Busolin",
+      "Julien Harou"
+    ],
+    "year": 2021,
+    "doi": "10.1007/s11269-021-02840-4",
+    "url": "https://doi.org/10.1007/s11269-021-02840-4",
+    "domain": "drainage",
+    "full_read": true,
+    "read": true,
+    "fulltext_path": "/Users/mac/Desktop/FYP/FloodOpt/literature_review/sources/drainage_production/OA0353.txt",
+    "reading_status": "Selected fulltext methods/results/conclusion inspected; no independent numerical reproduction; targeted critical assessment",
+    "findings": "Five-objective SuDS portfolios for flood volume/duration, peak runoff, TSS and capital cost; surface-slope scenarios.",
+    "limitations": "Spatial distributions depend on hydraulic context and objectives. Model scenarios demonstrate conditional tradeoffs; no global or universally transferable optimum.",
+    "exact_locators": [
+      "Methods and results §§2–4; discussion/conclusions"
+    ],
+    "appraisal": "Spatial distributions depend on hydraulic context and objectives. Model scenarios demonstrate conditional tradeoffs; no global or universally transferable optimum.",
+    "publication_status": "article"
+  },
+  {
+    "id": "OA0408",
+    "title": "A data-driven improved fuzzy logic control optimization-simulation tool for reducing flooding volume at downstream urban drainage systems",
+    "authors": [
+      "Jiada Li"
+    ],
+    "year": 2020,
+    "doi": "10.1016/j.scitotenv.2020.138931",
+    "url": "https://doi.org/10.1016/j.scitotenv.2020.138931",
+    "domain": "drainage",
+    "full_read": true,
+    "read": true,
+    "fulltext_path": "/Users/mac/Desktop/FYP/FloodOpt/literature_review/sources/drainage_production/OA0408.txt",
+    "reading_status": "Selected fulltext methods/results/conclusion inspected; no independent numerical reproduction; targeted critical assessment",
+    "findings": "Data-trained fuzzy control combined with GA tuning and SWMM; downstream flood-volume tests under rainfall scenarios.",
+    "limitations": "Controller tuning and flood prediction remain distinct. Reported improvement pertains to the tested system; it does not validate continuous infrastructure allocation gradients.",
+    "exact_locators": [
+      "Controller methods; §6 PDFpp35–37"
+    ],
+    "appraisal": "Controller tuning and flood prediction remain distinct. Reported improvement pertains to the tested system; it does not validate continuous infrastructure allocation gradients.",
+    "publication_status": "article"
+  },
+  {
+    "id": "OA0415",
+    "title": "Comparative evaluation of parallel optimization algorithms for urban drainage modeling using OSTRICH-SWMM",
+    "authors": [
+      "Zia Ul Hassan",
+      "Jiaping Su",
+      "Dianchang Wang",
+      "Lihua Tang",
+      "Yukun Hou",
+      "Wei Huang",
+      "Jun Zhang",
+      "Zhenduo Zhu"
+    ],
+    "year": 2026,
+    "doi": "10.3389/frwa.2026.1786203",
+    "url": "https://doi.org/10.3389/frwa.2026.1786203",
+    "domain": "drainage",
+    "full_read": true,
+    "read": true,
+    "fulltext_path": "/Users/mac/Desktop/FYP/FloodOpt/literature_review/sources/drainage_production/OA0415.txt",
+    "reading_status": "Selected fulltext methods/results/conclusion inspected; no independent numerical reproduction; targeted critical assessment",
+    "findings": "ParaDDS/RGA/SA hydraulic calibration comparison using OSTRICH-SWMM; separate calibration and validation events.",
+    "limitations": "Calibration benchmark, not intervention-design benchmark. Authors request multiobjective and multi-event extension; single-site algorithm ranking has bounded scope.",
+    "exact_locators": [
+      "Methods and §4 Conclusion PDFp11"
+    ],
+    "appraisal": "Calibration benchmark, not intervention-design benchmark. Authors request multiobjective and multi-event extension; single-site algorithm ranking has bounded scope.",
+    "publication_status": "article"
+  }
+]

@@ -1,0 +1,12 @@
+FloodOpt remaining hydraulic work — 28 November 2026
+Scope: execute the user's request to start the outstanding hydraulic and differentiability work. Preserve historic scripts and saved results.
+Architecture: separate CPU float64 closed-wall 2D differentiable path, sharing the existing Bates/q-centered/q-upwind flux. Fixed timesteps define the differentiated discrete map. No sewer-network or historical urban replication claim.
+Task 1: test rainfall/drainage units, exact one-cell water budgets, positivity, dry gradients, legacy forward equivalence, directional finite differences, roughness derivatives and deliberate truncation.
+Task 2: implement differentiable_hydraulics.py with fixed-step source/flux/drain updates, a complete volume ledger, CFL rejection and a time-averaged squared-depth objective.
+Task 3: execute an analytical small-amplitude 2D standing-wave resolution study, multi-cell gradient perturbation sweeps and saturation diagnostics. Export actual results and plots in this folder.
+Task 4: investigate the 2012 oscillation discrepancy using controlled changes to timestep and boundary placement; record disagreement honestly. Assess grid refinement against a local-inertial reference rather than relabel full-SWE reference errors as numerical convergence.
+Task 5: run all old and new unit tests, review numerical failure cases, and document completed and pending work.
+Interfaces: new tests and experiment script consume simulate(bed, initial, cell_size, duration, dt, capacity, source, n, scheme, theta, truncate_every). Returned fields: depth, flow_x, flow_y, history, times, loss, budget.
+Constraints: no editing Papers or historical result folders; no Git initialization; no dependency installation. New local sink capacity is m/s, q is m2/s, 2D volumes are m3. No silently smoothed sink.
+Proposed validity: forward tests, gradient checks and decision quality remain distinct. Fixed-step derivatives do not include adaptive timestep sensitivities. Hard switches are piecewise differentiable; ties require one-sided tests.
+Pre-flight: tests and experiments share the new simulator API; n=0 must be supported for the analytical linear-wave limit. Existing hydraulic_2d.py accepts only n>0 and is unchanged.

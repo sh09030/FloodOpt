@@ -1,0 +1,666 @@
+[
+  {
+    "record_id": "OA0001",
+    "title": "Applicability of the local inertial approximation of the shallow water equations to flood modeling",
+    "doi": "https://doi.org/10.1002/wrcr.20366",
+    "attempts": [],
+    "status": "retrieved_existing",
+    "assessment_status": "assessed_in_existing_evidence",
+    "date": "2026-11-19",
+    "fulltext_path": "/Users/mac/Desktop/FYP/FloodOpt/literature_review/sources/Water Resources Research - 2013 - Almeida - Applicability of the local inertial approximation of the shallow water.txt"
+  },
+  {
+    "record_id": "OA0004",
+    "title": "Analytical and numerical solutions of the Local Inertial Equations",
+    "doi": "https://doi.org/10.1016/j.ijnonlinmec.2016.01.015",
+    "attempts": [
+      {
+        "url": "https://hdl.handle.net/10871/20456",
+        "final_url": "https://uoe.figshare.com/articles/Analytical_and_numerical_solutions_of_the_Local_Inertial_Equations/29714843",
+        "timestamp": "2026-11-19T13:23:45.941061+00:00",
+        "bytes": 0,
+        "http_status": 202,
+        "outcome": "html_landing_preserved_not_assumed_fulltext",
+        "path": "/Users/mac/Desktop/FYP/FloodOpt/literature_review/sources/OA0004_landing_0.html"
+      },
+      {
+        "url": "https://figshare.com/articles/journal_contribution/Analytical_and_numerical_solutions_of_the_Local_Inertial_Equations/29714843",
+        "final_url": "https://figshare.com/articles/journal_contribution/Analytical_and_numerical_solutions_of_the_Local_Inertial_Equations/29714843",
+        "timestamp": "2026-11-19T13:23:46.614392+00:00",
+        "bytes": 0,
+        "http_status": 202,
+        "outcome": "html_landing_preserved_not_assumed_fulltext",
+        "path": "/Users/mac/Desktop/FYP/FloodOpt/literature_review/sources/OA0004_landing_1.html"
+      },
+      {
+        "url": "https://doi.org/10.1016/j.ijnonlinmec.2016.01.015",
+        "final_url": "https://linkinghub.elsevier.com/retrieve/pii/S0020746216000160",
+        "timestamp": "2026-11-19T13:23:47.885218+00:00",
+        "bytes": 2681,
+        "http_status": 200,
+        "outcome": "html_landing_preserved_not_assumed_fulltext",
+        "path": "/Users/mac/Desktop/FYP/FloodOpt/literature_review/sources/OA0004_landing_2.html"
+      },
+      {
+        "url": "https://api.figshare.com/v2/articles/29714843",
+        "final_url": "https://api.figshare.com/v2/articles/29714843",
+        "timestamp": "2026-11-19T13:24:51.099303+00:00",
+        "http_status": 200,
+        "bytes": 12976,
+        "outcome": "repository_file_metadata",
+        "path": "/Users/mac/Desktop/FYP/FloodOpt/literature_review/sources/OA0004_figshare_metadata.json"
+      },
+      {
+        "url": "https://ndownloader.figshare.com/files/56731532",
+        "timestamp": "2026-11-19T13:24:52.011361+00:00",
+        "outcome": "retrieval_failed",
+        "error": "HTTP Error 403: Forbidden"
+      }
+    ],
+    "status": "not_retrieved",
+    "assessment_status": "not_retrieved_full_report",
+    "date": "2026-11-19"
+  },
+  {
+    "record_id": "OA0005",
+    "title": "Local-inertial shallow water model on unstructured triangular grids",
+    "doi": "https://doi.org/10.1016/j.advwatres.2021.103930",
+    "attempts": [
+      {
+        "url": "https://research-information.bris.ac.uk/files/273185241/Sridharan_et_al_author_accepted.pdf",
+        "timestamp": "2026-11-19T13:23:44.585841+00:00",
+        "outcome": "retrieval_failed",
+        "error": "HTTP Error 403: Forbidden"
+      },
+      {
+        "url": "https://research-information.bris.ac.uk/en/publications/f325e19b-42f3-4657-aa32-e261fab6d680",
+        "final_url": "https://research-information.bris.ac.uk/en/publications/local-inertial-shallow-water-model-on-unstructured-triangular-gri/",
+        "timestamp": "2026-11-19T13:23:47.078226+00:00",
+        "bytes": 59402,
+        "http_status": 200,
+        "outcome": "html_landing_preserved_not_assumed_fulltext",
+        "path": "/Users/mac/Desktop/FYP/FloodOpt/literature_review/sources/OA0005_landing_1.html"
+      },
+      {
+        "url": "https://doi.org/10.1016/j.advwatres.2021.103930",
+        "final_url": "https://linkinghub.elsevier.com/retrieve/pii/S0309170821000853",
+        "timestamp": "2026-11-19T13:23:48.441302+00:00",
+        "bytes": 2682,
+        "http_status": 200,
+        "outcome": "html_landing_preserved_not_assumed_fulltext",
+        "path": "/Users/mac/Desktop/FYP/FloodOpt/literature_review/sources/OA0005_landing_2.html"
+      },
+      {
+        "url": "https://research-information.bris.ac.uk/ws/files/273185241/Sridharan_et_al_author_accepted.pdf",
+        "final_url": "https://research-information.bris.ac.uk/ws/files/273185241/Sridharan_et_al_author_accepted.pdf",
+        "timestamp": "2026-11-19T13:24:52.645760+00:00",
+        "http_status": 200,
+        "bytes": 4565279,
+        "outcome": "fulltext_pdf_retrieved"
+      }
+    ],
+    "status": "retrieved_unassessed",
+    "assessment_status": "pending_fulltext_assessment",
+    "date": "2026-11-19",
+    "fulltext_path": "/Users/mac/Desktop/FYP/FloodOpt/literature_review/sources/OA0005_hydraulics.pdf",
+    "text_path": "/Users/mac/Desktop/FYP/FloodOpt/literature_review/sources/OA0005_hydraulics.txt",
+    "page_count": 54
+  },
+  {
+    "record_id": "OA0010",
+    "title": "A well balanced Roe scheme for the local inertial equations with an unstructured mesh",
+    "doi": "https://doi.org/10.1016/j.advwatres.2015.07.007",
+    "attempts": [
+      {
+        "url": "https://doi.org/10.1016/j.advwatres.2015.07.007",
+        "final_url": "https://linkinghub.elsevier.com/retrieve/pii/S0309170815001542",
+        "timestamp": "2026-11-19T13:23:45.270137+00:00",
+        "bytes": 2700,
+        "http_status": 200,
+        "outcome": "html_landing_preserved_not_assumed_fulltext",
+        "path": "/Users/mac/Desktop/FYP/FloodOpt/literature_review/sources/OA0010_landing_0.html"
+      }
+    ],
+    "status": "not_retrieved",
+    "assessment_status": "not_retrieved_full_report",
+    "date": "2026-11-19"
+  },
+  {
+    "record_id": "OA0013",
+    "title": "Mathematics and Numerics of a Two-Dimensional Local Inertial Equation",
+    "doi": "https://doi.org/10.1007/978-981-16-6632-2_13",
+    "attempts": [
+      {
+        "url": "https://doi.org/10.1007/978-981-16-6632-2_13",
+        "final_url": "https://link.springer.com/chapter/10.1007/978-981-16-6632-2_13?error=cookies_not_supported&code=c270f582-a0be-420f-b4b8-cecef1b55967",
+        "timestamp": "2026-11-19T13:23:48.498485+00:00",
+        "bytes": 297703,
+        "http_status": 200,
+        "outcome": "html_landing_preserved_not_assumed_fulltext",
+        "path": "/Users/mac/Desktop/FYP/FloodOpt/literature_review/sources/OA0013_landing_0.html"
+      },
+      {
+        "url": "https://link.springer.com/content/pdf/10.1007/978-981-16-6632-2_13.pdf",
+        "final_url": "https://link.springer.com/chapter/10.1007/978-981-16-6632-2_13?error=cookies_not_supported&code=86b8bb60-8714-435f-bf1d-f8ff664a3294",
+        "timestamp": "2026-11-19T13:23:53.899619+00:00",
+        "bytes": 297703,
+        "http_status": 200,
+        "outcome": "html_landing_preserved_not_assumed_fulltext",
+        "path": "/Users/mac/Desktop/FYP/FloodOpt/literature_review/sources/OA0013_landing_1.html"
+      }
+    ],
+    "status": "not_retrieved",
+    "assessment_status": "not_retrieved_full_report",
+    "date": "2026-11-19"
+  },
+  {
+    "record_id": "OA0020",
+    "title": "Improving computational efficiency in global river models by implementing the local inertial flow equation and a vector\u2010based river network map",
+    "doi": "https://doi.org/10.1002/wrcr.20552",
+    "attempts": [
+      {
+        "url": "https://research-information.bris.ac.uk/en/publications/b54d5c09-146a-4ab5-9d08-e056f24e34af",
+        "final_url": "https://research-information.bris.ac.uk/en/publications/improving-computational-efficiency-in-global-river-models-by-impl/",
+        "timestamp": "2026-11-19T13:23:46.536337+00:00",
+        "bytes": 43212,
+        "http_status": 200,
+        "outcome": "html_landing_preserved_not_assumed_fulltext",
+        "path": "/Users/mac/Desktop/FYP/FloodOpt/literature_review/sources/OA0020_landing_0.html"
+      },
+      {
+        "url": "https://eprints.soton.ac.uk/358458/",
+        "timestamp": "2026-11-19T13:23:47.525402+00:00",
+        "outcome": "retrieval_failed",
+        "error": "HTTP Error 401: Unauthorized"
+      },
+      {
+        "url": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1002/wrcr.20552",
+        "timestamp": "2026-11-19T13:23:47.609808+00:00",
+        "outcome": "retrieval_failed",
+        "error": "HTTP Error 403: Forbidden"
+      },
+      {
+        "url": "https://doi.org/10.1002/wrcr.20552",
+        "timestamp": "2026-11-19T13:23:48.157878+00:00",
+        "outcome": "retrieval_failed",
+        "error": "HTTP Error 403: Forbidden"
+      },
+      {
+        "url": "https://hydro.iis.u-tokyo.ac.jp/~yamadai/cama-flood/Yamazaki_et_al_2013_WRR.pdf",
+        "final_url": "https://hydro.iis.u-tokyo.ac.jp/~yamadai/index.html",
+        "timestamp": "2026-11-19T13:24:52.641441+00:00",
+        "http_status": 200,
+        "bytes": 2172,
+        "outcome": "non_pdf_response"
+      }
+    ],
+    "status": "not_retrieved",
+    "assessment_status": "not_retrieved_full_report",
+    "date": "2026-11-19"
+  },
+  {
+    "record_id": "OA0021",
+    "title": "Flood Risk Assessment of Kerala Using a Local-Inertial Model",
+    "doi": "https://doi.org/10.64697/978-90-835589-7-4_41wc-p2095-cd",
+    "attempts": [
+      {
+        "url": "https://doi.org/10.64697/978-90-835589-7-4_41wc-p2095-cd",
+        "final_url": "https://www.iahr.org/library/infor?pid=34628",
+        "timestamp": "2026-11-19T13:23:46.048635+00:00",
+        "bytes": 31569,
+        "http_status": 200,
+        "outcome": "html_landing_preserved_not_assumed_fulltext",
+        "path": "/Users/mac/Desktop/FYP/FloodOpt/literature_review/sources/OA0021_landing_0.html"
+      },
+      {
+        "url": "https://iahr.oss-accelerate.aliyuncs.com//CommonFiles/20200130_IAHR_Terms_and_Conditions.pdf",
+        "final_url": "https://iahr.oss-accelerate.aliyuncs.com//CommonFiles/20200130_IAHR_Terms_and_Conditions.pdf",
+        "timestamp": "2026-11-19T13:23:48.323345+00:00",
+        "bytes": 179587,
+        "http_status": 200,
+        "outcome": "fulltext_pdf_retrieved"
+      }
+    ],
+    "status": "not_retrieved",
+    "assessment_status": "not_retrieved_full_report",
+    "date": "2026-11-19",
+    "page_count": 7,
+    "nonreport_fulltext_path": "/Users/mac/Desktop/FYP/FloodOpt/literature_review/sources/OA0021_hydraulics_NONREPORT.pdf",
+    "nonreport_text_path": "/Users/mac/Desktop/FYP/FloodOpt/literature_review/sources/OA0021_hydraulics_NONREPORT.txt",
+    "retrieval_quality_note": "Downloaded linked PDF is terms/guidelines, not the requested report; excluded from full-report retrieval count."
+  },
+  {
+    "record_id": "OA0022",
+    "title": "Rapid and Stable Flood Inundation Modelling Using the Local Inertial Equation",
+    "doi": "https://doi.org/10.3178/jjshwr.28.124",
+    "attempts": [
+      {
+        "url": "https://www.jstage.jst.go.jp/article/jjshwr/28/3/28_124/_pdf",
+        "final_url": "https://www.jstage.jst.go.jp/article/jjshwr/28/3/28_124/_pdf",
+        "timestamp": "2026-11-19T13:23:50.855340+00:00",
+        "bytes": 959820,
+        "http_status": 200,
+        "outcome": "fulltext_pdf_retrieved"
+      }
+    ],
+    "status": "retrieved_unassessed",
+    "assessment_status": "pending_fulltext_assessment",
+    "date": "2026-11-19",
+    "fulltext_path": "/Users/mac/Desktop/FYP/FloodOpt/literature_review/sources/OA0022_hydraulics.pdf",
+    "text_path": "/Users/mac/Desktop/FYP/FloodOpt/literature_review/sources/OA0022_hydraulics.txt",
+    "page_count": 7
+  },
+  {
+    "record_id": "OA0025",
+    "title": "A comparison of three dual drainage models: shallow water vs local inertial vs diffusive wave",
+    "doi": "https://doi.org/10.2166/hydro.2017.075",
+    "attempts": [
+      {
+        "url": "https://eprints.whiterose.ac.uk/115324/3/JHI.acceptedwimages.pdf",
+        "final_url": "https://eprints.whiterose.ac.uk/id/eprint/115324/3/JHI.acceptedwimages.pdf",
+        "timestamp": "2026-11-19T13:23:47.902946+00:00",
+        "bytes": 1542737,
+        "http_status": 200,
+        "outcome": "fulltext_pdf_retrieved"
+      }
+    ],
+    "status": "retrieved_unassessed",
+    "assessment_status": "pending_fulltext_assessment",
+    "date": "2026-11-19",
+    "fulltext_path": "/Users/mac/Desktop/FYP/FloodOpt/literature_review/sources/OA0025_hydraulics.pdf",
+    "text_path": "/Users/mac/Desktop/FYP/FloodOpt/literature_review/sources/OA0025_hydraulics.txt",
+    "page_count": 26
+  },
+  {
+    "record_id": "OA0026",
+    "title": "Rain-On-Grid Local-Inertial Formulation to Model Within Grid Topography",
+    "doi": "https://doi.org/10.1007/978-981-19-9151-6_36",
+    "attempts": [
+      {
+        "url": "https://doi.org/10.1007/978-981-19-9151-6_36",
+        "final_url": "https://link.springer.com/chapter/10.1007/978-981-19-9151-6_36?error=cookies_not_supported&code=bb5122b1-f0cc-405b-944a-b4062612ca54",
+        "timestamp": "2026-11-19T13:23:51.953382+00:00",
+        "bytes": 318631,
+        "http_status": 200,
+        "outcome": "html_landing_preserved_not_assumed_fulltext",
+        "path": "/Users/mac/Desktop/FYP/FloodOpt/literature_review/sources/OA0026_landing_0.html"
+      },
+      {
+        "url": "https://link.springer.com/content/pdf/10.1007/978-981-19-9151-6_36.pdf",
+        "final_url": "https://link.springer.com/chapter/10.1007/978-981-19-9151-6_36?error=cookies_not_supported&code=e0fce475-a10d-4175-80ea-25a3f2d153e1",
+        "timestamp": "2026-11-19T13:23:59.551606+00:00",
+        "bytes": 318631,
+        "http_status": 200,
+        "outcome": "html_landing_preserved_not_assumed_fulltext",
+        "path": "/Users/mac/Desktop/FYP/FloodOpt/literature_review/sources/OA0026_landing_1.html"
+      }
+    ],
+    "status": "not_retrieved",
+    "assessment_status": "not_retrieved_full_report",
+    "date": "2026-11-19"
+  },
+  {
+    "record_id": "OA0027",
+    "title": "A consistent finite difference local inertial model for shallow water simulation",
+    "doi": "https://doi.org/10.3178/hrl.13.28",
+    "attempts": [
+      {
+        "url": "https://www.jstage.jst.go.jp/article/hrl/13/2/13_28/_pdf",
+        "final_url": "https://www.jstage.jst.go.jp/article/hrl/13/2/13_28/_pdf",
+        "timestamp": "2026-11-19T13:24:15.151910+00:00",
+        "bytes": 3165792,
+        "http_status": 200,
+        "outcome": "fulltext_pdf_retrieved"
+      }
+    ],
+    "status": "retrieved_unassessed",
+    "assessment_status": "pending_fulltext_assessment",
+    "date": "2026-11-19",
+    "fulltext_path": "/Users/mac/Desktop/FYP/FloodOpt/literature_review/sources/OA0027_hydraulics.pdf",
+    "text_path": "/Users/mac/Desktop/FYP/FloodOpt/literature_review/sources/OA0027_hydraulics.txt",
+    "page_count": 6
+  },
+  {
+    "record_id": "OA0028",
+    "title": "Explicit Expression of Weighting Factor for Improved Estimation of Numerical Flux in Local Inertial Models",
+    "doi": "https://doi.org/10.1029/2020wr027357",
+    "attempts": [
+      {
+        "url": "https://research-information.bris.ac.uk/files/232106258/Sridharan_et_al_WRR_2020.pdf",
+        "timestamp": "2026-11-19T13:23:48.599474+00:00",
+        "outcome": "retrieval_failed",
+        "error": "HTTP Error 403: Forbidden"
+      },
+      {
+        "url": "https://research-information.bris.ac.uk/en/publications/db926821-5f84-4c6d-9a3b-065625cc6874",
+        "final_url": "https://research-information.bris.ac.uk/en/publications/explicit-expression-of-weighting-factor-for-improved-estimation-o/",
+        "timestamp": "2026-11-19T13:23:50.515431+00:00",
+        "bytes": 60571,
+        "http_status": 200,
+        "outcome": "html_landing_preserved_not_assumed_fulltext",
+        "path": "/Users/mac/Desktop/FYP/FloodOpt/literature_review/sources/OA0028_landing_1.html"
+      },
+      {
+        "url": "https://doi.org/10.1029/2020wr027357",
+        "timestamp": "2026-11-19T13:23:50.819884+00:00",
+        "outcome": "retrieval_failed",
+        "error": "HTTP Error 403: Forbidden"
+      },
+      {
+        "url": "https://research-information.bris.ac.uk/ws/files/232106258/Sridharan_et_al_WRR_2020.pdf",
+        "final_url": "https://research-information.bris.ac.uk/ws/files/232106258/Sridharan_et_al_WRR_2020.pdf",
+        "timestamp": "2026-11-19T13:24:54.177524+00:00",
+        "http_status": 200,
+        "bytes": 5270976,
+        "outcome": "fulltext_pdf_retrieved"
+      }
+    ],
+    "status": "retrieved_unassessed",
+    "assessment_status": "pending_fulltext_assessment",
+    "date": "2026-11-19",
+    "fulltext_path": "/Users/mac/Desktop/FYP/FloodOpt/literature_review/sources/OA0028_hydraulics.pdf",
+    "text_path": "/Users/mac/Desktop/FYP/FloodOpt/literature_review/sources/OA0028_hydraulics.txt",
+    "page_count": 58
+  },
+  {
+    "record_id": "OA0029",
+    "title": "NUMERICAL STABILITY ANALYSIS OF LOCAL INERTIAL EQUATIONS CONSIDERING THE FRICTION TERM",
+    "doi": "https://doi.org/10.2208/jscejhe.73.i_577",
+    "attempts": [
+      {
+        "url": "https://www.jstage.jst.go.jp/article/jscejhe/73/4/73_I_577/_pdf",
+        "final_url": "https://www.jstage.jst.go.jp/article/jscejhe/73/4/73_I_577/_pdf",
+        "timestamp": "2026-11-19T13:23:53.002924+00:00",
+        "bytes": 339672,
+        "http_status": 200,
+        "outcome": "fulltext_pdf_retrieved"
+      }
+    ],
+    "status": "retrieved_unassessed",
+    "assessment_status": "pending_fulltext_assessment",
+    "date": "2026-11-19",
+    "fulltext_path": "/Users/mac/Desktop/FYP/FloodOpt/literature_review/sources/OA0029_hydraulics.pdf",
+    "text_path": "/Users/mac/Desktop/FYP/FloodOpt/literature_review/sources/OA0029_hydraulics.txt",
+    "page_count": 6
+  },
+  {
+    "record_id": "OA0030",
+    "title": "Numerical Simulation of Hydrodynamics Using the Two-Dimensional Local Inertial Equation",
+    "doi": "https://doi.org/10.1007/978-981-16-6632-2_14",
+    "attempts": [
+      {
+        "url": "https://doi.org/10.1007/978-981-16-6632-2_14",
+        "final_url": "https://link.springer.com/chapter/10.1007/978-981-16-6632-2_14?error=cookies_not_supported&code=b024161f-6272-4f14-9d73-2d72e7e4a32d",
+        "timestamp": "2026-11-19T13:23:53.466548+00:00",
+        "bytes": 298353,
+        "http_status": 200,
+        "outcome": "html_landing_preserved_not_assumed_fulltext",
+        "path": "/Users/mac/Desktop/FYP/FloodOpt/literature_review/sources/OA0030_landing_0.html"
+      },
+      {
+        "url": "https://link.springer.com/content/pdf/10.1007/978-981-16-6632-2_14.pdf",
+        "final_url": "https://link.springer.com/chapter/10.1007/978-981-16-6632-2_14?error=cookies_not_supported&code=9015b680-c02d-4c27-989d-d76c88e68600",
+        "timestamp": "2026-11-19T13:24:00.470028+00:00",
+        "bytes": 298353,
+        "http_status": 200,
+        "outcome": "html_landing_preserved_not_assumed_fulltext",
+        "path": "/Users/mac/Desktop/FYP/FloodOpt/literature_review/sources/OA0030_landing_1.html"
+      }
+    ],
+    "status": "not_retrieved",
+    "assessment_status": "not_retrieved_full_report",
+    "date": "2026-11-19"
+  },
+  {
+    "record_id": "OA0032",
+    "title": "An assessment of the wind influence in local inertial 1D hydrodynamic flow routing",
+    "doi": "https://doi.org/10.31223/osf.io/59byn",
+    "attempts": [
+      {
+        "url": "https://eartharxiv.org/repository/object/894/download/2005/",
+        "final_url": "https://eartharxiv.org/repository/object/894/download/2005/",
+        "timestamp": "2026-11-19T13:23:52.825814+00:00",
+        "bytes": 2498097,
+        "http_status": 200,
+        "outcome": "fulltext_pdf_retrieved"
+      }
+    ],
+    "status": "retrieved_unassessed",
+    "assessment_status": "pending_fulltext_assessment",
+    "date": "2026-11-19",
+    "fulltext_path": "/Users/mac/Desktop/FYP/FloodOpt/literature_review/sources/OA0032_hydraulics.pdf",
+    "text_path": "/Users/mac/Desktop/FYP/FloodOpt/literature_review/sources/OA0032_hydraulics.txt",
+    "page_count": 22
+  },
+  {
+    "record_id": "OA0036",
+    "title": "A computationally efficient local-inertial model for simulating storm surges and coastal inundation",
+    "doi": "https://doi.org/10.1016/j.envsoft.2025.106680",
+    "attempts": [
+      {
+        "url": "https://doi.org/10.1016/j.envsoft.2025.106680",
+        "final_url": "https://linkinghub.elsevier.com/retrieve/pii/S1364815225003640",
+        "timestamp": "2026-11-19T13:23:53.543034+00:00",
+        "bytes": 2714,
+        "http_status": 200,
+        "outcome": "html_landing_preserved_not_assumed_fulltext",
+        "path": "/Users/mac/Desktop/FYP/FloodOpt/literature_review/sources/OA0036_landing_0.html"
+      }
+    ],
+    "status": "not_retrieved",
+    "assessment_status": "not_retrieved_full_report",
+    "date": "2026-11-19"
+  },
+  {
+    "record_id": "OA0037",
+    "title": "A Novel Local\u2010Inertial Formulation Representing Subgrid Scale Topographic Effects for Urban Flood Simulation",
+    "doi": "https://doi.org/10.1029/2023wr035334",
+    "attempts": [
+      {
+        "url": "https://gfzpublic.gfz-potsdam.de/pubman/item/item_5025775_1/component/file_5025799/5025775.pdf",
+        "final_url": "https://gfzpublic.gfz.de/rest/items/item_5025775_1/component/file_5025799/content",
+        "timestamp": "2026-11-19T13:24:06.911272+00:00",
+        "bytes": 9170663,
+        "http_status": 200,
+        "outcome": "fulltext_pdf_retrieved"
+      }
+    ],
+    "status": "retrieved_unassessed",
+    "assessment_status": "pending_fulltext_assessment",
+    "date": "2026-11-19",
+    "fulltext_path": "/Users/mac/Desktop/FYP/FloodOpt/literature_review/sources/OA0037_hydraulics.pdf",
+    "text_path": "/Users/mac/Desktop/FYP/FloodOpt/literature_review/sources/OA0037_hydraulics.txt",
+    "page_count": 31
+  },
+  {
+    "record_id": "OA0038",
+    "title": "Urban Stormwater Modeling with Local Inertial Approximation Form of Shallow Water Equations: A Comparative Study",
+    "doi": "https://doi.org/10.1007/s13753-021-00368-0",
+    "attempts": [
+      {
+        "url": "https://link.springer.com/content/pdf/10.1007/s13753-021-00368-0.pdf",
+        "final_url": "https://link.springer.com/content/pdf/10.1007/s13753-021-00368-0.pdf?error=cookies_not_supported&code=b045bd3e-b397-474a-96a6-ef60acba9e91",
+        "timestamp": "2026-11-19T13:24:09.387991+00:00",
+        "bytes": 5022100,
+        "http_status": 200,
+        "outcome": "fulltext_pdf_retrieved"
+      }
+    ],
+    "status": "retrieved_unassessed",
+    "assessment_status": "pending_fulltext_assessment",
+    "date": "2026-11-19",
+    "fulltext_path": "/Users/mac/Desktop/FYP/FloodOpt/literature_review/sources/OA0038_hydraulics.pdf",
+    "text_path": "/Users/mac/Desktop/FYP/FloodOpt/literature_review/sources/OA0038_hydraulics.txt",
+    "page_count": 19
+  },
+  {
+    "record_id": "OA0041",
+    "title": "Temporary local inertial approximation alters subsequent flow and storage exchange in hydrodynamic models",
+    "doi": "https://doi.org/10.2139/ssrn.7674278",
+    "attempts": [
+      {
+        "url": "https://doi.org/10.2139/ssrn.7674278",
+        "timestamp": "2026-11-19T13:23:54.913895+00:00",
+        "outcome": "retrieval_failed",
+        "error": "HTTP Error 403: Forbidden"
+      }
+    ],
+    "status": "not_retrieved",
+    "assessment_status": "not_retrieved_full_report",
+    "date": "2026-11-19"
+  },
+  {
+    "record_id": "OA0042",
+    "title": "On the validity of Local Inertial Equation Models to simulate overland flows near surcharging manholes",
+    "doi": null,
+    "attempts": [
+      {
+        "url": "https://pureportal.coventry.ac.uk/en/publications/on-the-validity-of-local-inertial-equation-models-to-simulate-ove",
+        "final_url": "https://pureportal.coventry.ac.uk/en/publications/on-the-validity-of-local-inertial-equation-models-to-simulate-ove/",
+        "timestamp": "2026-11-19T13:23:55.878455+00:00",
+        "bytes": 36769,
+        "http_status": 200,
+        "outcome": "html_landing_preserved_not_assumed_fulltext",
+        "path": "/Users/mac/Desktop/FYP/FloodOpt/literature_review/sources/OA0042_landing_0.html"
+      }
+    ],
+    "status": "not_retrieved",
+    "assessment_status": "not_retrieved_full_report",
+    "date": "2026-11-19"
+  },
+  {
+    "record_id": "OA0044",
+    "title": "Spatio-temporal performance of 2D local inertial hydrodynamic models for urban drainage and dam-break applications",
+    "doi": "https://doi.org/10.1016/j.jhydrol.2025.134661",
+    "attempts": [
+      {
+        "url": "https://arxiv.org/pdf/2410.09325",
+        "final_url": "https://arxiv.org/pdf/2410.09325",
+        "timestamp": "2026-11-19T13:24:21.572456+00:00",
+        "bytes": 17246591,
+        "http_status": 200,
+        "outcome": "fulltext_pdf_retrieved"
+      }
+    ],
+    "status": "retrieved_unassessed",
+    "assessment_status": "pending_fulltext_assessment",
+    "date": "2026-11-19",
+    "fulltext_path": "/Users/mac/Desktop/FYP/FloodOpt/literature_review/sources/OA0044_hydraulics.pdf",
+    "text_path": "/Users/mac/Desktop/FYP/FloodOpt/literature_review/sources/OA0044_hydraulics.txt",
+    "page_count": 24
+  },
+  {
+    "record_id": "OA0046",
+    "title": "Performance Comparison of the Three Numerical Methods to Discretize the Local Inertial Equation for Stable Shallow Water Computation",
+    "doi": "https://doi.org/10.1007/978-981-13-2853-4_35",
+    "attempts": [
+      {
+        "url": "http://t2r2.star.titech.ac.jp/cgi-bin/publicationinfo.cgi?q_publication_content_number=CTT100793884",
+        "final_url": "http://t2r2.star.titech.ac.jp/cgi-bin/publicationinfo.cgi?q_publication_content_number=CTT100793884",
+        "timestamp": "2026-11-19T13:23:57.104004+00:00",
+        "bytes": 13000,
+        "http_status": 200,
+        "outcome": "html_landing_preserved_not_assumed_fulltext",
+        "path": "/Users/mac/Desktop/FYP/FloodOpt/literature_review/sources/OA0046_landing_0.html"
+      },
+      {
+        "url": "http://t2r2.star.titech.ac.jp/cgi-bin/publicationinfo.cgi?q_publication_content_number=CTT100777327",
+        "final_url": "http://t2r2.star.titech.ac.jp/cgi-bin/publicationinfo.cgi?q_publication_content_number=CTT100777327",
+        "timestamp": "2026-11-19T13:23:57.865933+00:00",
+        "bytes": 7770,
+        "http_status": 200,
+        "outcome": "html_landing_preserved_not_assumed_fulltext",
+        "path": "/Users/mac/Desktop/FYP/FloodOpt/literature_review/sources/OA0046_landing_1.html"
+      },
+      {
+        "url": "https://doi.org/10.1007/978-981-13-2853-4_35",
+        "final_url": "https://link.springer.com/chapter/10.1007/978-981-13-2853-4_35?error=cookies_not_supported&code=9aeb88ed-c139-4267-a513-a48e6e69ca3a",
+        "timestamp": "2026-11-19T13:24:03.096055+00:00",
+        "bytes": 320800,
+        "http_status": 200,
+        "outcome": "html_landing_preserved_not_assumed_fulltext",
+        "path": "/Users/mac/Desktop/FYP/FloodOpt/literature_review/sources/OA0046_landing_2.html"
+      },
+      {
+        "url": "http://t2r2.star.titech.ac.jp/doc/operationalGuideline.pdf",
+        "final_url": "http://t2r2.star.titech.ac.jp/doc/operationalGuideline.pdf",
+        "timestamp": "2026-11-19T13:24:04.404018+00:00",
+        "bytes": 157679,
+        "http_status": 200,
+        "outcome": "fulltext_pdf_retrieved"
+      }
+    ],
+    "status": "not_retrieved",
+    "assessment_status": "not_retrieved_full_report",
+    "date": "2026-11-19",
+    "page_count": 3,
+    "nonreport_fulltext_path": "/Users/mac/Desktop/FYP/FloodOpt/literature_review/sources/OA0046_hydraulics_NONREPORT.pdf",
+    "nonreport_text_path": "/Users/mac/Desktop/FYP/FloodOpt/literature_review/sources/OA0046_hydraulics_NONREPORT.txt",
+    "retrieval_quality_note": "Downloaded linked PDF is terms/guidelines, not the requested report; excluded from full-report retrieval count."
+  },
+  {
+    "record_id": "OA0051",
+    "title": "Probabilistic Dam Break Flood Mapping via Monte-Carlo Simulations using a 2D Local-Inertial Model",
+    "doi": "https://doi.org/10.22541/essoar.175242171.16927854/v1",
+    "attempts": [
+      {
+        "url": "https://doi.org/10.22541/essoar.175242171.16927854/v1",
+        "timestamp": "2026-11-19T13:24:00.082624+00:00",
+        "outcome": "retrieval_failed",
+        "error": "HTTP Error 403: Forbidden"
+      }
+    ],
+    "status": "not_retrieved",
+    "assessment_status": "not_retrieved_full_report",
+    "date": "2026-11-19"
+  },
+  {
+    "record_id": "OA0055",
+    "title": "Numerical stability analysis of the local inertial equation with semi- and fully implicit friction term treatments: assessment of the maximum allowable time step",
+    "doi": "https://doi.org/10.15748/jasse.4.162",
+    "attempts": [
+      {
+        "url": "https://www.jstage.jst.go.jp/article/jasse/4/2/4_162/_pdf",
+        "final_url": "https://www.jstage.jst.go.jp/article/jasse/4/2/4_162/_pdf",
+        "timestamp": "2026-11-19T13:24:09.687391+00:00",
+        "bytes": 416844,
+        "http_status": 200,
+        "outcome": "fulltext_pdf_retrieved"
+      }
+    ],
+    "status": "retrieved_unassessed",
+    "assessment_status": "pending_fulltext_assessment",
+    "date": "2026-11-19",
+    "fulltext_path": "/Users/mac/Desktop/FYP/FloodOpt/literature_review/sources/OA0055_hydraulics.pdf",
+    "text_path": "/Users/mac/Desktop/FYP/FloodOpt/literature_review/sources/OA0055_hydraulics.txt",
+    "page_count": 14
+  },
+  {
+    "record_id": "OA0058",
+    "title": "Performance of Low-Complexity Hydrodynamic Models for Dam-Break Flood Mapping: Trade-offs between Full Momentum, Diffusive-Wave, and Local-Inertial Models",
+    "doi": "https://doi.org/10.21203/rs.3.rs-7160953/v1",
+    "attempts": [
+      {
+        "url": "https://www.researchsquare.com/article/rs-7160953/latest.pdf",
+        "timestamp": "2026-11-19T13:24:00.528653+00:00",
+        "outcome": "retrieval_failed",
+        "error": "<urlopen error [Errno 8] nodename nor servname provided, or not known>"
+      },
+      {
+        "url": "https://doi.org/10.21203/rs.3.rs-7160953/v1",
+        "timestamp": "2026-11-19T13:24:01.003679+00:00",
+        "outcome": "retrieval_failed",
+        "error": "<urlopen error [Errno 8] nodename nor servname provided, or not known>"
+      },
+      {
+        "url": "https://assets-eu.researchsquare.com/files/rs-7160953/v1/rs-7160953.pdf",
+        "timestamp": "2026-11-19T13:24:51.080144+00:00",
+        "outcome": "retrieval_failed",
+        "error": "<urlopen error [Errno 8] nodename nor servname provided, or not known>"
+      }
+    ],
+    "status": "not_retrieved",
+    "assessment_status": "not_retrieved_full_report",
+    "date": "2026-11-19"
+  }
+]

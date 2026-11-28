@@ -1,0 +1,41 @@
+{
+  "release": "FloodOpt hydraulic surface core 1.0",
+  "status": "acceptance_passed_for_declared_scope",
+  "date": "2026-11-28",
+  "supported": [
+    "CPU float64 square-cell local-inertial surface routing",
+    "Bates and q-centered updates; experimental q-upwind option",
+    "Fixed steps, adaptive forward steps, and frozen-schedule parameter differentiation",
+    "Closed, prescribed absolute-stage, outward-discharge, and outflow-only open edges",
+    "Spatial Manning roughness and impermeable inactive cells",
+    "Nonnegative rainfall and local capacity-/water-limited drainage",
+    "Conservative shared-face volume accounting and donor limiting",
+    "Vector friction or legacy directionally independent friction",
+    "Explicit initial face flows and output-time alignment"
+  ],
+  "default_convention": "CLI: vector friction and adaptive forward integration; low-level simulate retains component/fixed defaults for compatibility",
+  "accuracy_evidence": [
+    "Rest and uniform diagonal steady flow",
+    "Original 26 checks plus 28 additional release/reference/entry checks",
+    "Ritter verification of independent full-SWE reference",
+    "Nonlinear low-Froude radial mound comparison",
+    "Dry-disk stress characterizes, rather than validates, high-Froude accuracy",
+    "Frozen adaptive schedule gradient finite differences with boundaries and mask"
+  ],
+  "not_claimed": [
+    "Full shallow-water momentum-advection production solver",
+    "Sewer-network hydraulics or surcharge",
+    "Site/field calibration or general urban predictive validity",
+    "Completed historical Glasgow/North Greenwich and Roe replication",
+    "Resolution of historical 2012 oscillation mismatch",
+    "Gradient through adaptive timestep selection",
+    "Constrained drainage allocation optimizer"
+  ],
+  "applicability": "Use local-inertial approximation within verified slow/subcritical regimes; examine Froude numbers and independent comparisons. Passing CFL and mass balance does not establish accuracy.",
+  "sources": [
+    "https://www.clawpack.org/riemann_book/html/Shallow_water_approximate.html",
+    "https://doi.org/10.1016/j.jhydrol.2010.03.027",
+    "https://doi.org/10.1029/2011WR011570",
+    "https://doi.org/10.1002/wrcr.20366"
+  ]
+}

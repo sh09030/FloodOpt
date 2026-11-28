@@ -1,0 +1,1013 @@
+[
+  {
+    "record_id": "OA0203",
+    "title": "Combining Geospatial Data and Numerical Models to Map and Differentiate Flooding Extents Caused by Two Tropical Storms in the Philippines",
+    "doi": "https://doi.org/10.13140/rg.2.1.2725.1046",
+    "attempts": [
+      {
+        "timestamp_utc": "2026-11-19T13:24:28.433164+00:00",
+        "url": "https://doi.org/10.13140/rg.2.1.2725.1046",
+        "http_status": "403",
+        "final_url": "https://www.researchgate.net/doi/10.13140/RG.2.1.2725.1046",
+        "content_type": "text/html; charset=UTF-8",
+        "bytes": 21316,
+        "curl_exit": 0,
+        "error": ""
+      },
+      {
+        "timestamp_utc": "2026-11-19T13:24:28.826792+00:00",
+        "url": "http://publications.ccgeo.info/Paper_2015_13th_SEASC_JojeneSantillan.pdf",
+        "http_status": "000",
+        "final_url": "http://publications.ccgeo.info/Paper_2015_13th_SEASC_JojeneSantillan.pdf",
+        "content_type": "",
+        "bytes": 0,
+        "curl_exit": 6,
+        "error": "curl: (6) Could not resolve host: publications.ccgeo.info\n"
+      }
+    ],
+    "status": "not_retrieved",
+    "full_read": false
+  },
+  {
+    "record_id": "OA0210",
+    "title": "Designing pluvial flood-safe urban landscapes using differentiable surrogate flood models",
+    "doi": "https://doi.org/10.2166/bgs.2025.042",
+    "attempts": [],
+    "status": "existing_fulltext_read",
+    "full_read": true,
+    "path": "/Users/mac/Desktop/FYP/FloodOpt/literature_review/sources/Guo-Leitao-2025-highlighted-drainage-future-work.txt"
+  },
+  {
+    "record_id": "OA0212",
+    "title": "Building hazard maps with differentiated risk perception for flood impact assessment",
+    "doi": "https://doi.org/10.5194/nhess-20-2647-2020",
+    "attempts": [
+      {
+        "timestamp_utc": "2026-11-19T13:24:28.434718+00:00",
+        "url": "https://nhess.copernicus.org/articles/20/2647/2020/nhess-20-2647-2020.pdf",
+        "http_status": "200",
+        "final_url": "https://nhess.copernicus.org/articles/20/2647/2020/nhess-20-2647-2020.pdf",
+        "content_type": "application/pdf",
+        "bytes": 10727803,
+        "curl_exit": 28,
+        "error": "curl: (28) Operation timed out after 18004 milliseconds with 10727803 out of 21122015 bytes received\n"
+      }
+    ],
+    "status": "retrieved_pdf_unassessed",
+    "full_read": false,
+    "path": "/Users/mac/Desktop/FYP/FloodOpt/literature_review/sources/OA0212.pdf"
+  },
+  {
+    "record_id": "OA0216",
+    "title": "Differentiated strategy is a crucial approach to improve urban flood resilience",
+    "doi": "https://doi.org/10.1016/j.jenvman.2025.126691",
+    "attempts": [
+      {
+        "timestamp_utc": "2026-11-19T13:24:28.435039+00:00",
+        "url": "https://doi.org/10.1016/j.jenvman.2025.126691",
+        "http_status": "200",
+        "final_url": "https://linkinghub.elsevier.com/retrieve/pii/S0301479725026672",
+        "content_type": "text/html;charset=UTF-8",
+        "bytes": 2694,
+        "curl_exit": 0,
+        "error": ""
+      },
+      {
+        "timestamp_utc": "2026-11-19T13:24:29.572192+00:00",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/40716368",
+        "http_status": "203",
+        "final_url": "https://pubmed.ncbi.nlm.nih.gov/40716368/",
+        "content_type": "text/html; charset=utf-8",
+        "bytes": 5590,
+        "curl_exit": 0,
+        "error": ""
+      }
+    ],
+    "status": "landing_or_html_retrieved_unassessed",
+    "full_read": false,
+    "html_paths": [
+      "/Users/mac/Desktop/FYP/FloodOpt/literature_review/sources/OA0216_landing_0.html"
+    ]
+  },
+  {
+    "record_id": "OA0220",
+    "title": "Automatic Differentiation: A Tool for Variational Data Assimilation and Adjoint Sensitivity Analysis for Flood Modeling",
+    "doi": "https://doi.org/10.1007/3-540-28438-9_22",
+    "attempts": [
+      {
+        "timestamp_utc": "2026-11-19T13:24:28.435239+00:00",
+        "url": "https://inria.hal.science/inria-00259072/document",
+        "http_status": "200",
+        "final_url": "https://inria.hal.science/inria-00259072/document",
+        "content_type": "text/html; charset=utf-8",
+        "bytes": 12506,
+        "curl_exit": 0,
+        "error": ""
+      },
+      {
+        "timestamp_utc": "2026-11-19T13:24:29.015170+00:00",
+        "url": "https://doi.org/10.1007/3-540-28438-9_22",
+        "http_status": "200",
+        "final_url": "https://link.springer.com/10.1007/3-540-28438-9_22",
+        "content_type": "text/html; charset=utf-8",
+        "bytes": 3038,
+        "curl_exit": 0,
+        "error": ""
+      },
+      {
+        "timestamp_utc": "2026-11-19T13:24:29.977601+00:00",
+        "url": "https://hal.science/hal-00171530/document",
+        "http_status": "200",
+        "final_url": "https://hal.science/hal-00171530/document",
+        "content_type": "text/html; charset=utf-8",
+        "bytes": 12506,
+        "curl_exit": 0,
+        "error": ""
+      }
+    ],
+    "status": "landing_or_html_retrieved_unassessed",
+    "full_read": false,
+    "html_paths": [
+      "/Users/mac/Desktop/FYP/FloodOpt/literature_review/sources/OA0220_landing_0.html",
+      "/Users/mac/Desktop/FYP/FloodOpt/literature_review/sources/OA0220_landing_1.html",
+      "/Users/mac/Desktop/FYP/FloodOpt/literature_review/sources/OA0220_landing_2.html"
+    ]
+  },
+  {
+    "record_id": "OA0227",
+    "title": "Differentiated Spatial-Temporal Flood Vulnerability and Risk Assessment in Lowland Plains in Eastern Uganda",
+    "doi": "https://doi.org/10.3390/hydrology9110201",
+    "attempts": [
+      {
+        "timestamp_utc": "2026-11-19T13:24:28.435275+00:00",
+        "url": "https://www.mdpi.com/2306-5338/9/11/201/pdf?version=1668586967",
+        "http_status": "403",
+        "final_url": "https://www.mdpi.com/2306-5338/9/11/201/pdf?version=1668586967",
+        "content_type": "text/html",
+        "bytes": 413,
+        "curl_exit": 0,
+        "error": ""
+      },
+      {
+        "timestamp_utc": "2026-11-19T13:24:29.007599+00:00",
+        "url": "https://doi.org/10.3390/hydrology9110201",
+        "http_status": "403",
+        "final_url": "https://www.mdpi.com/2306-5338/9/11/201",
+        "content_type": "text/html",
+        "bytes": 400,
+        "curl_exit": 0,
+        "error": ""
+      },
+      {
+        "timestamp_utc": "2026-11-19T13:24:30.200408+00:00",
+        "url": "https://doaj.org/article/55d840a81bc3444785ecbb9770e650fb",
+        "http_status": "403",
+        "final_url": "https://doaj.org/article/55d840a81bc3444785ecbb9770e650fb",
+        "content_type": "text/html; charset=UTF-8",
+        "bytes": 5551,
+        "curl_exit": 0,
+        "error": ""
+      }
+    ],
+    "status": "not_retrieved",
+    "full_read": false
+  },
+  {
+    "record_id": "OA0234",
+    "title": "A prompt-guided differentiable physics model for flood forecasting in data-scarce basins",
+    "doi": "https://doi.org/10.1016/j.jhydrol.2026.135671",
+    "attempts": [
+      {
+        "timestamp_utc": "2026-11-19T13:24:28.435492+00:00",
+        "url": "https://doi.org/10.1016/j.jhydrol.2026.135671",
+        "http_status": "200",
+        "final_url": "https://linkinghub.elsevier.com/retrieve/pii/S0022169426007687",
+        "content_type": "text/html;charset=UTF-8",
+        "bytes": 2703,
+        "curl_exit": 0,
+        "error": ""
+      }
+    ],
+    "status": "landing_or_html_retrieved_unassessed",
+    "full_read": false,
+    "html_paths": [
+      "/Users/mac/Desktop/FYP/FloodOpt/literature_review/sources/OA0234_landing_0.html"
+    ]
+  },
+  {
+    "record_id": "OA0237",
+    "title": "Differentiating the effects of logging, river engineering, and hydropower dams on flooding in the Skokomish River, Washington, USA",
+    "doi": "https://doi.org/10.1016/j.geomorph.2019.01.021",
+    "attempts": [
+      {
+        "timestamp_utc": "2026-11-19T13:24:28.439288+00:00",
+        "url": "https://www.sciencedirect.com/science/article/am/pii/S0169555X19300285",
+        "http_status": "403",
+        "final_url": "https://www.sciencedirect.com/science/article/am/pii/S0169555X19300285",
+        "content_type": "text/html; charset=UTF-8",
+        "bytes": 832980,
+        "curl_exit": 0,
+        "error": ""
+      },
+      {
+        "timestamp_utc": "2026-11-19T13:24:28.571235+00:00",
+        "url": "https://doi.org/10.1016/j.geomorph.2019.01.021",
+        "http_status": "200",
+        "final_url": "https://linkinghub.elsevier.com/retrieve/pii/S0169555X19300285",
+        "content_type": "text/html;charset=UTF-8",
+        "bytes": 2745,
+        "curl_exit": 0,
+        "error": ""
+      }
+    ],
+    "status": "landing_or_html_retrieved_unassessed",
+    "full_read": false,
+    "html_paths": [
+      "/Users/mac/Desktop/FYP/FloodOpt/literature_review/sources/OA0237_landing_1.html"
+    ]
+  },
+  {
+    "record_id": "OA0239",
+    "title": "DiffSWE2d: a differentiable Shallow Water Equations solver for end-to-end flood and tsunami modelling",
+    "doi": "https://doi.org/10.48550/arxiv.2609.11426",
+    "attempts": [],
+    "status": "existing_fulltext_read",
+    "full_read": true,
+    "path": "/Users/mac/Desktop/FYP/FloodOpt/literature_review/sources/DiffSWE2026.pdf"
+  },
+  {
+    "record_id": "OA0245",
+    "title": "Differentiable Hybrid Hydrological Model for Short-Term Flood Forecasting with Future Meteorological Information",
+    "doi": "https://doi.org/10.5194/egusphere-2026-3781",
+    "attempts": [
+      {
+        "timestamp_utc": "2026-11-19T13:24:28.444977+00:00",
+        "url": "https://egusphere.copernicus.org/preprints/2026/egusphere-2026-3781/egusphere-2026-3781.pdf",
+        "http_status": "200",
+        "final_url": "https://egusphere.copernicus.org/preprints/2026/egusphere-2026-3781/egusphere-2026-3781.pdf",
+        "content_type": "application/pdf",
+        "bytes": 2645908,
+        "curl_exit": 0,
+        "error": ""
+      }
+    ],
+    "status": "retrieved_pdf_unassessed",
+    "full_read": false,
+    "path": "/Users/mac/Desktop/FYP/FloodOpt/literature_review/sources/OA0245.pdf"
+  },
+  {
+    "record_id": "OA0247",
+    "title": "Inunda: A GPU-Native, Agent-enabled, Differentiable Solver for High-Resolution Flood Inundation Modeling",
+    "doi": "https://doi.org/10.48550/arxiv.2607.09614",
+    "attempts": [],
+    "status": "existing_fulltext_read",
+    "full_read": true,
+    "path": "/Users/mac/Desktop/FYP/FloodOpt/literature_review/sources/Inuanda_2026_annotated.txt"
+  },
+  {
+    "record_id": "OA0254",
+    "title": "A differentiable Xin’anjiang model incorporating transfer learning for cross-basin flood prediction under data scarcity",
+    "doi": "https://doi.org/10.1016/j.jhydrol.2026.136321",
+    "attempts": [
+      {
+        "timestamp_utc": "2026-11-19T13:24:29.137310+00:00",
+        "url": "https://doi.org/10.2139/ssrn.6215488",
+        "http_status": "403",
+        "final_url": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=6215488",
+        "content_type": "text/html; charset=UTF-8",
+        "bytes": 896436,
+        "curl_exit": 0,
+        "error": ""
+      },
+      {
+        "timestamp_utc": "2026-11-19T13:24:29.668509+00:00",
+        "url": "https://doi.org/10.1016/j.jhydrol.2026.136321",
+        "http_status": "200",
+        "final_url": "https://linkinghub.elsevier.com/retrieve/pii/S0022169426014186",
+        "content_type": "text/html;charset=UTF-8",
+        "bytes": 2740,
+        "curl_exit": 0,
+        "error": ""
+      }
+    ],
+    "status": "landing_or_html_retrieved_unassessed",
+    "full_read": false,
+    "html_paths": [
+      "/Users/mac/Desktop/FYP/FloodOpt/literature_review/sources/OA0254_landing_1.html"
+    ]
+  },
+  {
+    "record_id": "OA0267",
+    "title": "Differentiated hydrodynamic assessment of pluvial and fluvial flooding in the downstream Periyar catchment under return period based scenarios",
+    "doi": "https://doi.org/10.1016/j.kscej.2026.100576",
+    "attempts": [
+      {
+        "timestamp_utc": "2026-11-19T13:24:29.539881+00:00",
+        "url": "https://doi.org/10.1016/j.kscej.2026.100576",
+        "http_status": "200",
+        "final_url": "https://linkinghub.elsevier.com/retrieve/pii/S1226798826000735",
+        "content_type": "text/html;charset=UTF-8",
+        "bytes": 2757,
+        "curl_exit": 0,
+        "error": ""
+      },
+      {
+        "timestamp_utc": "2026-11-19T13:24:30.881227+00:00",
+        "url": "https://doaj.org/article/ba301d1048d14b19a0c607e53cedbce8",
+        "http_status": "403",
+        "final_url": "https://doaj.org/article/ba301d1048d14b19a0c607e53cedbce8",
+        "content_type": "text/html; charset=UTF-8",
+        "bytes": 5551,
+        "curl_exit": 0,
+        "error": ""
+      }
+    ],
+    "status": "landing_or_html_retrieved_unassessed",
+    "full_read": false,
+    "html_paths": [
+      "/Users/mac/Desktop/FYP/FloodOpt/literature_review/sources/OA0267_landing_0.html"
+    ]
+  },
+  {
+    "record_id": "OA0286",
+    "title": "Automatic differentiation strategy for the local sensitivity analysis of a one‐dimensional hydraulic model",
+    "doi": "https://doi.org/10.1002/fld.2263",
+    "attempts": [
+      {
+        "timestamp_utc": "2026-11-19T13:24:29.721620+00:00",
+        "url": "https://doi.org/10.1002/fld.2263",
+        "http_status": "403",
+        "final_url": "https://onlinelibrary.wiley.com/doi/10.1002/fld.2263",
+        "content_type": "text/html; charset=UTF-8",
+        "bytes": 5599,
+        "curl_exit": 0,
+        "error": ""
+      },
+      {
+        "timestamp_utc": "2026-11-19T13:24:30.262047+00:00",
+        "url": "https://hal.inrae.fr/hal-02592447",
+        "http_status": "500",
+        "final_url": "https://hal.inrae.fr/hal-02592447",
+        "content_type": "text/html; charset=utf-8",
+        "bytes": 10437,
+        "curl_exit": 0,
+        "error": ""
+      },
+      {
+        "timestamp_utc": "2026-11-19T13:24:30.762430+00:00",
+        "url": "https://irsteadoc.irstea.fr/cemoa/PUB00027436",
+        "http_status": "000",
+        "final_url": "https://irsteadoc.irstea.fr/cemoa/PUB00027436",
+        "content_type": "",
+        "bytes": 0,
+        "curl_exit": 60,
+        "error": "curl: (60) SSL certificate problem: certificate has expired\nMore details here: https://curl.se/docs/sslcerts.html\n\ncurl failed to verify the legitimacy of the server and therefore could not\nestablish a secure connection to it. To learn more about this situation and\nhow to fix it, please visit the we"
+      }
+    ],
+    "status": "not_retrieved",
+    "full_read": false
+  },
+  {
+    "record_id": "OA0287",
+    "title": "High‐resolution, monotone solution of the adjoint shallow‐water equations",
+    "doi": "https://doi.org/10.1002/fld.206",
+    "attempts": [
+      {
+        "timestamp_utc": "2026-11-19T13:24:30.381769+00:00",
+        "url": "https://doi.org/10.1002/fld.206",
+        "http_status": "403",
+        "final_url": "https://onlinelibrary.wiley.com/doi/10.1002/fld.206",
+        "content_type": "text/html; charset=UTF-8",
+        "bytes": 5596,
+        "curl_exit": 0,
+        "error": ""
+      }
+    ],
+    "status": "not_retrieved",
+    "full_read": false
+  },
+  {
+    "record_id": "OA0288",
+    "title": "Flood hydrograph estimation using an adjoint shallow-water model",
+    "doi": "https://doi.org/10.1016/j.jher.2014.12.003",
+    "attempts": [
+      {
+        "timestamp_utc": "2026-11-19T13:24:30.470839+00:00",
+        "url": "https://doi.org/10.1016/j.jher.2014.12.003",
+        "http_status": "200",
+        "final_url": "https://linkinghub.elsevier.com/retrieve/pii/S1570644314000938",
+        "content_type": "text/html;charset=UTF-8",
+        "bytes": 2679,
+        "curl_exit": 0,
+        "error": ""
+      }
+    ],
+    "status": "landing_or_html_retrieved_unassessed",
+    "full_read": false,
+    "html_paths": [
+      "/Users/mac/Desktop/FYP/FloodOpt/literature_review/sources/OA0288_landing_0.html"
+    ]
+  },
+  {
+    "record_id": "OA0289",
+    "title": "Estimation of river discharge hydrograph by using adjoint shallow-water model",
+    "doi": null,
+    "attempts": [
+      {
+        "timestamp_utc": "2026-11-19T13:24:30.597016+00:00",
+        "url": "https://okayama.pure.elsevier.com/en/publications/estimation-of-river-discharge-hydrograph-by-using-adjoint-shallow",
+        "http_status": "200",
+        "final_url": "https://okayama.elsevierpure.com/en/publications/estimation-of-river-discharge-hydrograph-by-using-adjoint-shallow/",
+        "content_type": "text/html;charset=UTF-8",
+        "bytes": 27277,
+        "curl_exit": 0,
+        "error": ""
+      }
+    ],
+    "status": "landing_or_html_retrieved_unassessed",
+    "full_read": false,
+    "html_paths": [
+      "/Users/mac/Desktop/FYP/FloodOpt/literature_review/sources/OA0289_landing_0.html"
+    ]
+  },
+  {
+    "record_id": "OA0290",
+    "title": "Inverse estimation of time-series variation of bed roughness coefficients by using adjoint shallow-water model",
+    "doi": "https://doi.org/10.2208/jscejam.67.i_533",
+    "attempts": [
+      {
+        "timestamp_utc": "2026-11-19T13:24:30.685150+00:00",
+        "url": "https://www.jstage.jst.go.jp/article/jscejam/67/2/67_2_I_533/_pdf",
+        "http_status": "200",
+        "final_url": "https://www.jstage.jst.go.jp/article/jscejam/67/2/67_2_I_533/_pdf",
+        "content_type": "application/pdf;charset=UTF-8",
+        "bytes": 759429,
+        "curl_exit": 0,
+        "error": ""
+      }
+    ],
+    "status": "retrieved_pdf_unassessed",
+    "full_read": false,
+    "path": "/Users/mac/Desktop/FYP/FloodOpt/literature_review/sources/OA0290.pdf"
+  },
+  {
+    "record_id": "OA0291",
+    "title": "INVERSE ESTIMATION OF RIVER DISCHARGE HYDROGRAPH IN OPEN-CHANNELS WITH FLOOD PLAINS BY USING ADJOINT SHALLOW-WATER MODEL",
+    "doi": "https://doi.org/10.2208/jscejhe.68.i_1261",
+    "attempts": [
+      {
+        "timestamp_utc": "2026-11-19T13:24:30.913866+00:00",
+        "url": "https://www.jstage.jst.go.jp/article/jscejhe/68/4/68_211/_pdf",
+        "http_status": "200",
+        "final_url": "https://www.jstage.jst.go.jp/article/jscejhe/68/4/68_211/_pdf",
+        "content_type": "application/pdf;charset=UTF-8",
+        "bytes": 2435129,
+        "curl_exit": 28,
+        "error": "curl: (28) Operation timed out after 18005 milliseconds with 2435129 bytes received\n"
+      }
+    ],
+    "status": "retrieved_pdf_unassessed",
+    "full_read": false,
+    "path": "/Users/mac/Desktop/FYP/FloodOpt/literature_review/sources/OA0291.pdf"
+  },
+  {
+    "record_id": "OA0292",
+    "title": "INVERSE ESTIMATION OF BED ROUGHNESS COEFFICIENTS IN OPEN-CHANNELS WITH FLOOD PLAINS BY USING ADJOINT SHALLOW-WATER MODEL",
+    "doi": "https://doi.org/10.2208/jscejhe.67.i_1009",
+    "attempts": [
+      {
+        "timestamp_utc": "2026-11-19T13:24:30.980951+00:00",
+        "url": "https://www.jstage.jst.go.jp/article/jscejhe/67/4/67_4_I_1009/_pdf",
+        "http_status": "200",
+        "final_url": "https://www.jstage.jst.go.jp/article/jscejhe/67/4/67_4_I_1009/_pdf",
+        "content_type": "application/pdf;charset=UTF-8",
+        "bytes": 412327,
+        "curl_exit": 0,
+        "error": ""
+      }
+    ],
+    "status": "retrieved_pdf_unassessed",
+    "full_read": false,
+    "path": "/Users/mac/Desktop/FYP/FloodOpt/literature_review/sources/OA0292.pdf"
+  },
+  {
+    "record_id": "OA0293",
+    "title": "Adjoint Sensitivity Analysis for Shallow-Water Wave Control",
+    "doi": "https://doi.org/10.1061/(asce)0733-9399(2000)126:9(909)",
+    "attempts": [
+      {
+        "timestamp_utc": "2026-11-19T13:24:31.521954+00:00",
+        "url": "https://doi.org/10.1061/(asce)0733-9399(2000)126:9(909)",
+        "http_status": "403",
+        "final_url": "https://ascelibrary.org/doi/10.1061/%28ASCE%290733-9399%282000%29126%3A9%28909%29",
+        "content_type": "text/html; charset=UTF-8",
+        "bytes": 5744,
+        "curl_exit": 0,
+        "error": ""
+      }
+    ],
+    "status": "not_retrieved",
+    "full_read": false
+  },
+  {
+    "record_id": "OA0296",
+    "title": "Adjoint-Assisted Inversion for Shallow Water Environment Parameters",
+    "doi": "https://doi.org/10.1007/978-94-010-0626-2_56",
+    "attempts": [
+      {
+        "timestamp_utc": "2026-11-19T13:24:31.929207+00:00",
+        "url": "https://doi.org/10.1007/978-94-010-0626-2_56",
+        "http_status": "200",
+        "final_url": "https://link.springer.com/10.1007/978-94-010-0626-2_56",
+        "content_type": "text/html; charset=utf-8",
+        "bytes": 3038,
+        "curl_exit": 0,
+        "error": ""
+      }
+    ],
+    "status": "landing_or_html_retrieved_unassessed",
+    "full_read": false,
+    "html_paths": [
+      "/Users/mac/Desktop/FYP/FloodOpt/literature_review/sources/OA0296_landing_0.html"
+    ]
+  },
+  {
+    "record_id": "OA0300",
+    "title": "On the use of discrete adjoints in goal error estimation for shallow water equations",
+    "doi": "https://doi.org/10.1016/j.procs.2010.04.013",
+    "attempts": [
+      {
+        "timestamp_utc": "2026-11-19T13:24:31.969562+00:00",
+        "url": "https://doi.org/10.1016/j.procs.2010.04.013",
+        "http_status": "200",
+        "final_url": "https://linkinghub.elsevier.com/retrieve/pii/S1877050910000141",
+        "content_type": "text/html;charset=UTF-8",
+        "bytes": 2699,
+        "curl_exit": 0,
+        "error": ""
+      },
+      {
+        "timestamp_utc": "2026-11-19T13:24:32.986968+00:00",
+        "url": "https://publications.rwth-aachen.de/record/100544",
+        "http_status": "200",
+        "final_url": "https://publications.rwth-aachen.de/record/100544",
+        "content_type": "text/html; charset=UTF-8",
+        "bytes": 248,
+        "curl_exit": 0,
+        "error": ""
+      },
+      {
+        "timestamp_utc": "2026-11-19T13:24:33.800141+00:00",
+        "url": "http://hdl.handle.net/11858/00-001M-0000-0011-F6E4-7",
+        "http_status": "403",
+        "final_url": "https://pure.mpg.de/pubman/item/item_993813",
+        "content_type": "text/html; charset=utf-8",
+        "bytes": 7050,
+        "curl_exit": 0,
+        "error": ""
+      },
+      {
+        "timestamp_utc": "2026-11-19T13:24:36.401936+00:00",
+        "url": "http://edoc.mpg.de/510665",
+        "http_status": "403",
+        "final_url": "https://pure.mpg.de/",
+        "content_type": "text/html; charset=utf-8",
+        "bytes": 7049,
+        "curl_exit": 0,
+        "error": ""
+      },
+      {
+        "timestamp_utc": "2026-11-19T13:24:37.711465+00:00",
+        "url": "http://hdl.handle.net/2299/5275",
+        "http_status": "200",
+        "final_url": "https://uhra.herts.ac.uk/id/eprint/19177/",
+        "content_type": "text/html; charset=utf-8",
+        "bytes": 32866,
+        "curl_exit": 0,
+        "error": ""
+      }
+    ],
+    "status": "landing_or_html_retrieved_unassessed",
+    "full_read": false,
+    "html_paths": [
+      "/Users/mac/Desktop/FYP/FloodOpt/literature_review/sources/OA0300_landing_0.html",
+      "/Users/mac/Desktop/FYP/FloodOpt/literature_review/sources/OA0300_landing_1.html",
+      "/Users/mac/Desktop/FYP/FloodOpt/literature_review/sources/OA0300_landing_4.html"
+    ]
+  },
+  {
+    "record_id": "OA0301",
+    "title": "Dassflow :a Direct and Adjoint model for 2D Shallow Water flows",
+    "doi": null,
+    "attempts": [
+      {
+        "timestamp_utc": "2026-11-19T13:24:32.616420+00:00",
+        "url": "https://inria.hal.science/inria-00070264/document",
+        "http_status": "200",
+        "final_url": "https://inria.hal.science/inria-00070264/document",
+        "content_type": "text/html; charset=utf-8",
+        "bytes": 12506,
+        "curl_exit": 0,
+        "error": ""
+      },
+      {
+        "timestamp_utc": "2026-11-19T13:24:33.241769+00:00",
+        "url": "https://hal.archives-ouvertes.fr/inria-00070264/",
+        "http_status": "200",
+        "final_url": "https://hal.archives-ouvertes.fr/inria-00070264/",
+        "content_type": "text/html; charset=utf-8",
+        "bytes": 12506,
+        "curl_exit": 0,
+        "error": ""
+      }
+    ],
+    "status": "landing_or_html_retrieved_unassessed",
+    "full_read": false,
+    "html_paths": [
+      "/Users/mac/Desktop/FYP/FloodOpt/literature_review/sources/OA0301_landing_0.html",
+      "/Users/mac/Desktop/FYP/FloodOpt/literature_review/sources/OA0301_landing_1.html"
+    ]
+  },
+  {
+    "record_id": "OA0302",
+    "title": "On the Dynamics of Adjustment in the f-Plane Shallow Water Adjoint System",
+    "doi": "https://doi.org/10.1175/jas-d-17-0100.1",
+    "attempts": [
+      {
+        "timestamp_utc": "2026-11-19T13:24:32.684360+00:00",
+        "url": "https://doi.org/10.1175/jas-d-17-0100.1",
+        "http_status": "403",
+        "final_url": "https://journals.ametsoc.org:443/view/journals/atsc/75/5/jas-d-17-0100.1.xml",
+        "content_type": "text/html",
+        "bytes": 919,
+        "curl_exit": 0,
+        "error": ""
+      }
+    ],
+    "status": "not_retrieved",
+    "full_read": false
+  },
+  {
+    "record_id": "OA0303",
+    "title": "Adjoint Model of 2-D Parallel Shallow Water Model",
+    "doi": null,
+    "attempts": [
+      {
+        "timestamp_utc": "2026-11-19T13:24:32.826341+00:00",
+        "url": "https://oversea.cnki.net/kcms/detail/detail.aspx?dbcode=CJFD&filename=GFKJ200302010",
+        "http_status": "000",
+        "final_url": "https://oversea.cnki.net/kcms/detail/detail.aspx?dbcode=CJFD&filename=GFKJ200302010",
+        "content_type": "",
+        "bytes": 0,
+        "curl_exit": 6,
+        "error": "curl: (6) Could not resolve host: oversea.cnki.net\n"
+      }
+    ],
+    "status": "not_retrieved",
+    "full_read": false
+  },
+  {
+    "record_id": "OA0304",
+    "title": "Optimal Control of Shallow Water Flows Using Adjoint Equation Method",
+    "doi": "https://doi.org/10.4028/www.scientific.net/amr.403-408.466",
+    "attempts": [
+      {
+        "timestamp_utc": "2026-11-19T13:24:33.898232+00:00",
+        "url": "https://doi.org/10.4028/www.scientific.net/amr.403-408.466",
+        "http_status": "200",
+        "final_url": "https://www.scientific.net/AMR.403-408.466",
+        "content_type": "text/html; charset=utf-8",
+        "bytes": 76374,
+        "curl_exit": 0,
+        "error": ""
+      },
+      {
+        "timestamp_utc": "2026-11-19T13:24:35.167992+00:00",
+        "url": "http://citeseerx.ist.psu.edu/viewdoc/summary?doi=10.1.1.679.5028",
+        "http_status": "429",
+        "final_url": "https://web.archive.org/web/20251230112235/https://citeseerx.ist.psu.edu//viewdoc/summary?doi=10.1.1.679.5028",
+        "content_type": "text/html",
+        "bytes": 162,
+        "curl_exit": 0,
+        "error": ""
+      }
+    ],
+    "status": "landing_or_html_retrieved_unassessed",
+    "full_read": false,
+    "html_paths": [
+      "/Users/mac/Desktop/FYP/FloodOpt/literature_review/sources/OA0304_landing_0.html"
+    ]
+  },
+  {
+    "record_id": "OA0305",
+    "title": "An Unsteady Entropy Adjoint Approach for Adaptive Solution of the Shallow-Water Equations",
+    "doi": "https://doi.org/10.2514/6.2011-3694",
+    "attempts": [
+      {
+        "timestamp_utc": "2026-11-19T13:24:33.928778+00:00",
+        "url": "https://doi.org/10.2514/6.2011-3694",
+        "http_status": "403",
+        "final_url": "https://arc.aiaa.org/doi/10.2514/6.2011-3694",
+        "content_type": "text/html; charset=UTF-8",
+        "bytes": 5597,
+        "curl_exit": 0,
+        "error": ""
+      }
+    ],
+    "status": "not_retrieved",
+    "full_read": false
+  },
+  {
+    "record_id": "OA0308",
+    "title": "An Unsteady Entropy Adjoint Approach for Adaptive Solution of the Shallow-Water Equations",
+    "doi": null,
+    "attempts": [
+      {
+        "timestamp_utc": "2026-11-19T13:24:34.025251+00:00",
+        "url": "https://hdl.handle.net/2027.42/90693",
+        "http_status": "403",
+        "final_url": "https://deepblue.lib.umich.edu/items/8f914210-f7c2-41ad-8f83-9154e296446d",
+        "content_type": "text/html; charset=UTF-8",
+        "bytes": 5570,
+        "curl_exit": 0,
+        "error": ""
+      }
+    ],
+    "status": "not_retrieved",
+    "full_read": false
+  },
+  {
+    "record_id": "OA0312",
+    "title": "Application of variational adjoint inversion method in one-dimensional shallow water model",
+    "doi": null,
+    "attempts": [
+      {
+        "timestamp_utc": "2026-11-19T13:24:34.156103+00:00",
+        "url": "https://oversea.cnki.net/kcms/detail/detail.aspx?dbcode=CJFD&filename=SLSY200503000",
+        "http_status": "000",
+        "final_url": "https://oversea.cnki.net/kcms/detail/detail.aspx?dbcode=CJFD&filename=SLSY200503000",
+        "content_type": "",
+        "bytes": 0,
+        "curl_exit": 6,
+        "error": "curl: (6) Could not resolve host: oversea.cnki.net\n"
+      }
+    ],
+    "status": "not_retrieved",
+    "full_read": false
+  },
+  {
+    "record_id": "OA0313",
+    "title": "Application of the Adjoint Method for the Reconstruction of the Boundary Condition in Unsteady Shallow Water Flow Simulation",
+    "doi": "https://doi.org/10.1007/978-3-319-89988-6_10",
+    "attempts": [
+      {
+        "timestamp_utc": "2026-11-19T13:24:34.171635+00:00",
+        "url": "https://doi.org/10.1007/978-3-319-89988-6_10",
+        "http_status": "200",
+        "final_url": "https://link.springer.com/10.1007/978-3-319-89988-6_10",
+        "content_type": "text/html; charset=utf-8",
+        "bytes": 3038,
+        "curl_exit": 0,
+        "error": ""
+      }
+    ],
+    "status": "landing_or_html_retrieved_unassessed",
+    "full_read": false,
+    "html_paths": [
+      "/Users/mac/Desktop/FYP/FloodOpt/literature_review/sources/OA0313_landing_0.html"
+    ]
+  },
+  {
+    "record_id": "OA0314",
+    "title": "A GPU accelerated adjoint-based optimizer for inverse modeling of the two-dimensional shallow water equations",
+    "doi": "https://doi.org/10.1016/j.compfluid.2016.06.024",
+    "attempts": [
+      {
+        "timestamp_utc": "2026-11-19T13:24:34.585976+00:00",
+        "url": "https://doi.org/10.1016/j.compfluid.2016.06.024",
+        "http_status": "200",
+        "final_url": "https://linkinghub.elsevier.com/retrieve/pii/S0045793016302092",
+        "content_type": "text/html;charset=UTF-8",
+        "bytes": 2724,
+        "curl_exit": 0,
+        "error": ""
+      }
+    ],
+    "status": "landing_or_html_retrieved_unassessed",
+    "full_read": false,
+    "html_paths": [
+      "/Users/mac/Desktop/FYP/FloodOpt/literature_review/sources/OA0314_landing_0.html"
+    ]
+  },
+  {
+    "record_id": "OA0315",
+    "title": "Application of an adjoint-based optimization procedure for the optimal control of internal boundary conditions in the shallow water equations",
+    "doi": "https://doi.org/10.1080/00221686.2017.1300196",
+    "attempts": [
+      {
+        "timestamp_utc": "2026-11-19T13:24:35.080023+00:00",
+        "url": "https://doi.org/10.1080/00221686.2017.1300196",
+        "http_status": "403",
+        "final_url": "https://www.tandfonline.com/doi/full/10.1080/00221686.2017.1300196",
+        "content_type": "text/html; charset=UTF-8",
+        "bytes": 5670,
+        "curl_exit": 0,
+        "error": ""
+      }
+    ],
+    "status": "not_retrieved",
+    "full_read": false
+  },
+  {
+    "record_id": "OA0317",
+    "title": "Shallow water tidal constituents in the Bohai Sea and the Yellow Sea from a numerical adjoint model with TOPEX/POSEIDON altimeter data",
+    "doi": "https://doi.org/10.1016/j.csr.2004.05.008",
+    "attempts": [
+      {
+        "timestamp_utc": "2026-11-19T13:24:35.195145+00:00",
+        "url": "https://doi.org/10.1016/j.csr.2004.05.008",
+        "http_status": "200",
+        "final_url": "https://linkinghub.elsevier.com/retrieve/pii/S0278434304001451",
+        "content_type": "text/html;charset=UTF-8",
+        "bytes": 2750,
+        "curl_exit": 0,
+        "error": ""
+      }
+    ],
+    "status": "landing_or_html_retrieved_unassessed",
+    "full_read": false,
+    "html_paths": [
+      "/Users/mac/Desktop/FYP/FloodOpt/literature_review/sources/OA0317_landing_0.html"
+    ]
+  },
+  {
+    "record_id": "OA0319",
+    "title": "A dynamic hp-adaptive discontinuous Galerkin model for shallow water flows on the sphere with adjoint capabilities",
+    "doi": null,
+    "attempts": [
+      {
+        "timestamp_utc": "2026-11-19T13:24:35.238631+00:00",
+        "url": "http://hdl.handle.net/2078.1/136646",
+        "http_status": "200",
+        "final_url": "https://research.dial.uclouvain.be/entities/publication/fbc24c8b-1953-4b96-8041-8bb78c3daed0",
+        "content_type": "text/html; charset=utf-8",
+        "bytes": 858825,
+        "curl_exit": 0,
+        "error": ""
+      },
+      {
+        "timestamp_utc": "2026-11-19T13:24:39.400963+00:00",
+        "url": "https://dial.uclouvain.be/pr/boreal/object/boreal:136646",
+        "http_status": "000",
+        "final_url": "https://dial.uclouvain.be/pr/boreal/object/boreal:136646",
+        "content_type": "",
+        "bytes": 0,
+        "curl_exit": 28,
+        "error": "curl: (28) Failed to connect to dial.uclouvain.be port 443 after 8006 ms: Timeout was reached\n"
+      }
+    ],
+    "status": "landing_or_html_retrieved_unassessed",
+    "full_read": false,
+    "html_paths": [
+      "/Users/mac/Desktop/FYP/FloodOpt/literature_review/sources/OA0319_landing_0.html"
+    ]
+  },
+  {
+    "record_id": "OA0320",
+    "title": "Inverse Estimation of Bed Roughness Coefficients of Open-channel by Using Shallow-water Adjoint Model",
+    "doi": null,
+    "attempts": [
+      {
+        "timestamp_utc": "2026-11-19T13:24:35.778196+00:00",
+        "url": "https://okayama.pure.elsevier.com/en/publications/inverse-estimation-of-bed-roughness-coefficients-of-open-channel--2",
+        "http_status": "200",
+        "final_url": "https://okayama.elsevierpure.com/en/publications/inverse-estimation-of-bed-roughness-coefficients-of-open-channel--2/",
+        "content_type": "text/html;charset=UTF-8",
+        "bytes": 27163,
+        "curl_exit": 0,
+        "error": ""
+      }
+    ],
+    "status": "landing_or_html_retrieved_unassessed",
+    "full_read": false,
+    "html_paths": [
+      "/Users/mac/Desktop/FYP/FloodOpt/literature_review/sources/OA0320_landing_0.html"
+    ]
+  },
+  {
+    "record_id": "OA0321",
+    "title": "Study on Variational Data Assimilation Adjoint Code Techniquefor Shallow Water Tide Wave Model",
+    "doi": null,
+    "attempts": [
+      {
+        "timestamp_utc": "2026-11-19T13:24:35.945320+00:00",
+        "url": "https://oversea.cnki.net/kcms/detail/detail.aspx?dbcode=CJFD&filename=HBHH200304008",
+        "http_status": "000",
+        "final_url": "https://oversea.cnki.net/kcms/detail/detail.aspx?dbcode=CJFD&filename=HBHH200304008",
+        "content_type": "",
+        "bytes": 0,
+        "curl_exit": 6,
+        "error": "curl: (6) Could not resolve host: oversea.cnki.net\n"
+      }
+    ],
+    "status": "not_retrieved",
+    "full_read": false
+  },
+  {
+    "record_id": "OA0322",
+    "title": "Recovery of a Time-Dependent Bottom Topography Function from the Shallow Water Equations via an Adjoint Approach",
+    "doi": "https://doi.org/10.1137/20m1341787",
+    "attempts": [
+      {
+        "timestamp_utc": "2026-11-19T13:24:35.960321+00:00",
+        "url": "https://arxiv.org/pdf/2006.00117",
+        "http_status": "200",
+        "final_url": "https://arxiv.org/pdf/2006.00117",
+        "content_type": "application/pdf",
+        "bytes": 17475594,
+        "curl_exit": 0,
+        "error": ""
+      }
+    ],
+    "status": "retrieved_pdf_unassessed",
+    "full_read": false,
+    "path": "/Users/mac/Desktop/FYP/FloodOpt/literature_review/sources/OA0322.pdf"
+  },
+  {
+    "record_id": "OA0323",
+    "title": "Inverse estimation of bed roughness coefficients of open-channel by using adjoint model in shallow-water flows",
+    "doi": null,
+    "attempts": [
+      {
+        "timestamp_utc": "2026-11-19T13:24:36.377867+00:00",
+        "url": "http://ci.nii.ac.jp/naid/10029665472",
+        "http_status": "202",
+        "final_url": "https://cir.nii.ac.jp/crid/1570854175021303040",
+        "content_type": "text/html; charset=UTF-8",
+        "bytes": 0,
+        "curl_exit": 0,
+        "error": ""
+      }
+    ],
+    "status": "not_retrieved",
+    "full_read": false
+  },
+  {
+    "record_id": "OA0324",
+    "title": "Interpolation of water surface profile in unsteady open channel flow using the adjoint method based on 2D shallow water equations",
+    "doi": "https://doi.org/10.1051/e3sconf/20184006030",
+    "attempts": [
+      {
+        "timestamp_utc": "2026-11-19T13:24:37.228932+00:00",
+        "url": "https://www.e3s-conferences.org/articles/e3sconf/pdf/2018/15/e3sconf_riverflow2018_06030.pdf",
+        "http_status": "403",
+        "final_url": "https://www.e3s-conferences.org/articles/e3sconf/pdf/2018/15/e3sconf_riverflow2018_06030.pdf",
+        "content_type": "text/html;charset=utf-8",
+        "bytes": 781,
+        "curl_exit": 0,
+        "error": ""
+      },
+      {
+        "timestamp_utc": "2026-11-19T13:24:37.943781+00:00",
+        "url": "https://www.e3s-conferences.org/10.1051/e3sconf/20184006030/pdf",
+        "http_status": "403",
+        "final_url": "https://www.e3s-conferences.org/10.1051/e3sconf/20184006030/pdf",
+        "content_type": "text/html;charset=utf-8",
+        "bytes": 779,
+        "curl_exit": 0,
+        "error": ""
+      },
+      {
+        "timestamp_utc": "2026-11-19T13:24:39.800312+00:00",
+        "url": "https://doi.org/10.1051/e3sconf/20184006030",
+        "http_status": "403",
+        "final_url": "https://www.e3s-conferences.org/10.1051/e3sconf/20184006030",
+        "content_type": "text/html;charset=utf-8",
+        "bytes": 779,
+        "curl_exit": 0,
+        "error": ""
+      },
+      {
+        "timestamp_utc": "2026-11-19T13:24:41.066026+00:00",
+        "url": "https://doaj.org/article/1a3f9d3b64714387839ccdf69446e411",
+        "http_status": "403",
+        "final_url": "https://doaj.org/article/1a3f9d3b64714387839ccdf69446e411",
+        "content_type": "text/html; charset=UTF-8",
+        "bytes": 5551,
+        "curl_exit": 0,
+        "error": ""
+      }
+    ],
+    "status": "not_retrieved",
+    "full_read": false
+  },
+  {
+    "record_id": "OA0325",
+    "title": "Hydrograd v2.0: a differentiable two-dimensional shallow-water model on unstructured meshes with steady and unsteady adjoints for calibration and closure learning",
+    "doi": "https://doi.org/10.48550/arxiv.2611.11540",
+    "attempts": [],
+    "status": "existing_fulltext_read",
+    "full_read": true,
+    "path": "/Users/mac/Desktop/FYP/FloodOpt/literature_review/sources/Hydrograd2026.pdf"
+  }
+]

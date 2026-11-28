@@ -1,0 +1,91 @@
+[
+  {
+    "name": "pujol_cv",
+    "url": "https://cv.hal.science/leo-pujol",
+    "timestamp_utc": "2026-11-19T14:19:47.169141+00:00",
+    "status": 200,
+    "type": "text/html; charset=UTF-8",
+    "bytes": 113909
+  },
+  {
+    "name": "pujol2025_openalex",
+    "url": "https://api.openalex.org/works/https://doi.org/10.1016/j.advwatres.2025.104978",
+    "timestamp_utc": "2026-11-19T14:19:47.169452+00:00",
+    "status": 200,
+    "type": "application/json",
+    "bytes": 20263
+  },
+  {
+    "name": "pujol2024_hal",
+    "url": "https://hal.science/hal-04643149v1/document",
+    "timestamp_utc": "2026-11-19T14:19:47.169538+00:00",
+    "status": 200,
+    "type": "text/html; charset=utf-8",
+    "bytes": 12506
+  },
+  {
+    "name": "zhang_repo",
+    "url": "https://api.github.com/repos/Zhiyu014/GNN-UDS/git/trees/main?recursive=1",
+    "timestamp_utc": "2026-11-19T14:19:47.169599+00:00",
+    "status": 200,
+    "type": "application/json; charset=utf-8",
+    "bytes": 72382
+  },
+  {
+    "name": "pujol2025_hal",
+    "url": "https://hal.inrae.fr/hal-05228260/document",
+    "timestamp_utc": "2026-11-19T14:20:14.377757+00:00",
+    "error": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: self-signed certificate in certificate chain (_ssl.c:1010)>"
+  },
+  {
+    "name": "pujol2024_ird_pdf",
+    "url": "https://horizon.documentation.ird.fr/exl-doc/pleins_textes/2024-10/010091323.pdf",
+    "timestamp_utc": "2026-11-19T14:20:14.378169+00:00",
+    "error": "HTTP Error 403: Forbidden"
+  },
+  {
+    "name": "zhang_mpc_code",
+    "url": "https://raw.githubusercontent.com/Zhiyu014/GNN-UDS/main/surrogate/mpc.py",
+    "timestamp_utc": "2026-11-19T14:20:14.378353+00:00",
+    "status": 200,
+    "type": "text/plain; charset=utf-8",
+    "bytes": 48034,
+    "pdf_magic": false
+  },
+  {
+    "name": "pujol2025_publisher",
+    "url": "https://www.sciencedirect.com/science/article/pii/S0309170825000922",
+    "timestamp_utc": "2026-11-19T14:20:14.378414+00:00",
+    "error": "HTTP Error 403: Forbidden"
+  },
+  {
+    "name": "pujol2024_api",
+    "url": "https://api.archives-ouvertes.fr/search/?q=halId_s%3Ahal-04643149&fl=title_s%2CfileMain_s%2Curi_s%2Cversion_i&wt=json",
+    "timestamp_utc": "2026-11-19T14:28:24.460677+00:00",
+    "status": 200,
+    "bytes": 442
+  },
+  {
+    "name": "pujol2025_api",
+    "url": "https://api.archives-ouvertes.fr/search/?q=halId_s%3Ahal-05228260&fl=title_s%2CfileMain_s%2Curi_s%2Cversion_i&wt=json",
+    "timestamp_utc": "2026-11-19T14:28:24.460866+00:00",
+    "status": 200,
+    "bytes": 326
+  },
+  {
+    "name": "souhar2011_api",
+    "url": "https://api.archives-ouvertes.fr/search/?q=halId_s%3Ahal-00558062&fl=title_s%2CfileMain_s%2Curi_s%2Cversion_i&wt=json",
+    "timestamp_utc": "2026-11-19T14:28:24.460999+00:00",
+    "status": 200,
+    "bytes": 116
+  },
+  {
+    "name": "supplementary_two_route_retry",
+    "urls": [
+      "https://hal.science/hal-04643149/document",
+      "https://api.archives-ouvertes.fr/search/?q=doiId_s%3A%2210.1002%2Ffld.2263%22&fl=title_s%2CfileMain_s%2Curi_s&wt=json"
+    ],
+    "timestamp_utc": "2026-11-19T14:30:44.837261+00:00",
+    "outcome": "Fetch process exceeded 100 seconds without completing or saving responses and was terminated. No assessment status changed."
+  }
+]
